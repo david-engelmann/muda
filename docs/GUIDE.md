@@ -22,7 +22,7 @@
 ## 1. Installation (Avoiding the `crates.io` Name Collision)
 
 > [!IMPORTANT]
-> Do **not** run bare `cargo install muda`. On `crates.io`, the `muda` package name is occupied by Tauri's desktop menu-bar library (`tauri-apps/muda`), which has no binary target and is unrelated to this tool. Always install via `install.sh` from GitHub Releases or via `cargo install --git` / `cargo install --path .` from `david-engelmann/muda`.
+> Do **not** run bare `cargo install muda`. On `crates.io`, the `muda` package name is occupied by Tauri's desktop menu-bar library (`tauri-apps/muda`), which has no binary target and is unrelated to this tool. Always install via `install.sh` from GitHub Releases or via `cargo install --git` / `cargo install --path .` from `david-engelmann/muda`. This project's own package is named `muda-ai` on `crates.io` and `PyPI` (settled under `SB-43`); the installed binary and the Rust library are still named `muda`.
 
 ### Option A: Prebuilt Binary via `install.sh` (Recommended)
 
@@ -88,7 +88,7 @@ jobs:
           cat /tmp/rework-statement.json
 ```
 
-Note that `-o` writes to `/tmp/rework-statement.json` outside the checked-out worktree because `muda` refuses any `-o` path inside the repository it reads (`error, muda writes nothing inside the repository it reads`).
+Note that `-o` writes to `/tmp/rework-statement.json` outside the checked-out worktree because `muda` refuses any `-o` path that resolves inside the repository it reads (`error, muda writes nothing inside the repository it reads`).
 
 ---
 
@@ -126,7 +126,7 @@ Exact grammar rules:
 
 ### Priority 2: `revert` via Quoted Subject (`"join": "revert subject"`)
 
-If no revert trailer matched, tests whether the commit subject starts with `Revert "` and ends with `"` (with at least one character inside the quotes):
+If no revert trailer matched, tests whether the commit subject starts with `Revert "` and ends with `"` and is longer than the bare prefix (the check is `subject.len() > 8`, so `Revert ""` itself, at 9 bytes, also passes with an empty quoted subject):
 
 ```text
 Revert "<original commit subject>"
@@ -153,10 +153,11 @@ Exact grammar rules:
 
 ### Priority 4: `redone` via Same-Month Subject and Path Overlap
 
-If none of the explicit revert or fix-forward rules matched, checks earlier non-merge commits **inside the same UTC month window** (`earlier_window`):
+If none of the explicit revert or fix-forward rules matched, checks earlier commits **inside the same UTC month window** (`earlier_window`):
 
 - `candidate.subject == commit.subject` (exact string match), **and**
 - `candidate.paths` and `commit.paths` share at least one touched file path.
+- Every earlier in-window commit is a candidate, merge commits included: the non-merge rule governs which commits get classified, not which commits can be named as a cause. In real histories this changes nothing, because `git log --name-status` lists no touched paths for merge commits, so a merge candidate never satisfies the path-overlap test; a synthetic history built through the library API that puts touched paths on a merge commit can match it as a `redone` cause.
 - If one earlier commit in the month matches: `"class": "redone"`, `"join": "redone task"`, billed to that commit.
 - If multiple earlier commits in the month match: `"class": "redone"`, `"join": "redone task, earliest of several matches"`, billed to the **earliest** matching commit in the month.
 - Tasks whose first attempt occurred in an earlier calendar month are not classified as `redone`.
@@ -236,7 +237,7 @@ fn run_audit(repo_path: &str, month: &str, card_bytes: &[u8]) -> Result<Vec<u8>,
 | Exit Code | Meaning |
 | --- | --- |
 | `0` | Statement emitted cleanly to stdout or `-o <path>`, or `-h` / `--help` printed help. |
-| `1` | Refusal (`error, <reason>` on stderr, such as shallow repo, invalid `--month`, invalid `--rates`, or `-o` inside the read repo) or unrecoverable runtime failure. |
+| `1` | Refusal (`error, <reason>` on stderr, such as shallow repo, invalid `--month`, invalid `--rates`, or an `-o` path resolving inside the read repo) or unrecoverable runtime failure. |
 | `2` | CLI argument parse error (`argparse`-compatible usage and error diagnostic on stderr). |
 
 ---

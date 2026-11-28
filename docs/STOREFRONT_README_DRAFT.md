@@ -38,7 +38,7 @@ $ cd muda
 $ cargo install --path . --locked
 ```
 
-> Note: Do not run bare `cargo install muda` or `pip install muda` from public registries (`crates.io` `0.22.0` and `PyPI` `0.4.1` are unrelated packages); install from this repository or GitHub Releases until the replacement `crates.io` package name is finalized under `SB-43`.
+> Note: Do not run bare `cargo install muda` or `pip install muda` from public registries (`crates.io` `0.22.0` and `PyPI` `0.4.1` are unrelated packages); install from this repository or GitHub Releases. This project's own package name is `muda-ai` on `crates.io` and `PyPI` (settled under `SB-43`); the binary and library remain `muda`.
 
 ## Quickstart
 
@@ -67,7 +67,7 @@ $ muda statement --month 2026-01 --rates examples/rates.json demo
 
 - **Three rework joins**: `revert` joins by quoted subject or Git revert trailer across full history; `fix-forward` joins by `Fixes:` trailer across full history; `redone` joins by exact subject + shared touched paths within the stated month.
 - **Exact minor-unit pricing (`--rates`)**: Prices joined items only in exact integer minor units (`USD`, `EUR`, ...) alongside raw counts; `unjoined` items are reported with reasons and never silently billed.
-- **Repository write guard**: `-o` writes atomically through a sibling tempfile and refuses any path inside the repository being read (`error, muda writes nothing inside the repository it reads`).
+- **Repository write guard**: `-o` writes atomically through a sibling tempfile and refuses any path resolving inside the repository being read (`error, muda writes nothing inside the repository it reads`).
 
 ## Performance
 
@@ -75,13 +75,13 @@ $ muda statement --month 2026-01 --rates examples/rates.json demo
   <img src="media/benchmark-chart.svg" alt="benchmark profile" width="900">
 </p>
 
-Measured on Apple M3 Max (`--release`, `791.4 KiB` zero-dep binary; details in [docs/PERFORMANCE.md](PERFORMANCE.md)):
+Measured by the hosted `bench.yml` workflow on `ubuntu-latest` (indexed binary, `678.1 KiB`; details in [docs/PERFORMANCE.md](PERFORMANCE.md)):
 
-| Commits Reachable from `HEAD` | Tracked Modules | `muda statement` Latency | Effective Commit Scan Rate |
-| ---: | ---: | ---: | ---: |
-| `50` | `10` | `1631.77 ms` | `31 commits/s` |
-| `200` | `10` | `2180.49 ms` | `92 commits/s` |
-| `500` | `10` | `1101.31 ms` | `454 commits/s` |
+| Commits Reachable from `HEAD` | `muda statement` Latency | Effective Commit Scan Rate |
+| ---: | ---: | ---: |
+| `50` | `14.31 ms` | `3,494 commits/s` |
+| `250` | `18.67 ms` | `13,390 commits/s` |
+| `500` | `26.23 ms` | `19,062 commits/s` |
 
 ## Where `muda` Fits in the Retrospective Line
 
@@ -101,7 +101,7 @@ Measured on Apple M3 Max (`--release`, `791.4 KiB` zero-dep binary; details in [
 
 ## Status
 
-The statement command is complete at its contracted scope and runs as a Rust binary, with the Python of the first two rounds standing as its behavioral spec. The statement bills each item to the commit that caused it. Joining causes onward to the instruction, prompt, or agent behind the commit is not built yet. Closed perfection rounds, 33 of 100. A round counts only when a full cycle of work, audit, review, red team, and approval has closed.
+The statement command is complete at its contracted scope and runs as a Rust binary, with the Python of the first two rounds standing as its behavioral spec. The statement bills each item to the commit that caused it. Joining causes onward to the instruction, prompt, or agent behind the commit is not built yet. Closed perfection rounds, 34 of 100. A round counts only when a full cycle of work, audit, review, red team, and approval has closed.
 
 ## License
 

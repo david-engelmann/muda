@@ -8,7 +8,7 @@ Session telemetry (`flighttape`) ends the moment an agent exits: a 30-second run
 
 ## 1. Zero-Dependency Design
 
-`muda` compiles with **zero crate dependencies** (`[dependencies]` is empty) and invokes the system `git` binary with scrubbed redirect environment variables (`GIT_DIR`, `GIT_WORK_TREE`, `GIT_INDEX_FILE`, `GIT_OBJECT_DIRECTORY`, `GIT_ALTERNATE_OBJECT_DIRECTORIES`, `GIT_NAMESPACE`, `GIT_PREFIX`, `GIT_CEILING`), `GIT_GRAFT_FILE=/dev/null`, and `--no-replace-objects --no-optional-locks` to read commit metadata and touched paths deterministically.
+`muda` compiles with **zero crate dependencies** (`[dependencies]` is empty) and invokes the system `git` binary with nine scrubbed redirect environment variables (`GIT_DIR`, `GIT_WORK_TREE`, `GIT_INDEX_FILE`, `GIT_OBJECT_DIRECTORY`, `GIT_ALTERNATE_OBJECT_DIRECTORIES`, `GIT_NAMESPACE`, `GIT_PREFIX`, `GIT_CEILING`, `GIT_CEILING_DIRECTORIES`), `GIT_GRAFT_FILE` pointed at the null device (`/dev/null` on Unix, `NUL` on Windows), and `--no-replace-objects --no-optional-locks` to read commit metadata and touched paths deterministically.
 
 ## 2. The Three Rework Classes & Cause Joins
 
@@ -24,7 +24,7 @@ Floating-point currency math introduces rounding drift (`0.1 + 0.2 != 0.3`). `mu
 
 ## 4. Repository Write Guard
 
-Pointing `-o` anywhere inside the target Git repository being read (including via symlinks or relative traversal) exits `1` with `error, muda writes nothing inside the repository it reads`. Valid `-o` writes use a CSPRNG-named sibling temporary file and atomic rename.
+The guard resolves the `-o` path (following symlinks and relative traversal) and refuses it, exiting `1` with `error, muda writes nothing inside the repository it reads`, when the resolved path lies inside the target Git repository being read. The write itself lands on the path as spelled, through a CSPRNG-named sibling temporary file and an atomic rename, so an `-o` path that is itself a symlink standing inside the repository and pointing outside it passes the guard (its target resolves outside) and the rename replaces that symlink in place (SB-65a).
 
 ## 5. Position in the Retrospective Line
 

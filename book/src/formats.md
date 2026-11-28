@@ -54,3 +54,5 @@
   }
 }
 ```
+
+Commit SHAs in the example above are shortened with an ellipsis for display; on the wire every SHA is the full 40-character lowercase hex string the schemas require.
