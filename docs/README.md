@@ -25,3 +25,11 @@ Welcome to the documentation suite for `muda` (Japanese for *waste*), the zero-d
 
 - Schemas: [`../schema/rates.schema.json`](../schema/rates.schema.json), [`../schema/statement.schema.json`](../schema/statement.schema.json)
 - Example Rate Card: [`../examples/rates.json`](../examples/rates.json)
+
+## Distribution, Containers, Manual Page, and Reproducible Benchmarks
+
+- **Unix Installer**: [`../install.sh`](../install.sh) (`curl -fsSL https://raw.githubusercontent.com/david-engelmann/muda/main/install.sh | sh`)
+- **Windows PowerShell Installer**: [`../install.ps1`](../install.ps1) (`irm https://raw.githubusercontent.com/david-engelmann/muda/main/install.ps1 | iex`)
+- **Manual Page**: [`../man/muda.1`](../man/muda.1) (`man ./man/muda.1`)
+- **Container Image**: [`../Dockerfile`](../Dockerfile) (`docker build -t muda:local .`)
+- **Reproducible Scale Benchmark**: [`../scripts/bench.py`](../scripts/bench.py) (`python3 scripts/bench.py`)

@@ -106,3 +106,7 @@ The statement command is complete at its contracted scope and runs as a Rust bin
 ## License
 
 MIT. See the [LICENSE](https://github.com/david-engelmann/muda/blob/main/LICENSE) file.
+
+## Rust Library API Reference
+
+Programmatic callers embedding `muda` as a Rust library crate can browse the hosted `rustdoc` reference at [`https://david-engelmann.github.io/muda/api/muda/index.html`](https://david-engelmann.github.io/muda/api/muda/index.html) (or run `cargo doc --no-deps --open` locally).
