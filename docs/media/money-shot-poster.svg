@@ -6,7 +6,7 @@
   <circle cx="32" cy="31" r="6" fill="#EF4444"/>
   <circle cx="52" cy="31" r="6" fill="#F59E0B"/>
   <circle cx="72" cy="31" r="6" fill="#10B981"/>
-  <text x="106" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94A3B8">muda  --  verified CLI capture  (32 / 100 rounds)</text>
+  <text x="106" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94A3B8">muda  --  verified CLI capture</text>
   <rect x="24" y="68" width="912" height="25" rx="5" fill="#152036"/>
   <text x="34" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#F8FAFC">$ muda statement --month 2026-01 --rates examples/rates.json ./service-repo</text>
   <text x="34" y="115" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#FB923C">{ &quot;month&quot;: &quot;2026-01&quot;, &quot;window&quot;: { &quot;from&quot;: &quot;2026-01-01&quot;, &quot;to&quot;: &quot;2026-02-01&quot; }, &quot;commits_read&quot;: 6,</text>
@@ -22,5 +22,5 @@
   <text x="34" y="394" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#F87171">error, muda writes nothing inside the repository it reads   [exit 1]</text>
   <line x1="12" y1="492" x2="948" y2="492" stroke="#1E293B" stroke-width="1"/>
   <circle cx="32" cy="510" r="4.5" fill="#10B981"/>
-  <text x="44" y="514" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#FB923C">ITEMIZED STATEMENT  |  599.6 KiB LTO binary  |  500-commit DAG billed in 1101.31 ms (454 commits/s)</text>
+  <text x="44" y="514" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#FB923C">ITEMIZED STATEMENT  |  678.1 KiB binary  |  500-commit DAG billed in 26.23 ms (19,062 commits/s)</text>
 </svg>
