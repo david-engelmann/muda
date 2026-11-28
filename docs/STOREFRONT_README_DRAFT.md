@@ -9,7 +9,7 @@
   <a href="https://github.com/david-engelmann/muda/actions/workflows/ci.yml"><img src="https://github.com/david-engelmann/muda/actions/workflows/ci.yml/badge.svg" alt="ci"></a>
   <a href="https://github.com/david-engelmann/muda/actions/workflows/clean-install.yml"><img src="https://github.com/david-engelmann/muda/actions/workflows/clean-install.yml/badge.svg" alt="clean-install"></a>
   <a href="https://github.com/david-engelmann/muda/actions/workflows/docs.yml"><img src="https://github.com/david-engelmann/muda/actions/workflows/docs.yml/badge.svg" alt="docs"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-orange.svg" alt="MIT License"></a>
+  <a href="../LICENSE"><img src="https://img.shields.io/badge/license-MIT-orange.svg" alt="MIT License"></a>
 </p>
 
 # muda
@@ -38,7 +38,7 @@ $ cd muda
 $ cargo install --path . --locked
 ```
 
-> Note: Do not run bare `cargo install muda` from crates.io (which installs an unrelated GUI menu crate); install from this repository or GitHub Releases until `muda-cli` is published.
+> Note: Do not run bare `cargo install muda` or `pip install muda` from public registries (`crates.io` `0.22.0` and `PyPI` `0.4.1` are unrelated packages); install from this repository or GitHub Releases until the replacement `crates.io` package name is finalized under `SB-43`.
 
 ## Quickstart
 
@@ -65,7 +65,7 @@ $ muda statement --month 2026-01 --rates examples/rates.json demo
 
 ## Usage
 
-- **Three rework joins**: `revert` joins by quoted subject or Git revert trailer across full history; `fix-forward` joins by `Fixes:` trailer across full history; `redone` joins by normalized subject + shared touched paths within the stated month.
+- **Three rework joins**: `revert` joins by quoted subject or Git revert trailer across full history; `fix-forward` joins by `Fixes:` trailer across full history; `redone` joins by exact subject + shared touched paths within the stated month.
 - **Exact minor-unit pricing (`--rates`)**: Prices joined items only in exact integer minor units (`USD`, `EUR`, ...) alongside raw counts; `unjoined` items are reported with reasons and never silently billed.
 - **Repository write guard**: `-o` writes atomically through a sibling tempfile and refuses any path inside the repository being read (`error, muda writes nothing inside the repository it reads`).
 
@@ -101,7 +101,7 @@ Measured on Apple M3 Max (`--release`, `791.4 KiB` zero-dep binary; details in [
 
 ## Status
 
-The statement command is complete at its contracted scope and runs as a Rust binary, with the Python of the first two rounds standing as its behavioral spec. The statement bills each item to the commit that caused it. Joining causes onward to the instruction, prompt, or agent behind the commit is not built yet. Closed perfection rounds, 32 of 100. A round counts only when a full cycle of work, audit, review, red team, and approval has closed.
+The statement command is complete at its contracted scope and runs as a Rust binary, with the Python of the first two rounds standing as its behavioral spec. The statement bills each item to the commit that caused it. Joining causes onward to the instruction, prompt, or agent behind the commit is not built yet. Closed perfection rounds, 33 of 100. A round counts only when a full cycle of work, audit, review, red team, and approval has closed.
 
 ## License
 

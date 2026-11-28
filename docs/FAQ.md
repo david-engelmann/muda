@@ -1,7 +1,7 @@
 # Muda Frequently Asked Questions
 
 ### Why shouldn't I run `cargo install muda` or `pip install muda` from public registries?
-Both `crates.io/crates/muda` (a Tauri GUI menu bar library) and `pypi.org/project/muda` (a musical data augmentation library) are unrelated third-party packages. Install `muda` via `install.sh` from `david-engelmann/muda` GitHub Releases, or from source via `cargo install --git https://github.com/david-engelmann/muda` (until `muda-cli` is published on `crates.io`).
+Both `crates.io/crates/muda` (`0.22.0`, a Tauri GUI menu bar library) and `pypi.org/project/muda` (`0.4.1`, a musical data augmentation library) are unrelated third-party packages. Until the replacement `crates.io` package name is finalized under `SB-43` (preserving the `muda` binary and library target names), install `muda` via `install.sh` / GitHub Releases from `david-engelmann/muda` or from source via `cargo install --git https://github.com/david-engelmann/muda --locked`.
 
 ### Why did my CI job miss causes from last month?
 GitHub Actions `actions/checkout@v4` defaults to `fetch-depth: 1` (a single shallow commit). Always configure `fetch-depth: 0` when running `muda statement` in CI so `revert` and `fix-forward` trailers can join against earlier commits across month boundaries.

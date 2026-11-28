@@ -16,7 +16,7 @@ Session telemetry (`flighttape`) ends the moment an agent exits: a 30-second run
 | :--- | :--- | :--- | :--- |
 | **`revert`** | Standard `Revert "..."` subject or `This reverts commit <sha>` trailer | Whole reachable DAG (across prior months) | Recorded in `unjoined[]` with explicit reason |
 | **`fix-forward`** | Commit trailer `Fixes: <sha>` naming an earlier commit | Whole reachable DAG (across prior months) | Recorded in `unjoined[]` with explicit reason |
-| **`redone`** | Normalized commit subject repeats an earlier commit with overlapping file paths | Earlier commits **within the same stated month** | Not classified as redone across month boundaries |
+| **`redone`** | Exact commit subject repeats an earlier commit with overlapping file paths | Earlier commits **within the same stated month** | Not classified as redone across month boundaries |
 
 ## 3. Exact Integer Minor-Unit Pricing (`--rates`)
 

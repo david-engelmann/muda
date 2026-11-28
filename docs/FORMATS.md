@@ -43,12 +43,12 @@
     "currency": "USD",
     "items_priced": 1,
     "per_class": {
-      "revert": { "items": 1, "rate": "15.00", "amount": "15.00" },
+      "revert": { "rate": "15.00", "amount": "15.00" },
       "fix-forward": { "items": 0, "rate": "7.50", "amount": "0.00" },
       "redone": { "items": 0, "rate": "4.00", "amount": "0.00" }
     },
     "per_cause": [
-      { "cause": "6b103c2866...", "items": 1, "amount": "15.00" }
+      { "cause": "6b103c2866...", "amount": "15.00" }
     ],
     "total": "15.00"
   }

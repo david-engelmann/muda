@@ -69,7 +69,7 @@ def main() -> None:
         results = {
             "commits": args.commits,
             "statement_ms": ms,
-            "commits_per_sec": round(args.commits / (ms / 1000.0)),
+            "commits_per_sec": round(args.commits / (max(ms, 0.001) / 1000.0)),
         }
 
     if args.json:
