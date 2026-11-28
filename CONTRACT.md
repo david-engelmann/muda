@@ -10172,3 +10172,157 @@ SB-204: The Round 34 joints battery stands at
  across the boundary, draw, and joints
  batteries, with the differential and realistic
  accounts carried to the closure item.
+
+SB-205. Round 34 closes. The realistic battery
+ stands not completed at this round: its fresh
+ cycle, run on a wholly fresh corpus with no
+ checkpoint resume as charged from SB-200, lost
+ all three of its launches mid-build to runtime
+ restarts (the first with team-00 through
+ team-14 built and proven, killed at team-15 by
+ the restart near 2026-11-28T09:39Z; the second
+ with team-00 through team-11 built and proven,
+ killed at team-12 by the restart near
+ 2026-11-28T11:2xZ; the third with team-00
+ through team-09 built and proven, killed at
+ team-10 by the restart near 2026-11-28T14:09Z),
+ no statement ever running in any of them; the
+ whole account stands in the attempt history
+ below and the non-completion stands charged to
+ Round 35 as that round's first business. The
+ differential harness stands re-run at this
+ round on the base build and stands at 14 cases,
+ 240 steps, 0 failures on the batteries driver's
+ own pass, its first launch killed mid-run by
+ the runtime restart near 2026-11-28T07:28Z and
+ counted nowhere and its second launch whole.
+ The flighttape pin stands reconfirmed through
+ the API at commit
+ 74a83298aeb31c82e62b9fb0c613f5bc8600799e (tree
+ afd4d7d13520411e003762548fc79082a1b9cf6e,
+ exactly 50 blobs, assembled and SHA-verified);
+ its suite stands at 241 tests over 19 targets
+ (lib 3, binary unit 0, cli 22, compare 19,
+ convert 34, digest_cli 5, identity 13, json 8,
+ play 17, redaction 12, robustness 15, rollup
+ 22, scale 3, schema 5, screen 13, slice 24,
+ timestamps 1, validate 25, doc 0), summed from
+ the suite's own 19 test-result lines, and the
+ golden tape stands whole at 1,663 bytes, its
+ digest
+ cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+ verify exit 0. The gate chain stands as
+ follows: the base build stood under the base
+ gate (cargo test 25 paired as 23 integration
+ plus 2 unit, clippy clean, fmt exit 0, and the
+ debug build's md5
+ 35555e1f592a2477b218403a8648dfbe reproduced at
+ the sb34-scratch target path), launched
+ unwrapped at 2026-11-28T06:35:41Z, acquiring
+ the slot at 06:47:44Z, whole with every stage
+ clean on its first attempt, gate done
+ 2026-11-28T06:49:18Z; and the closure gate then
+ ran whole on the SB-204 head's tree,
+ 3d5a94c73b5d86d0cf20b24535e9d6ed894ea5a8 (the
+ head standing at
+ bde9a4c3d869172cfdf12359829ece763d76f483 before
+ this closure item; that tree differs from the
+ base tree only in CONTRACT.md), in SB-158's
+ construction: cargo test stands at 25 tests (23
+ integration, 2 unit) with 0 failures, clippy
+ clean, fmt exit 0 with an empty fmt log, the
+ debug build clean and its binary at
+ h34/target-closure/debug/muda with md5
+ 35555e1f592a2477b218403a8648dfbe, reproduced at
+ that target path; the boundary battery stands
+ at 11 cells, 0 failures; the draw battery at 14
+ cells, 0 failures; the joints battery at 9
+ cells, 0 failures; and the differential at 14
+ cases, 240 steps, 0 failures, every stage and
+ pass clean on its first attempt or launch of
+ the completing run (the gate launch of
+ 2026-11-28T14:12:48Z, its stages done
+ 2026-11-28T15:09:41Z; the gate's first launch
+ of 2026-11-28T11:46:05Z died still queued in
+ the restart near 2026-11-28T14:09Z and is
+ counted nowhere). The oracle stands verified
+ whole before reliance at this round (pristine
+ commit
+ 918dc7eb13bd3a5b0c3e644147170ad0bb1607e8, 13
+ blobs, tree
+ f331cd155f507c7013ccd6a3f5157670d80201f5),
+ re-verified at the second completion lane's own
+ hand; history.py and statement.py stand
+ byte-identical between pristine and the driven
+ copy in muda7-scratch/oracle-src, and the
+ driven copy differs from pristine in exactly
+ the three contracted lines. The attempt history
+ stands as follows in brief: the round ran under
+ the owner's scoped ruling, stated at the head
+ of the round's progress record and re-issued
+ expressly for the second completion lane's
+ seating, on inputs assembled fresh through the
+ API at the lanes' own target paths and verified
+ blob for blob before reliance (the base tree at
+ 21 of 21 blobs, the pin tree at 50 of 50, the
+ oracle whole, the closure tree at 21 of 21);
+ the round's execution ran under the shared
+ build slot through a day of heavy contention
+ and runtime restarts near 2026-11-28T07:28Z,
+ 09:39Z, 11:2xZ, and 14:09Z, and the round was
+ carried by three lanes in sequence, the build
+ lane landing SB-201 and the whole family on the
+ base before ending on a transport error at
+ 2026-11-28T11:26:01Z with the realistic's
+ second launch already dead in the 11:2xZ
+ restart, the first completion lane verifying
+ the banked state at its own hand, seating the
+ realistic's third launch detached, and stopping
+ by the book on a system execution-risk notice
+ flagging a tool result that carried the
+ directory-metadata listing of the lane's own
+ SB-65a fixture repositories, running no git and
+ no code inside the flagged tree and making no
+ further use of that result, and the second
+ completion lane landing SB-202 to SB-204,
+ assembling the closure tree fresh, and carrying
+ the closure gate and this closure; the base
+ gate ran whole on its single launch; the
+ differential's first launch was killed mid-run
+ by the 07:28Z restart, counted nowhere, and its
+ second ran whole; the realistic's three fresh
+ launches were each killed mid-build by a
+ restart, as the ledger above records, the fresh
+ cycle's bound exhausted with no statement ever
+ run in it; the closure gate's first launch died
+ still queued in the 14:09Z restart, counted
+ nowhere, and its second ran whole; every killed
+ or interrupted launch is counted nowhere, and
+ every runner carried the round's bounded
+ attempt count of three per segment. The full
+ attempt record stands at
+ sb34-scratch/attempts34.md and on the pull
+ request body. The codepoint scan over the trees
+ stands with the planted control counted first
+ (control U+2014 1, U+2013 1): the base tree at
+ 21 files, the closure tree at 21 files, and the
+ pin tree at 50 files, each at U+2014 0 and
+ U+2013 0, re-run at the second completion
+ lane's hand. /dev/full stands at major 1, minor
+ 7 at both the build lane's seating and the
+ second completion lane's seating, the genuine
+ character device in those sessions, its
+ session-variable shape, and nothing in this
+ round's accounting rests on a /dev/full write
+ either way. SB-11, SB-65a, SB-47, and SB-43
+ stand carried open by name, untouched, SB-65a
+ re-measured fresh on both arms at SB-202 as a
+ carried measurement and not as a fix. The
+ record stands at SB-1 to SB-205 with SB-143,
+ SB-169, and SB-185 outside as repair records.
+ The round's scratch stands durable at
+ ~/workspace/retro-line/sb34-scratch/ (the
+ differential fixture root is a temporary
+ directory under ~/workspace/retro-line by
+ design). The README rounds line moves to 34 of
+ 100 in this closure commit.
