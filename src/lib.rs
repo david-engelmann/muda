@@ -1,32 +1,38 @@
-//! muda: the second bill, the itemized
-//! statement of what a repository's history cost in
-//! rework. It reads one git repository, finds the
-//! commits whose work was reverted, fixed forward,
-//! or redone inside a month, and states them by
-//! cause (SB-1 to SB-16).
+//! `muda` audits a Git repository's non-merge commit history and emits a deterministic monthly
+//! rework statement (`revert`, `fix-forward`, and `redone` commits) attributed to causing commits
+//! and optionally priced in exact minor-unit decimal arithmetic.
 //!
-//! Round 3 is the Rust port. It consumes no sibling
-//! crate and takes no dependency: the git read is a
-//! subprocess and the rates card is read by a strict
-//! scanner in this crate (SB-18, SB-19, SB-20).
+//! `muda` takes zero external or sibling Rust crate dependencies, reading Git history through a
+//! scrubbed `git` subprocess ([`read_history`]) and never writing inside the repository it reads.
+//!
+//! ```text
+//! let commits = muda::read_history(&repo_units)?;
+//! let statement = muda::build_statement(&commits, &month_units)?;
+//! let rates = muda::load_rates_bytes(card_bytes)?;
+//! let priced = muda::price_statement(statement, &rates);
+//! ```
 
 pub mod card;
 pub mod cli;
 pub mod emit;
+#[doc(hidden)]
 pub mod helptext;
 pub mod history;
+#[doc(hidden)]
 pub mod pyrepr;
+#[doc(hidden)]
 pub mod repr_table;
 pub mod statement;
 pub mod util;
 pub mod value;
 
-/// The command line entry, in the cli module.
+pub use history::{read_history, Commit, Fail};
+pub use statement::{build_statement, load_rates_bytes, price_statement, Rates};
+pub use value::{Text, Value};
+
+/// Execute the `muda` command-line interface on a dedicated 512 MiB stack thread
+/// and return the process exit code (`0`, `1`, or `2`).
 pub fn run_cli() -> i32 {
-    // A generous stack on a spawned thread, the
-    // family precedent: parsed values nest as deep
-    // as their files, and cloning or dropping a deep
-    // value recurses with its depth.
     let child = std::thread::Builder::new()
         .stack_size(512 * 1024 * 1024)
         .spawn(crate::cli::run_cli)
