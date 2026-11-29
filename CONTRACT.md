@@ -11089,3 +11089,73 @@ SB-215 (joints battery, differential, pin suite,
  stand as the Round 21 copies driven byte for
  byte through this round's drivers, whose only
  changes are pointing values.
+
+SB-216 (closure). Round 36 closes. The Status
+ range stands at SB-1 to SB-216 with SB-143,
+ SB-169, and SB-185 standing outside it as
+ repair records, and the contract stands at
+ 499,061 bytes. This round's closure commit
+ moves three rounds lines together under the
+ owner's fold-hygiene direction recorded at
+ SB-211: the README's line, the book
+ introduction's (book/src/introduction.md), and
+ the storefront draft's
+ (docs/STOREFRONT_README_DRAFT.md), each to 36
+ of 100, ending the drift the Round 35 review's
+ two Minors named; no other file outside the
+ contract changes in the closure commit. The
+ closure gate stands executed whole in SB-158's
+ construction on the pre-closure head's tree
+ ec10939f50bbf6dd2c86d407a911babaa1adb86d, named
+ here in full: the tree assembled fresh through
+ the API at this lane's hand and verified blob
+ for blob (76 of 76) against the live listing
+ before the gate ran, differing from the
+ verified base tree only in CONTRACT.md. The
+ gate's single launch (2026-11-29T21:43:05Z)
+ queued behind verified sibling holds, acquired
+ the slot at 22:04:41Z, and stood done at
+ 22:36:43Z: cargo test clean on attempt 1 at 25
+ tests (2 unit and 23 integration), clippy clean
+ on attempt 1, fmt at exit 0 with an empty diff,
+ the debug build clean on attempt 1, the closure
+ binary at md5 b81860b09e32fe4109fe417dc138ee5d,
+ the DEBUG build the binary of record, standing
+ at the closure build's own target path and
+ reproducing the base build's value exactly, as
+ measured at both paths; the boundary battery at
+ 11 cells, the draw battery at 14 cells, and the
+ joints battery at 9 cells, each with no
+ failures on its first launch inside the gate,
+ and the differential at 14 cases and 240 steps
+ with no failures on its first launch.
+ Storefront item 3 stands PASSING: the
+ description stands byte-identical in the
+ repository description, the README lede, and
+ the Cargo.toml description, read live at this
+ round's seating in all three homes at 185
+ characters. Storefront item 8 stands NOT
+ PASSING: the repository homepage stands unset
+ and its topics stand at ai-agents,
+ observability, and rust, read live at this
+ closure. Storefront item 10 stands stated as
+ not rendered in this round's record, no
+ rendered check having been run. The closure
+ census at the pre-closure head itself stands at
+ 74 files scanned under the Python codepoint
+ scan, the planted control counted first, at
+ U+2014 0 and U+2013 0 over the assembled
+ closure tree. The verification family stands at
+ 34 battery cells (11 boundary, 14 draw, 9
+ joints) with no failures, the differential at
+ 14 cases and 240 steps with no failures, the
+ pin suite at 241 tests over its 19 result lines
+ with no failures, and the golden verified whole
+ by digest alone; the realistic stands not
+ completed on the exhausted bound of three
+ launches, its ledger whole at SB-212, and the
+ family total stands asserted nowhere in this
+ round. Round 37 opens from this closure, its
+ first business the realistic's completion in
+ the standing fresh form. SB-11 and SB-65a stand
+ carried open, untouched.
