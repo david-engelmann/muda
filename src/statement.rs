@@ -271,8 +271,8 @@ pub fn price_statement(document: Value, rates: &Rates) -> Value {
     let mut per_class_counts = [0u64; 3];
     let mut per_cause: Vec<Value> = Vec::new();
     let mut total = "0".to_string();
-    if let Some(causes) = document.get("causes").and_then(Value::as_array).cloned() {
-        for cause in &causes {
+    if let Some(causes) = document.get("causes").and_then(Value::as_array) {
+        for cause in causes {
             let mut cause_amount = "0".to_string();
             if let Some(items) = cause.get("items").and_then(Value::as_array) {
                 for item in items {
@@ -366,15 +366,56 @@ fn trailer_prefix(line: &str, revert: bool) -> Option<String> {
     }
 }
 
+struct HistoryIndex<'a> {
+    commits: &'a [Commit],
+    by_prefix7: std::collections::HashMap<&'a str, Vec<&'a Commit>>,
+    by_subject: std::collections::HashMap<&'a str, Vec<(usize, &'a Commit)>>,
+}
+
+impl<'a> HistoryIndex<'a> {
+    fn new(commits: &'a [Commit]) -> Self {
+        let mut by_prefix7: std::collections::HashMap<&'a str, Vec<&'a Commit>> =
+            std::collections::HashMap::with_capacity(commits.len());
+        let mut by_subject: std::collections::HashMap<&'a str, Vec<(usize, &'a Commit)>> =
+            std::collections::HashMap::with_capacity(commits.len());
+        for (idx, commit) in commits.iter().enumerate() {
+            if commit.sha.len() >= 7 && commit.sha.is_char_boundary(7) {
+                by_prefix7.entry(&commit.sha[..7]).or_default().push(commit);
+            }
+            by_subject
+                .entry(commit.subject.as_str())
+                .or_default()
+                .push((idx, commit));
+        }
+        Self {
+            commits,
+            by_prefix7,
+            by_subject,
+        }
+    }
+}
+
 fn resolve_prefix(
-    commits: &[Commit],
+    index: &HistoryIndex<'_>,
     prefix: &str,
     own_sha: &str,
 ) -> (Option<String>, Option<String>) {
-    let matches: Vec<&Commit> = commits
-        .iter()
-        .filter(|commit| commit.sha.starts_with(prefix) && commit.sha != own_sha)
-        .collect();
+    let matches: Vec<&Commit> = if prefix.len() >= 7 && prefix.is_char_boundary(7) {
+        match index.by_prefix7.get(&prefix[..7]) {
+            Some(bucket) => bucket
+                .iter()
+                .copied()
+                .filter(|commit| commit.sha.starts_with(prefix) && commit.sha != own_sha)
+                .collect(),
+            None => Vec::new(),
+        }
+    } else {
+        index
+            .commits
+            .iter()
+            .filter(|commit| commit.sha.starts_with(prefix) && commit.sha != own_sha)
+            .collect()
+    };
     if matches.len() == 1 {
         return (Some(matches[0].sha.clone()), None);
     }
@@ -400,7 +441,7 @@ fn resolve_prefix(
 
 fn trailer_item(
     commit: &Commit,
-    commits: &[Commit],
+    index: &HistoryIndex<'_>,
     lines: &[String],
     revert: bool,
     class: &'static str,
@@ -408,7 +449,7 @@ fn trailer_item(
 ) -> Option<Item> {
     for line in lines {
         if let Some(prefix) = trailer_prefix(line, revert) {
-            let (cause, reason) = resolve_prefix(commits, &prefix, &commit.sha);
+            let (cause, reason) = resolve_prefix(index, &prefix, &commit.sha);
             return Some(Item {
                 sha: commit.sha.clone(),
                 class,
@@ -423,21 +464,28 @@ fn trailer_item(
 
 fn classify(
     commit: &Commit,
-    commits: &[Commit],
-    earlier_all: &[Commit],
-    earlier_window: &[&Commit],
+    at: usize,
+    index: &HistoryIndex<'_>,
+    earlier_same_subject: Option<&[&Commit]>,
 ) -> Option<Item> {
     let lines = py_splitlines(&commit.body);
-    if let Some(found) = trailer_item(commit, commits, &lines, true, "revert", "revert trailer") {
+    if let Some(found) = trailer_item(commit, index, &lines, true, "revert", "revert trailer") {
         return Some(found);
     }
     let subject = &commit.subject;
     if subject.len() > 8 && subject.starts_with("Revert \"") && subject.ends_with('"') {
         let quoted = &subject[8..subject.len() - 1];
-        let candidates: Vec<&Commit> = earlier_all
-            .iter()
-            .filter(|candidate| candidate.subject == quoted)
-            .collect();
+        let candidates: Vec<&Commit> = index
+            .by_subject
+            .get(quoted)
+            .map(|entries| {
+                entries
+                    .iter()
+                    .take_while(|(idx, _)| *idx < at)
+                    .map(|(_, c)| *c)
+                    .collect()
+            })
+            .unwrap_or_default();
         if candidates.len() == 1 {
             return Some(Item {
                 sha: commit.sha.clone(),
@@ -460,40 +508,43 @@ fn classify(
             reason: Some(reason.to_string()),
         });
     }
-    if let Some(found) = trailer_item(
-        commit,
-        commits,
-        &lines,
-        false,
-        "fix-forward",
-        "fixes trailer",
-    ) {
+    if let Some(found) = trailer_item(commit, index, &lines, false, "fix-forward", "fixes trailer")
+    {
         return Some(found);
     }
-    let matches: Vec<&Commit> = earlier_window
-        .iter()
-        .copied()
-        .filter(|candidate| {
-            candidate.subject == commit.subject
-                && candidate
+    if let Some(candidates) = earlier_same_subject {
+        if !candidates.is_empty() && !commit.paths.is_empty() {
+            let own_paths: std::collections::HashSet<&str> =
+                commit.paths.iter().map(String::as_str).collect();
+            let mut match_count = 0usize;
+            let mut first_sha: Option<&str> = None;
+            for candidate in candidates {
+                if candidate
                     .paths
                     .iter()
-                    .any(|path| commit.paths.contains(path))
-        })
-        .collect();
-    if !matches.is_empty() {
-        let join = if matches.len() == 1 {
-            "redone task"
-        } else {
-            "redone task, earliest of several matches"
-        };
-        return Some(Item {
-            sha: commit.sha.clone(),
-            class: "redone",
-            join,
-            cause: Some(matches[0].sha.clone()),
-            reason: None,
-        });
+                    .any(|path| own_paths.contains(path.as_str()))
+                {
+                    if first_sha.is_none() {
+                        first_sha = Some(candidate.sha.as_str());
+                    }
+                    match_count += 1;
+                }
+            }
+            if let Some(cause_sha) = first_sha {
+                let join = if match_count == 1 {
+                    "redone task"
+                } else {
+                    "redone task, earliest of several matches"
+                };
+                return Some(Item {
+                    sha: commit.sha.clone(),
+                    class: "redone",
+                    join,
+                    cause: Some(cause_sha.to_string()),
+                    reason: None,
+                });
+            }
+        }
     }
     None
 }
@@ -547,48 +598,48 @@ pub fn build_statement(commits: &[Commit], month: &[u16]) -> Result<Value, Fail>
     let end = end_days as i128 * 86_400_000_000;
     let date_text = |y: i64, m: u32| format!("{:04}-{:02}-01", y, m);
     let merges = commits.iter().filter(|c| c.parents.len() > 1).count();
-    let in_window: Vec<&Commit> = commits
-        .iter()
-        .filter(|c| start <= c.author_micros && c.author_micros < end)
-        .collect();
+    let history_index = HistoryIndex::new(commits);
     let position: std::collections::HashMap<&str, usize> = commits
         .iter()
         .enumerate()
         .map(|(index, commit)| (commit.sha.as_str(), index))
         .collect();
+    let mut window_by_subject: std::collections::HashMap<&str, Vec<&Commit>> =
+        std::collections::HashMap::new();
     let mut items: Vec<Item> = Vec::new();
-    for commit in &in_window {
-        if commit.parents.len() > 1 {
+    for (at, commit) in commits.iter().enumerate() {
+        if !(start <= commit.author_micros && commit.author_micros < end) {
             continue;
         }
-        let at = position[commit.sha.as_str()];
-        let earlier_all = &commits[..at];
-        let earlier_window: Vec<&Commit> = in_window
-            .iter()
-            .copied()
-            .filter(|candidate| position[candidate.sha.as_str()] < at)
-            .collect();
-        if let Some(found) = classify(commit, commits, earlier_all, &earlier_window) {
-            items.push(found);
+        if commit.parents.len() <= 1 {
+            let earlier_same = window_by_subject
+                .get(commit.subject.as_str())
+                .map(Vec::as_slice);
+            if let Some(found) = classify(commit, at, &history_index, earlier_same) {
+                items.push(found);
+            }
         }
+        window_by_subject
+            .entry(commit.subject.as_str())
+            .or_default()
+            .push(commit);
     }
     // Causes keyed by the causing commit, in that
     // commit's read position order.
-    let mut cause_order: Vec<&str> = Vec::new();
+    let mut items_by_cause: std::collections::HashMap<&str, Vec<&Item>> =
+        std::collections::HashMap::new();
     for item in &items {
         if let Some(cause) = &item.cause {
-            if !cause_order.contains(&cause.as_str()) {
-                cause_order.push(cause.as_str());
-            }
+            items_by_cause.entry(cause.as_str()).or_default().push(item);
         }
     }
+    let mut cause_order: Vec<&str> = items_by_cause.keys().copied().collect();
     cause_order.sort_by_key(|cause| position[*cause]);
-    let mut causes_json = Vec::new();
-    let mut per_cause_counts: Vec<(Text, Value)> = Vec::new();
+    let mut causes_json = Vec::with_capacity(cause_order.len());
+    let mut per_cause_counts: Vec<(Text, Value)> = Vec::with_capacity(cause_order.len());
     for cause in &cause_order {
-        let entries: Vec<Value> = items
+        let entries: Vec<Value> = items_by_cause[cause]
             .iter()
-            .filter(|item| item.cause.as_deref() == Some(cause))
             .map(|item| {
                 object(vec![
                     ("sha", string(&item.sha)),
