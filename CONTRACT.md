@@ -10326,3 +10326,469 @@ SB-205. Round 34 closes. The realistic battery
  directory under ~/workspace/retro-line by
  design). The README rounds line moves to 34 of
  100 in this closure commit.
+
+SB-206 (Round 35 read-back). Round 34's pull
+ request 52 stands read back whole at this
+ lane's hand, its record settles here, and the
+ landed fold stands recorded whole in the same
+ item. The pull request merged through the
+ owner's Trunk queue as commit
+ bb406eb1ac4507999ce94bd06473c72ab8f47e7b at
+ 2026-11-28T18:44:04Z, a squash of head
+ 1760221503eb5fa29772c21de1f16b83497dc6d9 onto
+ base ce49fb1aeed02cabf759362239efdfd57114fdc5;
+ the merge commit's tree stands at
+ fb4b62817685affe9c73037f116dcb9641517dac, the
+ reviewed head's tree, verified at this lane's
+ hand from the merge commit itself. The contract
+ on main stood at 461,803 bytes at that landing.
+ The title stands in its standing form, SB-201
+ to SB-205: Round 34. The body stands at 25,309
+ characters in its final form: its release-notes
+ appendix at offset 24,816 spanning 493 measured
+ from its opening marker, the pair summing to
+ the body's length exactly, the appendix ending
+ at the body's end, and the owner's gate record
+ standing before the appendix at the landing.
+ The comment census at this lane's read stands
+ at three issue comments, no reviews, and no
+ review comments: the Trunk note, the review
+ shell, and the owner's enqueue comment, which
+ stands added at the landing; at the gate the
+ census stood at two issue comments, the enqueue
+ not yet posted. The Trunk note 7241363515
+ stands at 113 characters in its merged form.
+ The queue pull request 53 stands closed and
+ unmerged, its head on the queue branch. No
+ separate Trunk landing comment stands on the
+ pull request, and no separate landing comment
+ stands; the record stands as stated. The
+ continuous integration runs on the head (ci on
+ pull_request, ci on push, and the dynamic run)
+ and on the merge commit stand completed with
+ success. The review shell 7241366018 stands
+ settled at its true final form: 11,337
+ characters, last edited 2026-11-28T18:36:36Z,
+ read whole at this lane's hand, discharging the
+ charge the Round 34 body laid in its
+ moment-bounded form. In its final form the
+ shell states that no actionable comments were
+ generated in the recent review. Its walkthrough
+ describes the round accurately (the Round 33
+ read-back with the Round 33 gate graded in the
+ open and the red team's L9 Minor discharged
+ there, the boundary, draw, and joints battery
+ records at SB-202 to SB-204 with 34 cells and
+ no failures reported, the Round 34 closure at
+ SB-205 with the differential and flighttape
+ results, the gate outcomes, and the realistic
+ battery standing not completed and carried to
+ Round 35 as that round's first business, the
+ README count advancing to 34 of 100), its
+ change assessment stands at effort 2, Simple,
+ against the head commit, its merge risk stands
+ at Minimal with no merge-blocking risk found,
+ the risk-unassessed icon again lagging its
+ Minimal label as in the rounds before, and its
+ four pre-merge checks stand passed, the title
+ check passed with its terseness note standing
+ in the open (the title names the range and the
+ round but not what the change does). A
+ possibly-related-pull-requests section stands
+ in this shell's final form, naming pull request
+ 50. It selected the two changed files,
+ CONTRACT.md and README.md, reviewing the range
+ from the base to the head, Run ID
+ 75f4fdb2-a85e-4149-bd15-d0f38b5c16fa. Every
+ claim in the settled shell grades true against
+ the record at this lane's hand. The Round 34
+ gate grades against the three reports on disk
+ as follows. The spec axis returned REPAIR on
+ one Minor (its report at 17,594 bytes), F-1,
+ body and attempt history only: attempt-history
+ entry 2, transformed mechanically into the
+ body, printed the base tree's CONTRACT.md blob
+ as a0ca33fc at 443,703 bytes and its README.md
+ blob as e30bfb07 at 9,049 bytes, where the tree
+ the entry itself names (b0cf4f5b) holds
+ a35a6ed9 at 443,703 and 82f137ea at 8,944; the
+ entry's contract size and its Cargo.toml pair
+ (963d9457 at 100 bytes) stand exact, and no
+ item SB-201 to SB-205 and no Verified figure
+ rests on the two identifiers or the README
+ size, the gates having run on the base tree
+ assembled fresh through the API and verified
+ blob for blob against that tree itself. The
+ standards axis returned APPROVE with no
+ findings (8,632 bytes). The red team returned
+ APPROVE across two seatings (21,061 bytes): the
+ first seating stood down its execution limbs on
+ a system execution-risk notice and entered NOT
+ DISCHARGED, the correct handling, and the
+ completion seating, seated under the owner's
+ express re-issued scoped ruling, executed the
+ stood-down limbs whole at its own clean targets
+ and entered APPROVE. The owner's landing body
+ patch discharged F-1 in the standing form
+ (entry 2's figures corrected in place, the
+ appendix preserved, the pair recomputed on the
+ patched body), and no delta review was owed for
+ the body edit. The gate stands discharged whole
+ on all three axes, with no Critical and no
+ Major standing anywhere. The fold stands
+ recorded whole. Between Round 34's landing and
+ this round, the two Antigravity pull requests
+ the takeover charged to the owner were folded
+ in the charged order, cross-platform first.
+ Pull request 49 (cross-platform) merged as
+ 70f057a99d020d31c1cd90848b0168932818cbdf, its
+ head at
+ bc4076546cfd44d88e860309d15a5e4394465dec
+ carrying the owner's gate-aggregator commit:
+ the branch's matrix gate reported its checks
+ only with operating-system suffixes while the
+ branch ruleset requires the context gate, so
+ the required context never reported and the
+ queue admission waited; the aggregator job
+ named gate now stands in ci.yml, needing the
+ matrix and passing only when the matrix passes
+ on all three systems, and the pull request
+ merged on that head. Pull request 48
+ (launch-hygiene) then merged as
+ 29e1b37ec1bfd4f736202a0a425ea46259cae5bf at
+ 2026-11-29T00:27:50Z, its merge tree
+ e571a960a62b1d9419ebe70d9c4614a1c3f1c483 equal
+ to its head tree; its chain above Antigravity's
+ 855dda59 stands as be1efe12, the registry
+ settlement; fbe70bd1, the truth-audit doc
+ fixes; e33f2a36, the media SVGs; 7a181acf, the
+ media binaries; bb7c804a, the ci.yml resolution
+ making that file byte-identical to the landed
+ version; and 6b6573f6, the merge commit
+ bringing the landed main in, its Windows clippy
+ failure on the branch's pre-portability sources
+ disclosed on the pull request (the branch
+ changes no source files, so the failure could
+ never clear on the branch alone and says
+ nothing about the merged tree). The fold gate
+ grades from exactly the three reports at
+ takeover/muda-fold-reviews: the spec axis PASS
+ with no findings (14,991 bytes), the standards
+ axis APPROVE with no findings (12,110 bytes),
+ and the red team APPROVE with no findings at
+ any grade, every limb executed (9,381 bytes).
+ The name settlement stands as David's ruling of
+ 2026-11-28, executed in be1efe12: the package
+ name is muda-ai, verified free on crates.io and
+ on PyPI before the ruling, the library name and
+ the binary name stand unchanged as muda, the
+ binstall templates stand hardcoded to the muda
+ target forms, the release profile carries strip
+ = "symbols", and the package description stands
+ set to the README lede in the same step. SB-43
+ stands DISCHARGED by that settlement:
+ Cargo.toml stands at 686 bytes on main with the
+ description field standing, the description
+ byte-identical to the README lede, read live at
+ this lane's hand. SB-47 stands graded here as
+ the record stands and is carried no further:
+ its substance was a trim of the GitHub
+ description to the settled line, and at this
+ lane's live read the GitHub description, the
+ README lede, and the Cargo.toml description
+ stand byte-identical at 185 characters in all
+ three homes, the fold axes having verified the
+ same identity at their reads; the trim
+ substance stands satisfied on the record as it
+ stands. Round 35 opens from the folded base.
+ The base stands at the fold's landing: main at
+ 29e1b37ec1bfd4f736202a0a425ea46259cae5bf, tree
+ e571a960, 76 blobs, the contract at 461,803
+ bytes carrying the Status range SB-1 to SB-205
+ with SB-143, SB-169, and SB-185 standing
+ outside it as repair records, the README at 34
+ of 100, and Cargo.toml standing at 686 bytes
+ with the settlement in force, untouched by this
+ round. The carried items SB-11 and SB-65a stand
+ open and untouched, and this round re-measures
+ SB-65a fresh on both arms as a carried
+ measurement, amends nothing, and closes nothing
+ it was not charged to close. The realistic's
+ completion stands as this round's first
+ business, charged from SB-205: a fresh cycle on
+ a freshly built corpus with no checkpoint
+ resume, its whole ledger recorded whether it
+ completes or not.
+
+SB-207 (Round 35 boundary battery). The boundary
+ battery ran whole against the base build on its
+ first launch: 11 cells, no failures, the
+ battery total standing at 34 with the draw and
+ joints batteries at SB-208 and SB-209. The base
+ gate stands behind it: cargo test clean on its
+ first attempt at 25 tests (2 unit and 23
+ integration, the standing split held on the
+ folded sources), clippy clean on its first
+ attempt (checking muda-ai v0.1.0), rustfmt exit
+ 0 with an empty diff, the debug build clean on
+ its first attempt, and the DEBUG binary of
+ record at sb35-scratch/target/debug/muda
+ standing at md5
+ b81860b09e32fe4109fe417dc138ee5d, a new value
+ against Round 34's 35555e1f, the folded sources
+ having changed under the cross-platform work;
+ the new value stands as it stands and is the
+ value the closure gate reproduces at its own
+ path or reports otherwise. The seam figures
+ stand as the battery asserts them on both arms,
+ the port and the oracle. The spelled-parent
+ chain stands guard-governed: at 990 and at 991
+ links the guard refuses, and at 992 the run
+ stands in the crash class (the port's silent
+ exit 1, the oracle's RecursionError), the
+ guard's own bound and the resolver's recursion
+ meeting where they have always met. The
+ physical write travels the kernel's own
+ traversal apart from the guard (SB-62): the
+ write lands at exactly 40 links with the
+ statement byte-identical to the control, and at
+ 41 it refuses with the cannot-write line naming
+ the output path, nothing landed. A chain whose
+ head link is the output filename stands
+ resolver-traversed only: the write lands
+ replacing the head link at 40, at 41, and at
+ 991, the statement standing as a regular file
+ byte-identical to the control and the chain's
+ target untouched; at 991 onto the repository
+ the guard refuses and the head link stands; at
+ 992 the run stands in the crash class with the
+ head link and its target both untouched. The
+ SB-65a cell stands re-measured fresh on both
+ arms as a carried measurement, reproduced
+ exactly: a single link inside the repository as
+ the output filename, pointing at an outside
+ file, passes the guard on both implementations,
+ the statement lands replacing the link inside
+ the repository, and the outside file stands
+ unwritten. The fixture state stands verified by
+ directory metadata alone: the statement file a
+ regular file at 630 bytes inside each
+ repository copy, not a link, and the outside
+ file at its original 8 bytes on both arms.
+ SB-11 stands unqualified against this landing,
+ as it has stood since the measurement first
+ landed: the contract's no-write-outside
+ sentence and this contracted landing do not
+ reconcile, the amendment is the owner's
+ direction call, and this round amends nothing.
+ SB-11 and SB-65a stand carried open by name.
+
+SB-208 (Round 35 draw battery). The draw battery
+ ran whole against the base build on its first
+ launch: 14 cells, no failures, in SB-77's
+ enumeration, the battery total standing at 34
+ with the boundary battery at SB-207 and the
+ joints battery at SB-209. A model of the draw
+ written from the contract text stands pinned
+ against the four unit vectors in src/cli.rs
+ before any cell runs (SB-56), and the draw
+ carries operating-system entropy per candidate,
+ as it has since SB-56 settled the constant-seed
+ defect. The cells stand as enumerated. The
+ plain control cell lands byte-identical under
+ no interposition. The entropy device open
+ refused, the port refuses before any create,
+ and a short read of five bytes refuses the same
+ way; the oracle lands under both arms, the
+ asymmetry standing as contracted. The
+ clock-only plants stand inert at both readings
+ (1700000000 seconds and 123456789 nanoseconds
+ at pid 1; 1800000000 seconds and 987654321
+ nanoseconds at pid 250), pid genuineness proven
+ from inside the namespace, and the oracle lands
+ under the frozen clock at pid 1 with the same
+ 64 planted. The positive control refuses with
+ all 64 candidates computed under a fixed
+ nonzero entropy block planted; the first
+ planted candidate removed, the write lands; the
+ last, the 64th, removed, the write lands; the
+ block zeroed, the clock-only sequence's plants
+ refuse; the pre-epoch posture with no plants
+ lands byte-identical, and with the 64
+ candidates computed from the constant seed term
+ planted under the fixed block, the write
+ refuses. The draw's law stands reproduced whole
+ on the folded sources: entropy is read per
+ candidate from the operating system, a
+ candidate already computed is refused, and no
+ clock reading moves the draw.
+
+SB-209 (Round 35 joints battery). The joints
+ battery ran whole against the base build on its
+ first launch: 9 cells, no failures, the battery
+ total standing at 34 with the boundary battery
+ at SB-207 and the draw battery at SB-208. The
+ differential ran whole on the same build on its
+ first launch: 14 cases, 240 steps, no failures,
+ the port and the oracle standing byte-identical
+ at every step. The flighttape pin suite ran
+ whole against the pinned tree assembled fresh
+ through the API and verified 50 of 50: 241
+ tests summed from its own 19 result lines, the
+ screen target's 13 among them, suite exit 0 and
+ convert exit 0, the golden tape whole at 1,663
+ bytes with digest
+ cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+ matching the contracted digest, and verify exit
+ 0. The joints cells stand as enumerated. A
+ priced statement never counts: over the one
+ fixture (a revert, a fix-forward, and a redone
+ item, all three joined), the priced document on
+ both implementations is the unpriced counts
+ document with the priced section added and
+ nothing else moved, the totals standing
+ identical between the priced and unpriced
+ documents, items_priced counting only the three
+ joined items, and the priced total closing at
+ 13.43 under the fixture card. Duplicate keys
+ refuse by name at a nested level on both
+ surfaces that exist, the file surface and the
+ /dev/stdin surface: a key repeated inside a
+ class's object value inside per_item refuses as
+ names amount twice, and a key repeated inside
+ an object nested in an array value under an
+ unknown key refuses as names k twice,
+ byte-identically on both implementations and
+ across surfaces. The rate bound stands on both
+ surfaces: a rate's integer part at exactly 30
+ digits prices on both implementations on both
+ surfaces, and at 31 digits refuses under the
+ form line naming the rate as written on both.
+ The counting joints hold on the folded sources:
+ counts only on unpriced statements, prices only
+ where the card joins, and no key read twice
+ anywhere.
+
+SB-210 (Round 35 closure). The record stands at
+ SB-1 to SB-210, with SB-143, SB-169, and SB-185
+ standing outside that range as repair records.
+ The README rounds line moves to 35 of 100 in
+ this commit alone. Cargo.toml stands untouched
+ by the round at 686 bytes, the fold's
+ settlement in force (package muda-ai, library
+ and binary muda, the description byte-identical
+ to the README lede at 185 characters, read live
+ at this lane's hand in all three of its homes).
+ SB-43 stands discharged and SB-47 graded
+ satisfied in SB-206 and are carried no further.
+ SB-11 and SB-65a stand carried open by name,
+ untouched: SB-65a re-measured fresh on both
+ arms at SB-207 and reproduced exactly, and
+ SB-11 stands unqualified against it, its
+ amendment the owner's direction call, this
+ round amending nothing. The base gate ran whole
+ on the folded base tree e571a960, assembled
+ fresh through the API at ~/workspace/muda-r35
+ and verified 76 of 76 blobs: cargo test clean
+ on its first attempt at 25 tests (23
+ integration and 2 unit, the standing split held
+ on the folded sources), clippy clean on its
+ first attempt (checking muda-ai v0.1.0),
+ rustfmt exit 0 with an empty diff, the debug
+ build clean on its first attempt, and the DEBUG
+ binary of record at
+ sb35-scratch/target/debug/muda standing at md5
+ b81860b09e32fe4109fe417dc138ee5d, a new value
+ against Round 34's 35555e1f, the folded sources
+ having changed under the cross-platform work.
+ The batteries ran on the base build, each on
+ its first launch: boundary 11 cells, draw 14
+ cells, joints 9 cells, no failures anywhere,
+ the battery total at 34; the differential at 14
+ cases, 240 steps, no failures. The flighttape
+ pin suite ran whole against the pinned tree
+ assembled fresh through the API and verified 50
+ of 50: 241 tests summed from its own 19 result
+ lines, the screen target's 13 among them, suite
+ exit 0 and convert exit 0, the golden tape
+ whole at 1,663 bytes with digest
+ cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+ matching the contracted digest, and verify exit
+ 0. The oracle pristine commit
+ 918dc7eb13bd3a5b0c3e644147170ad0bb1607e8 stands
+ verified whole through the API (13 blobs, tree
+ f331cd155f507c7013ccd6a3f5157670d80201f5),
+ history.py and statement.py byte-identical to
+ the driven copy, the driven copy differing in
+ exactly the three contracted lines. The closure
+ gate ran whole in SB-158's construction on the
+ SB-209 head's tree
+ 76517ed954dc0bc0ba5eccabeac5aee9932cbf32, the
+ head 8ee7fe7f1f1022bbb7f0fc7af631e7a268b7d824
+ before this item, that tree differing from the
+ verified base tree only in CONTRACT.md
+ (verified path by path at this lane's hand),
+ assembled fresh through the API at
+ sb35-scratch/closure-tree and verified 76 of
+ 76: cargo test 25 tests (2 unit and 23
+ integration), no failures, clean on attempt 1;
+ clippy clean on attempt 1; fmt exit 0 with an
+ empty diff; the debug build clean on attempt 1,
+ its binary at h35/target-closure/debug/muda at
+ md5 b81860b09e32fe4109fe417dc138ee5d, the base
+ value reproduced exactly at the closure path;
+ the boundary battery at 11 cells, the draw
+ battery at 14 cells, the joints battery at 9
+ cells, and the differential at 14 cases, 240
+ steps, no failures anywhere, each pass done on
+ its first launch of the completing run (gate
+ launch 2026-11-29T07:08:55Z, stages done
+ 2026-11-29T08:04:17Z). The gate's seating
+ history stands whole in the attempt record: its
+ first three launches died queued in the night's
+ restarts having executed no stage and are
+ counted nowhere; its fourth launch ran its
+ cargo stages clean and its draw, joints, and
+ differential passes, but its boundary pass
+ exhausted on a machinery pointing defect of
+ this lane's adaptation (the closure driver
+ still naming Round 34's target path, the
+ battery process dying on a missing file before
+ any cell ran), and that launch's figures stand
+ superseded whole by the completing launch's, no
+ figure of it cited anywhere. Codepoint scans,
+ Python, the planted control counted first at 1
+ and 1: the base tree at 74 files, U+2014 0 and
+ U+2013 0; the closure tree at 74 files, U+2014
+ 0 and U+2013 0; the pin tree at 50 files,
+ U+2014 0 and U+2013 0. The realistic battery
+ stands not completed at Round 35. It ran as
+ this round's first business, charged from
+ SB-205, fresh on a wholly fresh corpus with no
+ checkpoint resume (the corpus standing at 24
+ repositories and 3,648 commits by its
+ construction, proven from git as each team
+ builds). Launch 1 (2026-11-29T02:26:23Z) built
+ and proved team-00 and team-01 and was killed
+ mid-build at team-02 by the runtime restart
+ near 02:43Z. Launch 2 (2026-11-29T02:48:08Z)
+ built and proved team-00 through team-14 and
+ was killed mid-build at team-15 by the restart
+ near 04:30Z. Launch 3 (2026-11-29T04:32:58Z)
+ built and proved team-00 through team-18 and
+ was killed mid-build at team-19 by the restart
+ near 06:47Z. No statement ever ran on the fresh
+ form in any launch, no exit line stands for any
+ of them, and each launch's partial build counts
+ nowhere. The bound of three disclosed launches
+ stands exhausted, no fourth launch stands
+ anywhere, and the realistic's completion stands
+ charged to Round 36 as that round's first
+ business. The round total of 694 cells (the
+ batteries' 34 plus the realistic's 660: 288
+ unpriced, 288 priced, 60 price-book, and 24
+ output-file) is asserted nowhere at this round.
+ Round 35 closes on the family, the pin, the
+ differential, and the two gates as recorded
+ here, with the realistic's ledger standing
+ whole in the open.
