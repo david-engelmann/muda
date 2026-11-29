@@ -10582,3 +10582,43 @@ SB-207 (Round 35 boundary battery). The boundary
  reconcile, the amendment is the owner's
  direction call, and this round amends nothing.
  SB-11 and SB-65a stand carried open by name.
+
+SB-208 (Round 35 draw battery). The draw battery
+ ran whole against the base build on its first
+ launch: 14 cells, no failures, in SB-77's
+ enumeration, the battery total standing at 34
+ with the boundary battery at SB-207 and the
+ joints battery at SB-209. A model of the draw
+ written from the contract text stands pinned
+ against the four unit vectors in src/cli.rs
+ before any cell runs (SB-56), and the draw
+ carries operating-system entropy per candidate,
+ as it has since SB-56 settled the constant-seed
+ defect. The cells stand as enumerated. The
+ plain control cell lands byte-identical under
+ no interposition. The entropy device open
+ refused, the port refuses before any create,
+ and a short read of five bytes refuses the same
+ way; the oracle lands under both arms, the
+ asymmetry standing as contracted. The
+ clock-only plants stand inert at both readings
+ (1700000000 seconds and 123456789 nanoseconds
+ at pid 1; 1800000000 seconds and 987654321
+ nanoseconds at pid 250), pid genuineness proven
+ from inside the namespace, and the oracle lands
+ under the frozen clock at pid 1 with the same
+ 64 planted. The positive control refuses with
+ all 64 candidates computed under a fixed
+ nonzero entropy block planted; the first
+ planted candidate removed, the write lands; the
+ last, the 64th, removed, the write lands; the
+ block zeroed, the clock-only sequence's plants
+ refuse; the pre-epoch posture with no plants
+ lands byte-identical, and with the 64
+ candidates computed from the constant seed term
+ planted under the fixed block, the write
+ refuses. The draw's law stands reproduced whole
+ on the folded sources: entropy is read per
+ candidate from the operating system, a
+ candidate already computed is refused, and no
+ clock reading moves the draw.
