@@ -10668,3 +10668,127 @@ SB-209 (Round 35 joints battery). The joints
  counts only on unpriced statements, prices only
  where the card joins, and no key read twice
  anywhere.
+
+SB-210 (Round 35 closure). The record stands at
+ SB-1 to SB-210, with SB-143, SB-169, and SB-185
+ standing outside that range as repair records.
+ The README rounds line moves to 35 of 100 in
+ this commit alone. Cargo.toml stands untouched
+ by the round at 686 bytes, the fold's
+ settlement in force (package muda-ai, library
+ and binary muda, the description byte-identical
+ to the README lede at 185 characters, read live
+ at this lane's hand in all three of its homes).
+ SB-43 stands discharged and SB-47 graded
+ satisfied in SB-206 and are carried no further.
+ SB-11 and SB-65a stand carried open by name,
+ untouched: SB-65a re-measured fresh on both
+ arms at SB-207 and reproduced exactly, and
+ SB-11 stands unqualified against it, its
+ amendment the owner's direction call, this
+ round amending nothing. The base gate ran whole
+ on the folded base tree e571a960, assembled
+ fresh through the API at ~/workspace/muda-r35
+ and verified 76 of 76 blobs: cargo test clean
+ on its first attempt at 25 tests (23
+ integration and 2 unit, the standing split held
+ on the folded sources), clippy clean on its
+ first attempt (checking muda-ai v0.1.0),
+ rustfmt exit 0 with an empty diff, the debug
+ build clean on its first attempt, and the DEBUG
+ binary of record at
+ sb35-scratch/target/debug/muda standing at md5
+ b81860b09e32fe4109fe417dc138ee5d, a new value
+ against Round 34's 35555e1f, the folded sources
+ having changed under the cross-platform work.
+ The batteries ran on the base build, each on
+ its first launch: boundary 11 cells, draw 14
+ cells, joints 9 cells, no failures anywhere,
+ the battery total at 34; the differential at 14
+ cases, 240 steps, no failures. The flighttape
+ pin suite ran whole against the pinned tree
+ assembled fresh through the API and verified 50
+ of 50: 241 tests summed from its own 19 result
+ lines, the screen target's 13 among them, suite
+ exit 0 and convert exit 0, the golden tape
+ whole at 1,663 bytes with digest
+ cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+ matching the contracted digest, and verify exit
+ 0. The oracle pristine commit
+ 918dc7eb13bd3a5b0c3e644147170ad0bb1607e8 stands
+ verified whole through the API (13 blobs, tree
+ f331cd155f507c7013ccd6a3f5157670d80201f5),
+ history.py and statement.py byte-identical to
+ the driven copy, the driven copy differing in
+ exactly the three contracted lines. The closure
+ gate ran whole in SB-158's construction on the
+ SB-209 head's tree
+ 76517ed954dc0bc0ba5eccabeac5aee9932cbf32, the
+ head 8ee7fe7f1f1022bbb7f0fc7af631e7a268b7d824
+ before this item, that tree differing from the
+ verified base tree only in CONTRACT.md
+ (verified path by path at this lane's hand),
+ assembled fresh through the API at
+ sb35-scratch/closure-tree and verified 76 of
+ 76: cargo test 25 tests (2 unit and 23
+ integration), no failures, clean on attempt 1;
+ clippy clean on attempt 1; fmt exit 0 with an
+ empty diff; the debug build clean on attempt 1,
+ its binary at h35/target-closure/debug/muda at
+ md5 b81860b09e32fe4109fe417dc138ee5d, the base
+ value reproduced exactly at the closure path;
+ the boundary battery at 11 cells, the draw
+ battery at 14 cells, the joints battery at 9
+ cells, and the differential at 14 cases, 240
+ steps, no failures anywhere, each pass done on
+ its first launch of the completing run (gate
+ launch 2026-11-29T07:08:55Z, stages done
+ 2026-11-29T08:04:17Z). The gate's seating
+ history stands whole in the attempt record: its
+ first three launches died queued in the night's
+ restarts having executed no stage and are
+ counted nowhere; its fourth launch ran its
+ cargo stages clean and its draw, joints, and
+ differential passes, but its boundary pass
+ exhausted on a machinery pointing defect of
+ this lane's adaptation (the closure driver
+ still naming Round 34's target path, the
+ battery process dying on a missing file before
+ any cell ran), and that launch's figures stand
+ superseded whole by the completing launch's, no
+ figure of it cited anywhere. Codepoint scans,
+ Python, the planted control counted first at 1
+ and 1: the base tree at 74 files, U+2014 0 and
+ U+2013 0; the closure tree at 74 files, U+2014
+ 0 and U+2013 0; the pin tree at 50 files,
+ U+2014 0 and U+2013 0. The realistic battery
+ stands not completed at Round 35. It ran as
+ this round's first business, charged from
+ SB-205, fresh on a wholly fresh corpus with no
+ checkpoint resume (the corpus standing at 24
+ repositories and 3,648 commits by its
+ construction, proven from git as each team
+ builds). Launch 1 (2026-11-29T02:26:23Z) built
+ and proved team-00 and team-01 and was killed
+ mid-build at team-02 by the runtime restart
+ near 02:43Z. Launch 2 (2026-11-29T02:48:08Z)
+ built and proved team-00 through team-14 and
+ was killed mid-build at team-15 by the restart
+ near 04:30Z. Launch 3 (2026-11-29T04:32:58Z)
+ built and proved team-00 through team-18 and
+ was killed mid-build at team-19 by the restart
+ near 06:47Z. No statement ever ran on the fresh
+ form in any launch, no exit line stands for any
+ of them, and each launch's partial build counts
+ nowhere. The bound of three disclosed launches
+ stands exhausted, no fourth launch stands
+ anywhere, and the realistic's completion stands
+ charged to Round 36 as that round's first
+ business. The round total of 694 cells (the
+ batteries' 34 plus the realistic's 660: 288
+ unpriced, 288 priced, 60 price-book, and 24
+ output-file) is asserted nowhere at this round.
+ Round 35 closes on the family, the pin, the
+ differential, and the two gates as recorded
+ here, with the realistic's ledger standing
+ whole in the open.
