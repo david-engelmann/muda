@@ -10792,3 +10792,181 @@ SB-210 (Round 35 closure). The record stands at
  differential, and the two gates as recorded
  here, with the realistic's ledger standing
  whole in the open.
+
+SB-211 (Round 36 read-back). Round 35's pull
+ request 56 stands read back whole at this
+ lane's hand, its record settles here, and the
+ Round 35 gate stands graded in the same item.
+ The pull request merged through the owner's
+ Trunk queue as commit
+ 6e9314b85382225237400100db5a2c321117067e at
+ 2026-11-29T13:16:46Z, a squash of head
+ 0c4cceb76b9e2b21ed9150df270450182c9ac58b onto
+ base 29e1b37ec1bfd4f736202a0a425ea46259cae5bf;
+ the merge commit's tree stands at
+ 7425331760026fa1fc6ea30d30ad13409075857b, the
+ reviewed head's tree, verified at this lane's
+ hand from the merge commit itself. The contract
+ on main stood at 482,751 bytes at that landing.
+ The title stands in its standing form, SB-206
+ to SB-210: Round 35. The body stands at 29,401
+ characters in its final form: its release-notes
+ appendix at offset 28,834 spanning 567 measured
+ from its opening marker, the pair summing to
+ the body's length exactly, the appendix ending
+ at the body's end, and the owner's gate record
+ standing before the appendix at the landing.
+ The comment census at this lane's read stands
+ at three issue comments, one review, and one
+ review comment: the Trunk note, the review
+ shell, and the owner's enqueue comment, which
+ stands added at the landing; at the gate the
+ census stood at two issue comments, one review,
+ and one review comment, the enqueue not yet
+ posted. The Trunk note 7252900220 stands at 113
+ characters in its merged form, last edited at
+ the merge. The owner's enqueue comment
+ 7256313702 stands at 12 characters, posted
+ 2026-11-29T13:08:05Z and never edited. The
+ queue pull request 57 stands closed and
+ unmerged, its head on the queue branch. No
+ separate Trunk landing comment stands on the
+ pull request, and no separate landing comment
+ stands; the record stands as stated. The
+ continuous integration runs on the head stand
+ completed with success whole (the gate
+ aggregator and its three-system matrix, the
+ bench, the clean archive smoke on both systems,
+ the mdBook and rustdoc build, CodeQL and the
+ three Analyze runs, CodeRabbit, and the Trunk
+ Merge Queue check, the Pages deploy skipped).
+ On the merge commit the ci, bench, and
+ clean-install push runs stand completed with
+ success, and the docs push run's build job
+ stands failed at its Configure GitHub Pages
+ step alone, a hosting setting with no docs
+ content behind it, its deploy job skipped; no
+ other run on the merge commit stands failed.
+ The review shell 7252902110 stands settled at
+ its true final form: 9,700 characters, last
+ edited 2026-11-29T13:08:08Z, read whole at this
+ lane's hand, discharging the charge the Round
+ 35 body laid in its moment-bounded form. In its
+ final form the shell's walkthrough describes
+ the round accurately (the Round 35 read-back
+ with the fold recorded whole, SB-43 discharged
+ and SB-47 graded satisfied, the boundary, draw,
+ and joints battery records at 34 cells with no
+ failures reported, the realistic standing not
+ completed and charged to Round 36 as that
+ round's first business, the README count
+ advancing to 35 of 100), its change assessment
+ stands at effort 3, Moderate, against the head
+ commit, its merge risk stands at Low with its
+ merge-risk section carrying the two
+ rounds-count observations (the book
+ introduction and the storefront draft still
+ reporting 34 closed rounds), and its four
+ pre-merge checks stand passed, the title check
+ passed with its partial-descriptiveness note
+ standing in the open (the title names the range
+ and the round but not what the records
+ contain). A possibly-related-pull-requests
+ section stands in this shell's final form,
+ naming pull requests 50, 21, and 14. It
+ selected the two changed files, CONTRACT.md and
+ README.md, reviewing the range from the base to
+ the head, and its finishing touches stand
+ unacted. No Addressed in commit line stands
+ anywhere on the pull request. Every claim in
+ the settled shell grades true against the
+ record at this lane's hand. The one review
+ 6102028789 (COMMENTED, 3,825 characters) and
+ the one review comment 4730593292 (3,661
+ characters, on README.md) stand read to their
+ ends at this lane's hand. Two actionable
+ comments stand, both Minor, both verified true
+ against the tree at the Round 35 lane's hand
+ and dismissed there on the charged-scope
+ reason, the round's file set standing at
+ CONTRACT.md and the README's rounds line alone:
+ the book introduction
+ (book/src/introduction.md, line 104) reporting
+ 34 closed rounds where the README reported 35,
+ and the storefront draft
+ (docs/STOREFRONT_README_DRAFT.md, line 104)
+ reporting 34 with the same mismatch. The Round
+ 35 body charged the sync-or-pin decision to
+ this round's read-back, and it stands decided
+ and executed here: sync, on the owner's
+ direction, on the ground that the book and the
+ draft carry the README's own status paragraph
+ and the drift therefore recurs at every closure
+ while only the README moves. This round's
+ closure commit accordingly moves three rounds
+ lines together, the README's, the book
+ introduction's, and the storefront draft's,
+ each to 36 of 100, and that three-file closure
+ stands charged as this round's spec, not as
+ scope creep. No other finding stands anywhere
+ in the review. The Round 35 gate grades against
+ exactly the four reports on disk at
+ sb35-reviews as follows. The spec axis returned
+ PASS with no findings (its report at 13,068
+ bytes). The standards axis returned APPROVE
+ with no findings (13,052 bytes). The red team
+ stands in three seatings, stated honestly in
+ one passage: the first seating (13,051 bytes)
+ executed its L1, L2, L4, L5, and L6 limbs
+ whole, each at PASS with no findings, and
+ stopped during L3 when a system execution-risk
+ notice flagged a tool result of its own
+ carrying the battery logs and a directory
+ listing of its own fixture repositories,
+ entering NOT DISCHARGED with no figures adopted
+ from the flagged result, the correct handling
+ of that notice; the first completion seating,
+ seated under the owner's express re-issued
+ scoped ruling, executed L3's three batteries
+ whole at its own hand (boundary 11 cells, draw
+ 14 cells, joints 9 cells, no failures, its logs
+ banked in its own scratch) and ended on a
+ transport failure before any report stood, its
+ differential never executed; the second
+ completion seating (12,036 bytes), seated under
+ the same re-issued ruling, re-executed the
+ three batteries at its own hand in
+ figure-for-figure agreement with the first
+ completion seating's banked logs, executed the
+ differential whole (14 cases, 240 steps, no
+ failures), the pin suite at 241 tests over its
+ 19 result lines, and the golden whole by digest
+ alone, and reproduced the binary md5
+ b81860b09e32fe4109fe417dc138ee5d outright at
+ its own target path, returning APPROVE with no
+ findings at any grade. The gate stands FULLY
+ CLEAN on all three axes, with no Critical and
+ no Major standing anywhere. Round 36 opens from
+ the landed main. The base stands at main
+ 6e9314b85382225237400100db5a2c321117067e, tree
+ 7425331760026fa1fc6ea30d30ad13409075857b, 76
+ blobs, the contract at 482,751 bytes carrying
+ the Status range SB-1 to SB-210 with SB-143,
+ SB-169, and SB-185 standing outside it as
+ repair records, the README at 35 of 100, and
+ Cargo.toml standing at 686 bytes with the
+ fold's settlement in force (package muda-ai,
+ library and binary muda, the description
+ byte-identical to the README lede at 185
+ characters, read live at this lane's hand in
+ all three of its homes), untouched by this
+ round. The carried items SB-11 and SB-65a stand
+ open and untouched, and this round re-measures
+ SB-65a fresh on both arms as a carried
+ measurement, amends nothing, and closes nothing
+ it was not charged to close. The realistic's
+ completion stands as this round's first
+ business at SB-212, charged from SB-210: a
+ fresh cycle on a freshly built corpus with no
+ checkpoint resume, its whole ledger recorded
+ whether it completes or not.
