@@ -11062,3 +11062,30 @@ SB-214 (draw battery). The draw battery stands
  the Round 21 copies driven byte for byte
  through this round's driver, whose only changes
  are pointing values.
+
+SB-215 (joints battery, differential, pin suite,
+ golden). The joints battery stands executed
+ whole against the base build on the cycle's
+ single slot hold, on its first launch
+ (2026-11-29T21:02:36Z), at 9 cells with no
+ failures. The differential stands executed
+ whole against the base build on the same hold,
+ on its first launch (2026-11-29T21:03:45Z), at
+ 14 cases and 240 steps with no failures. The
+ pin suite stands executed whole on its single
+ launch (2026-11-29T20:49:49Z to 20:52:55Z)
+ against the pin tree assembled fresh through
+ the API and verified 50 of 50 at this round's
+ seating: 241 tests over its 19 result lines (3,
+ 0, 22, 19, 34, 5, 13, 8, 17, 12, 15, 22, 3, 5,
+ 13, 24, 1, 25, 0) with no failures, suite exit
+ 0. The golden stands verified whole by digest
+ alone: the conversion at exit 0, the tape at
+ 1,663 bytes, its digest printed as
+ cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+ and matched by the digest command, and verify
+ at exit 0 against the digest alone. The
+ batteries' and the differential's harnesses
+ stand as the Round 21 copies driven byte for
+ byte through this round's drivers, whose only
+ changes are pointing values.
