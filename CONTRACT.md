@@ -11159,3 +11159,23 @@ SB-216 (closure). Round 36 closes. The Status
  first business the realistic's completion in
  the standing fresh form. SB-11 and SB-65a stand
  carried open, untouched.
+
+SB-217 (repair record, standing outside the
+ Status range). SB-216 states the contract
+ stands at 499,061 bytes; the closure commit as
+ landed stands at 499,062 bytes, this lane's
+ pre-landing size computation having understated
+ the wrapped closure item by one byte (the
+ substituted figure carries a thousands
+ separator the placeholder did not). The figure
+ at SB-216 stands corrected to the landed size:
+ the contract stood at 499,062 bytes at the
+ closure landing, and with this record appended
+ the contract stands at 499,894 bytes. Every
+ other figure at SB-216 stands as landed,
+ including the three rounds lines moved together
+ in the closure commit (README.md,
+ book/src/introduction.md, and
+ docs/STOREFRONT_README_DRAFT.md, each at 36 of
+ 100, each file's byte length unchanged by the
+ move). Round 37 opens at SB-218.
