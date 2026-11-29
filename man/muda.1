@@ -1,0 +1,52 @@
+.TH MUDA 1 "2026-11-27" "muda 0.1.0" "Retrospective Line"
+.SH NAME
+muda \- deterministic monthly Git rework statement and pricing
+.SH SYNOPSIS
+.B muda statement
+.I repo_dir
+.B \-\-month
+.I YYYY-MM
+.RI [ "\-\-rates " rates.json ]
+.RI [ "\-o " statement.json ]
+.SH DESCRIPTION
+.B muda
+reads a non-shallow Git repository through a scrubbed
+.B git
+subprocess, classifies non-merge commits in the requested UTC calendar
+month into
+.BR revert ,
+.BR fix-forward ,
+and
+.B redone
+rework items, joins each item to the commit SHA that caused it
+(or lists it under
+.B unjoined
+with a named reason), and optionally prices joined items in exact
+minor-unit decimal arithmetic.
+.SH OPTIONS
+.TP
+.BI "\-\-month " "YYYY-MM"
+UTC calendar month window to audit (required).
+.TP
+.BI "\-\-rates " "FILE"
+JSON rates card specifying currency and per-class decimal rates.
+.TP
+.BI "\-o, \-\-output " "FILE"
+Write statement JSON atomically to FILE outside the audited repository.
+.SH EXIT STATUS
+.TP
+.B 0
+Statement generated cleanly.
+.TP
+.B 1
+Shallow clone, invalid month or rates card, or Git/output error.
+.TP
+.B 2
+Command-line usage error.
+.SH EXAMPLES
+.nf
+muda statement . --month 2026-03 --rates examples/rates.json \
+  -o /tmp/rework-2026-03.json
+.fi
+.SH SEE ALSO
+https://github.com/david-engelmann/muda

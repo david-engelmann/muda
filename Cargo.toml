@@ -1,8 +1,28 @@
 [package]
-name = "muda"
+name = "muda-ai"
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
+description = "Meters the rework tax across a fleet. Every reverted diff, redone task, and fix-forward is charged to the instruction that caused it, and the charges come back as an itemized statement."
+
+[lib]
+name = "muda"
+path = "src/lib.rs"
+
+[[bin]]
+name = "muda"
+path = "src/main.rs"
+
+[package.metadata.binstall]
+pkg-url = "{ repo }/releases/download/v{ version }/muda-{ target }{ archive-suffix }"
+bin-dir = "muda-{ target }/{ bin }{ binary-ext }"
+pkg-fmt = "txz"
+
+[package.metadata.binstall.overrides.x86_64-pc-windows-msvc]
+pkg-fmt = "zip"
 
 [profile.dev]
 debug = 0
+
+[profile.release]
+strip = "symbols"
