@@ -10970,3 +10970,62 @@ SB-211 (Round 36 read-back). Round 35's pull
  fresh cycle on a freshly built corpus with no
  checkpoint resume, its whole ledger recorded
  whether it completes or not.
+
+SB-212 (the realistic, first business). The
+ realistic stands executed as this round's first
+ business in the standing fresh form, one fresh
+ cycle on the standing corpus form at its full
+ size (660 cells over 24 teams: 288 unpriced
+ statement cells, 288 priced, 60 price-book, and
+ 24 output-file), the corpus archived away
+ before every launch, no checkpoint resume
+ available to any launch, and a bound of three
+ launches on the cycle, each disclosed. The
+ ledger stands whole. The cycle's first runner,
+ launched at 2026-11-29T14:22:58Z behind the
+ base gate, died queued on the build slot in a
+ runtime restart near 14:31Z, having never
+ acquired the slot: no launch began under it, no
+ corpus was built, and its death queued stands
+ counted nowhere, in the standing form. The
+ cycle stands relaunched whole in the same form
+ at 14:34:12Z. Fresh launch 1 acquired the slot
+ and began at 14:37:56Z, building the fresh
+ corpus team by team under a heavily loaded box;
+ a runtime restart near 16:37Z killed the runner
+ and the launch with it, mid-build, at team-16
+ building with teams 00 to 15 built and proven:
+ launch 1 stands consumed, and no statement ever
+ ran under it. The lane seated a second runner
+ carrying only the two unconsumed launches, its
+ loop standing at launches 2 and 3 with the
+ substance numbering preserved in its own log
+ lines; it acquired the slot on the
+ restart-cleared box and fresh launch 2 began at
+ 16:40:41Z, archiving launch 1's partial corpus
+ before building. A further runtime restart near
+ 18:41Z killed the second runner and launch 2
+ with it, mid-build, at team-19 building with
+ teams 00 to 18 built and proven: launch 2
+ stands consumed, and no statement ever ran
+ under it. The lane seated a third runner
+ carrying only the one unconsumed launch; it
+ queued on the slot from 18:43:48Z, acquired it,
+ and fresh launch 3 began at 19:19:41Z. A
+ further runtime restart near 20:46Z killed the
+ third runner and launch 3 with it, mid-build,
+ at team-11 building with teams 00 to 10 built
+ and proven: launch 3 stands consumed, and no
+ statement ever ran under it. The bound of three
+ launches stands exhausted. The realistic does
+ not stand completed for the fourth consecutive
+ round (SB-200, SB-205, SB-210, and this item),
+ every launch of every cycle killed by a runtime
+ restart in the corpus build and none by a cell,
+ and no cell of the 660 stands reached in this
+ round. Its completion stands charged to Round
+ 37 as that round's first business, in the
+ standing fresh form, one fresh cycle on a
+ freshly built corpus with no checkpoint resume,
+ and the family total stands asserted nowhere in
+ this item.
