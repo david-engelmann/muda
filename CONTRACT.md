@@ -10622,3 +10622,49 @@ SB-208 (Round 35 draw battery). The draw battery
  candidate from the operating system, a
  candidate already computed is refused, and no
  clock reading moves the draw.
+
+SB-209 (Round 35 joints battery). The joints
+ battery ran whole against the base build on its
+ first launch: 9 cells, no failures, the battery
+ total standing at 34 with the boundary battery
+ at SB-207 and the draw battery at SB-208. The
+ differential ran whole on the same build on its
+ first launch: 14 cases, 240 steps, no failures,
+ the port and the oracle standing byte-identical
+ at every step. The flighttape pin suite ran
+ whole against the pinned tree assembled fresh
+ through the API and verified 50 of 50: 241
+ tests summed from its own 19 result lines, the
+ screen target's 13 among them, suite exit 0 and
+ convert exit 0, the golden tape whole at 1,663
+ bytes with digest
+ cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+ matching the contracted digest, and verify exit
+ 0. The joints cells stand as enumerated. A
+ priced statement never counts: over the one
+ fixture (a revert, a fix-forward, and a redone
+ item, all three joined), the priced document on
+ both implementations is the unpriced counts
+ document with the priced section added and
+ nothing else moved, the totals standing
+ identical between the priced and unpriced
+ documents, items_priced counting only the three
+ joined items, and the priced total closing at
+ 13.43 under the fixture card. Duplicate keys
+ refuse by name at a nested level on both
+ surfaces that exist, the file surface and the
+ /dev/stdin surface: a key repeated inside a
+ class's object value inside per_item refuses as
+ names amount twice, and a key repeated inside
+ an object nested in an array value under an
+ unknown key refuses as names k twice,
+ byte-identically on both implementations and
+ across surfaces. The rate bound stands on both
+ surfaces: a rate's integer part at exactly 30
+ digits prices on both implementations on both
+ surfaces, and at 31 digits refuses under the
+ form line naming the rate as written on both.
+ The counting joints hold on the folded sources:
+ counts only on unpriced statements, prices only
+ where the card joins, and no key read twice
+ anywhere.
