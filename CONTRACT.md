@@ -11029,3 +11029,24 @@ SB-212 (the realistic, first business). The
  freshly built corpus with no checkpoint resume,
  and the family total stands asserted nowhere in
  this item.
+
+SB-213 (boundary battery). The boundary battery
+ stands executed whole against the base build on
+ the cycle's single slot hold, on its first
+ launch (2026-11-29T21:00:35Z), at 11 cells with
+ no failures, the SB-65a cell inside it
+ re-measuring the erasure on both arms at the
+ standing points (the erasure reading at chain
+ 20, where the erasure's own contribution is
+ isolated, and the two-figure readings at chains
+ 80 and 159 standing as recorded at SB-65a), the
+ 991 onto-repo chain-landing cell printing pass
+ under the same cell. SB-65a stands re-measured
+ on both arms expressly as a carried
+ measurement, and this item amends nothing about
+ it. SB-11 stands unqualified against SB-65a,
+ carried open by name exactly as it stood, and
+ this item closes neither item. The battery's
+ harness stands as the Round 21 copies driven
+ byte for byte through this round's driver,
+ whose only changes are pointing values.
