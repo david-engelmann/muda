@@ -10519,3 +10519,66 @@ SB-206 (Round 35 read-back). Round 34's pull
  a freshly built corpus with no checkpoint
  resume, its whole ledger recorded whether it
  completes or not.
+
+SB-207 (Round 35 boundary battery). The boundary
+ battery ran whole against the base build on its
+ first launch: 11 cells, no failures, the
+ battery total standing at 34 with the draw and
+ joints batteries at SB-208 and SB-209. The base
+ gate stands behind it: cargo test clean on its
+ first attempt at 25 tests (2 unit and 23
+ integration, the standing split held on the
+ folded sources), clippy clean on its first
+ attempt (checking muda-ai v0.1.0), rustfmt exit
+ 0 with an empty diff, the debug build clean on
+ its first attempt, and the DEBUG binary of
+ record at sb35-scratch/target/debug/muda
+ standing at md5
+ b81860b09e32fe4109fe417dc138ee5d, a new value
+ against Round 34's 35555e1f, the folded sources
+ having changed under the cross-platform work;
+ the new value stands as it stands and is the
+ value the closure gate reproduces at its own
+ path or reports otherwise. The seam figures
+ stand as the battery asserts them on both arms,
+ the port and the oracle. The spelled-parent
+ chain stands guard-governed: at 990 and at 991
+ links the guard refuses, and at 992 the run
+ stands in the crash class (the port's silent
+ exit 1, the oracle's RecursionError), the
+ guard's own bound and the resolver's recursion
+ meeting where they have always met. The
+ physical write travels the kernel's own
+ traversal apart from the guard (SB-62): the
+ write lands at exactly 40 links with the
+ statement byte-identical to the control, and at
+ 41 it refuses with the cannot-write line naming
+ the output path, nothing landed. A chain whose
+ head link is the output filename stands
+ resolver-traversed only: the write lands
+ replacing the head link at 40, at 41, and at
+ 991, the statement standing as a regular file
+ byte-identical to the control and the chain's
+ target untouched; at 991 onto the repository
+ the guard refuses and the head link stands; at
+ 992 the run stands in the crash class with the
+ head link and its target both untouched. The
+ SB-65a cell stands re-measured fresh on both
+ arms as a carried measurement, reproduced
+ exactly: a single link inside the repository as
+ the output filename, pointing at an outside
+ file, passes the guard on both implementations,
+ the statement lands replacing the link inside
+ the repository, and the outside file stands
+ unwritten. The fixture state stands verified by
+ directory metadata alone: the statement file a
+ regular file at 630 bytes inside each
+ repository copy, not a link, and the outside
+ file at its original 8 bytes on both arms.
+ SB-11 stands unqualified against this landing,
+ as it has stood since the measurement first
+ landed: the contract's no-write-outside
+ sentence and this contracted landing do not
+ reconcile, the amendment is the owner's
+ direction call, and this round amends nothing.
+ SB-11 and SB-65a stand carried open by name.
