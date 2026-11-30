@@ -12723,3 +12723,23 @@ SB-240 (the pinned suite and the golden). The
  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
  and the verify subcommand accepted the tape
  against that digest at exit 0.
+
+SB-241 (carried items and status). SB-11 stands
+ carried open, stated unqualified against the
+ SB-65a measurement at SB-239, neither closed
+ nor amended. SB-65a stands carried open,
+ re-measured fresh on both arms at SB-239 in
+ SB-218's corrected form, neither closed nor
+ amended. Storefront item 3 stands PASSING: the
+ description stands byte-identical at 185
+ characters in the repository description, the
+ README lede, and the Cargo.toml description,
+ read live at SB-237. Storefront item 8 stands
+ NOT PASSING: the homepage stands unset and the
+ topics stand at ai-agents, observability, and
+ rust, read live at SB-237. Storefront item 10
+ stands stated as not rendered: no rendered
+ check was run in this round. The round's items
+ stand at SB-237 to SB-241 on the branch over
+ the base contract of 553,556 bytes, and the
+ contract stands ready for closure.
