@@ -12131,3 +12131,50 @@ SB-231 (Round 39 read-back). Round 38's pull
  checkpoint resume, run in the codespace, its
  whole ledger recorded whether it completes or
  not.
+
+SB-232 (the realistic, first business). The
+ realistic stands executed as this round's first
+ business in the standing fresh form, one fresh
+ cycle on the standing corpus form at its full
+ size (660 cells over 24 teams: 288 unpriced
+ statement cells, 288 priced, 60 price-book, and
+ 24 output-file), the corpus archived away
+ before every launch, no checkpoint resume
+ available to any launch, and a bound of three
+ launches on the cycle, each disclosed. The
+ cycle ran in the round's per-repo GitHub
+ Codespace, muda-build-9x4x99qjxrx39vwv, under
+ the standing heavy-build order, the course
+ recorded whole in the round's attempts ledger.
+ The driver is this round's driver loading the
+ Round 21 realistic harness byte for byte, the
+ binary driven is the codespace base build at
+ the codespace scratch target path (its digest
+ standing in SB-233, build-path scoped), the
+ oracle is the driven copy transferred to the
+ codespace with the round's verified trees, and
+ the codespace's interpreter stood at Python
+ 3.14.2 for this cycle. The ledger stands whole.
+ Fresh launch 1 began at 2026-11-30T17:24:16Z,
+ building the fresh corpus team by team, and the
+ corpus stood complete: 24 repositories, 3,648
+ commits, composition proven from git. The price
+ books ran at 60 cells. The statements then ran
+ team by team at 25 cells a team over the 24
+ teams, 600 statement cells in all, and the
+ battery closed at 660 cells, 0 failures, exit
+ 0, the driver done at 2026-11-30T17:33:33Z. One
+ launch of the bound of three stands consumed;
+ launches 2 and 3 were not needed, and no corpus
+ archive arose, one launch only standing. The
+ realistic stands completed, for the first time
+ since the charge began: it did not complete at
+ SB-200, SB-205, SB-210, SB-212, SB-220, or
+ SB-226 across six consecutive rounds, every one
+ of those cycles dead in the corpus build on
+ this box, on transient defects and runtime
+ restarts, none by a cell. The codespace course
+ is the difference of record: a machine under no
+ restart cadence and no sibling load, the whole
+ cycle inside ten minutes. No completion charge
+ carries forward.
