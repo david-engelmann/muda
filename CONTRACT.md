@@ -11492,3 +11492,15 @@ SB-221 (boundary battery). The boundary battery
  the Round 21 copies driven byte for byte
  through this round's driver, whose only changes
  are pointing values.
+
+SB-222 (draw battery). The draw battery stands
+ executed whole against the base build on the
+ round's lane-lock hold in the foreground form,
+ on its first launch (2026-11-30T05:20:43Z), at
+ 14 cells with no failures: the candidate order
+ under the clock shim, the refusal battery at 20
+ draws in each direction, and the tie-break
+ order all standing as contracted. The battery's
+ harness stands as the Round 21 copies driven
+ byte for byte through this round's driver,
+ whose only changes are pointing values.
