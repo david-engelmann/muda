@@ -12305,3 +12305,81 @@ SB-235 (carried items and status). SB-11 stands
  stand at SB-231 to SB-235 on the branch over
  the base contract of 534,297 bytes, and the
  contract stands ready for closure.
+
+SB-236 (closure). Round 39 closes. The Status
+ range stands at SB-1 to SB-236 with SB-143,
+ SB-169, SB-185, SB-217, and SB-218 standing
+ outside it as repair records, and the contract
+ stands at 553,556 bytes. This round's closure
+ commit moves three rounds lines together under
+ the owner's sync-at-closure direction: the
+ README's line, the book introduction's
+ (book/src/introduction.md), and the storefront
+ draft's (docs/STOREFRONT_README_DRAFT.md), each
+ to 39 of 100; no other file outside the
+ contract changes in the closure commit. The
+ closure gate stands executed whole in SB-158's
+ construction on the pre-closure head's tree
+ 0f43a470e2daabdc29e3f322d635d2eef1d590e3, named
+ here in full: the tree assembled fresh through
+ the API at this lane's hand and verified blob
+ for blob (76 of 76) against the live listing
+ before the gate ran, differing from the
+ verified base tree only in CONTRACT.md, and
+ transferred to the round's Codespace and
+ re-verified there against its manifest (0
+ mismatches of 76) before the gate ran there.
+ The gate's single seating in the codespace
+ (2026-11-30T18:03:28Z to 18:04:07Z) ran under
+ the gate script's own lane-lock hold, the
+ course recorded whole in the round's attempts
+ ledger: cargo test clean on attempt 1 at 25
+ tests (2 unit and 23 integration), clippy clean
+ on attempt 1, fmt at exit 0 with an empty diff,
+ the debug build clean on attempt 1, the closure
+ binary at md5 5a3a776820b798ab85f3f21b02db7e38
+ at the closure build's own codespace target
+ path, the DEBUG build the binary of record,
+ reproducing the codespace base build's value at
+ its own path exactly, as measured at both
+ paths; the boundary battery at 11 cells, the
+ draw battery at 14 cells, and the joints
+ battery at 9 cells, each with no failures on
+ its first launch inside the gate, and the
+ differential at 14 cases and 240 steps with no
+ failures on its first launch, the gate's
+ battery passes run under the codespace's Python
+ 3.12 as at SB-233. Storefront item 3 stands
+ PASSING: the description stands byte-identical
+ in the repository description, the README lede,
+ and the Cargo.toml description, read live at
+ this round's seating in all three homes at 185
+ characters. Storefront item 8 stands NOT
+ PASSING: the repository homepage stands unset
+ and its topics stand at ai-agents,
+ observability, and rust, read live at this
+ closure. Storefront item 10 stands stated as
+ not rendered in this round's record, no
+ rendered check having been run. The closure
+ census at the pre-closure head itself stands at
+ 74 files scanned under the Python codepoint
+ scan, the planted control counted first, at
+ U+2014 0 and U+2013 0 over the assembled
+ closure tree. The census of the one word
+ attacked across the head contract stands at ten
+ occurrences at this head (three in SB-213, four
+ in SB-218, one in SB-219, one in SB-225, one in
+ SB-231), no occurrence stating a quantity of
+ that name; SB-213 and SB-218 stand unrewritten.
+ The verification family stands at 694 cells
+ with no failures (the realistic at 660 cells,
+ completed on its first fresh launch in the
+ codespace at SB-232; the boundary battery at 11
+ cells; the draw battery at 14 cells; the joints
+ battery at 9 cells), the differential at 14
+ cases and 240 steps with no failures, the pin
+ suite at 241 tests over its 19 result lines
+ with no failures, and the golden verified whole
+ by digest alone. Round 40 opens from this
+ closure. SB-11 and SB-65a stand carried open,
+ untouched.
