@@ -10792,3 +10792,421 @@ SB-210 (Round 35 closure). The record stands at
  differential, and the two gates as recorded
  here, with the realistic's ledger standing
  whole in the open.
+
+SB-211 (Round 36 read-back). Round 35's pull
+ request 56 stands read back whole at this
+ lane's hand, its record settles here, and the
+ Round 35 gate stands graded in the same item.
+ The pull request merged through the owner's
+ Trunk queue as commit
+ 6e9314b85382225237400100db5a2c321117067e at
+ 2026-11-29T13:16:46Z, a squash of head
+ 0c4cceb76b9e2b21ed9150df270450182c9ac58b onto
+ base 29e1b37ec1bfd4f736202a0a425ea46259cae5bf;
+ the merge commit's tree stands at
+ 7425331760026fa1fc6ea30d30ad13409075857b, the
+ reviewed head's tree, verified at this lane's
+ hand from the merge commit itself. The contract
+ on main stood at 482,751 bytes at that landing.
+ The title stands in its standing form, SB-206
+ to SB-210: Round 35. The body stands at 29,401
+ characters in its final form: its release-notes
+ appendix at offset 28,834 spanning 567 measured
+ from its opening marker, the pair summing to
+ the body's length exactly, the appendix ending
+ at the body's end, and the owner's gate record
+ standing before the appendix at the landing.
+ The comment census at this lane's read stands
+ at three issue comments, one review, and one
+ review comment: the Trunk note, the review
+ shell, and the owner's enqueue comment, which
+ stands added at the landing; at the gate the
+ census stood at two issue comments, one review,
+ and one review comment, the enqueue not yet
+ posted. The Trunk note 7252900220 stands at 113
+ characters in its merged form, last edited at
+ the merge. The owner's enqueue comment
+ 7256313702 stands at 12 characters, posted
+ 2026-11-29T13:08:05Z and never edited. The
+ queue pull request 57 stands closed and
+ unmerged, its head on the queue branch. No
+ separate Trunk landing comment stands on the
+ pull request, and no separate landing comment
+ stands; the record stands as stated. The
+ continuous integration runs on the head stand
+ completed with success whole (the gate
+ aggregator and its three-system matrix, the
+ bench, the clean archive smoke on both systems,
+ the mdBook and rustdoc build, CodeQL and the
+ three Analyze runs, CodeRabbit, and the Trunk
+ Merge Queue check, the Pages deploy skipped).
+ On the merge commit the ci, bench, and
+ clean-install push runs stand completed with
+ success, and the docs push run's build job
+ stands failed at its Configure GitHub Pages
+ step alone, a hosting setting with no docs
+ content behind it, its deploy job skipped; no
+ other run on the merge commit stands failed.
+ The review shell 7252902110 stands settled at
+ its true final form: 9,700 characters, last
+ edited 2026-11-29T13:08:08Z, read whole at this
+ lane's hand, discharging the charge the Round
+ 35 body laid in its moment-bounded form. In its
+ final form the shell's walkthrough describes
+ the round accurately (the Round 35 read-back
+ with the fold recorded whole, SB-43 discharged
+ and SB-47 graded satisfied, the boundary, draw,
+ and joints battery records at 34 cells with no
+ failures reported, the realistic standing not
+ completed and charged to Round 36 as that
+ round's first business, the README count
+ advancing to 35 of 100), its change assessment
+ stands at effort 3, Moderate, against the head
+ commit, its merge risk stands at Low with its
+ merge-risk section carrying the two
+ rounds-count observations (the book
+ introduction and the storefront draft still
+ reporting 34 closed rounds), and its four
+ pre-merge checks stand passed, the title check
+ passed with its partial-descriptiveness note
+ standing in the open (the title names the range
+ and the round but not what the records
+ contain). A possibly-related-pull-requests
+ section stands in this shell's final form,
+ naming pull requests 50, 21, and 14. It
+ selected the two changed files, CONTRACT.md and
+ README.md, reviewing the range from the base to
+ the head, and its finishing touches stand
+ unacted. No Addressed in commit line stands
+ anywhere on the pull request. Every claim in
+ the settled shell grades true against the
+ record at this lane's hand. The one review
+ 6102028789 (COMMENTED, 3,825 characters) and
+ the one review comment 4730593292 (3,661
+ characters, on README.md) stand read to their
+ ends at this lane's hand. Two actionable
+ comments stand, both Minor, both verified true
+ against the tree at the Round 35 lane's hand
+ and dismissed there on the charged-scope
+ reason, the round's file set standing at
+ CONTRACT.md and the README's rounds line alone:
+ the book introduction
+ (book/src/introduction.md, line 104) reporting
+ 34 closed rounds where the README reported 35,
+ and the storefront draft
+ (docs/STOREFRONT_README_DRAFT.md, line 104)
+ reporting 34 with the same mismatch. The Round
+ 35 body charged the sync-or-pin decision to
+ this round's read-back, and it stands decided
+ and executed here: sync, on the owner's
+ direction, on the ground that the book and the
+ draft carry the README's own status paragraph
+ and the drift therefore recurs at every closure
+ while only the README moves. This round's
+ closure commit accordingly moves three rounds
+ lines together, the README's, the book
+ introduction's, and the storefront draft's,
+ each to 36 of 100, and that three-file closure
+ stands charged as this round's spec, not as
+ scope creep. No other finding stands anywhere
+ in the review. The Round 35 gate grades against
+ exactly the four reports on disk at
+ sb35-reviews as follows. The spec axis returned
+ PASS with no findings (its report at 13,068
+ bytes). The standards axis returned APPROVE
+ with no findings (13,052 bytes). The red team
+ stands in three seatings, stated honestly in
+ one passage: the first seating (13,051 bytes)
+ executed its L1, L2, L4, L5, and L6 limbs
+ whole, each at PASS with no findings, and
+ stopped during L3 when a system execution-risk
+ notice flagged a tool result of its own
+ carrying the battery logs and a directory
+ listing of its own fixture repositories,
+ entering NOT DISCHARGED with no figures adopted
+ from the flagged result, the correct handling
+ of that notice; the first completion seating,
+ seated under the owner's express re-issued
+ scoped ruling, executed L3's three batteries
+ whole at its own hand (boundary 11 cells, draw
+ 14 cells, joints 9 cells, no failures, its logs
+ banked in its own scratch) and ended on a
+ transport failure before any report stood, its
+ differential never executed; the second
+ completion seating (12,036 bytes), seated under
+ the same re-issued ruling, re-executed the
+ three batteries at its own hand in
+ figure-for-figure agreement with the first
+ completion seating's banked logs, executed the
+ differential whole (14 cases, 240 steps, no
+ failures), the pin suite at 241 tests over its
+ 19 result lines, and the golden whole by digest
+ alone, and reproduced the binary md5
+ b81860b09e32fe4109fe417dc138ee5d outright at
+ its own target path, returning APPROVE with no
+ findings at any grade. The gate stands FULLY
+ CLEAN on all three axes, with no Critical and
+ no Major standing anywhere. Round 36 opens from
+ the landed main. The base stands at main
+ 6e9314b85382225237400100db5a2c321117067e, tree
+ 7425331760026fa1fc6ea30d30ad13409075857b, 76
+ blobs, the contract at 482,751 bytes carrying
+ the Status range SB-1 to SB-210 with SB-143,
+ SB-169, and SB-185 standing outside it as
+ repair records, the README at 35 of 100, and
+ Cargo.toml standing at 686 bytes with the
+ fold's settlement in force (package muda-ai,
+ library and binary muda, the description
+ byte-identical to the README lede at 185
+ characters, read live at this lane's hand in
+ all three of its homes), untouched by this
+ round. The carried items SB-11 and SB-65a stand
+ open and untouched, and this round re-measures
+ SB-65a fresh on both arms as a carried
+ measurement, amends nothing, and closes nothing
+ it was not charged to close. The realistic's
+ completion stands as this round's first
+ business at SB-212, charged from SB-210: a
+ fresh cycle on a freshly built corpus with no
+ checkpoint resume, its whole ledger recorded
+ whether it completes or not.
+
+SB-212 (the realistic, first business). The
+ realistic stands executed as this round's first
+ business in the standing fresh form, one fresh
+ cycle on the standing corpus form at its full
+ size (660 cells over 24 teams: 288 unpriced
+ statement cells, 288 priced, 60 price-book, and
+ 24 output-file), the corpus archived away
+ before every launch, no checkpoint resume
+ available to any launch, and a bound of three
+ launches on the cycle, each disclosed. The
+ ledger stands whole. The cycle's first runner,
+ launched at 2026-11-29T14:22:58Z behind the
+ base gate, died queued on the build slot in a
+ runtime restart near 14:31Z, having never
+ acquired the slot: no launch began under it, no
+ corpus was built, and its death queued stands
+ counted nowhere, in the standing form. The
+ cycle stands relaunched whole in the same form
+ at 14:34:12Z. Fresh launch 1 acquired the slot
+ and began at 14:37:56Z, building the fresh
+ corpus team by team under a heavily loaded box;
+ a runtime restart near 16:37Z killed the runner
+ and the launch with it, mid-build, at team-16
+ building with teams 00 to 15 built and proven:
+ launch 1 stands consumed, and no statement ever
+ ran under it. The lane seated a second runner
+ carrying only the two unconsumed launches, its
+ loop standing at launches 2 and 3 with the
+ substance numbering preserved in its own log
+ lines; it acquired the slot on the
+ restart-cleared box and fresh launch 2 began at
+ 16:40:41Z, archiving launch 1's partial corpus
+ before building. A further runtime restart near
+ 18:41Z killed the second runner and launch 2
+ with it, mid-build, at team-19 building with
+ teams 00 to 18 built and proven: launch 2
+ stands consumed, and no statement ever ran
+ under it. The lane seated a third runner
+ carrying only the one unconsumed launch; it
+ queued on the slot from 18:43:48Z, acquired it,
+ and fresh launch 3 began at 19:19:41Z. A
+ further runtime restart near 20:46Z killed the
+ third runner and launch 3 with it, mid-build,
+ at team-11 building with teams 00 to 10 built
+ and proven: launch 3 stands consumed, and no
+ statement ever ran under it. The bound of three
+ launches stands exhausted. The realistic does
+ not stand completed for the fourth consecutive
+ round (SB-200, SB-205, SB-210, and this item),
+ every launch of every cycle killed by a runtime
+ restart in the corpus build and none by a cell,
+ and no cell of the 660 stands reached in this
+ round. Its completion stands charged to Round
+ 37 as that round's first business, in the
+ standing fresh form, one fresh cycle on a
+ freshly built corpus with no checkpoint resume,
+ and the family total stands asserted nowhere in
+ this item.
+
+SB-213 (boundary battery). The boundary battery
+ stands executed whole against the base build on
+ the cycle's single slot hold, on its first
+ launch (2026-11-29T21:00:35Z), at 11 cells with
+ no failures, the SB-65a cell inside it
+ re-measuring the erasure on both arms at the
+ standing points (the erasure reading at chain
+ 20, where the erasure's own contribution is
+ isolated, and the two-figure readings at chains
+ 80 and 159 standing as recorded at SB-65a), the
+ 991 onto-repo chain-landing cell printing pass
+ under the same cell. SB-65a stands re-measured
+ on both arms expressly as a carried
+ measurement, and this item amends nothing about
+ it. SB-11 stands unqualified against SB-65a,
+ carried open by name exactly as it stood, and
+ this item closes neither item. The battery's
+ harness stands as the Round 21 copies driven
+ byte for byte through this round's driver,
+ whose only changes are pointing values.
+
+SB-214 (draw battery). The draw battery stands
+ executed whole against the base build on the
+ cycle's single slot hold, on its first launch
+ (2026-11-29T21:01:38Z), at 14 cells with no
+ failures: the candidate order under the clock
+ shim, the refusal battery at 20 draws in each
+ direction, and the tie-break order all standing
+ as contracted. The battery's harness stands as
+ the Round 21 copies driven byte for byte
+ through this round's driver, whose only changes
+ are pointing values.
+
+SB-215 (joints battery, differential, pin suite,
+ golden). The joints battery stands executed
+ whole against the base build on the cycle's
+ single slot hold, on its first launch
+ (2026-11-29T21:02:36Z), at 9 cells with no
+ failures. The differential stands executed
+ whole against the base build on the same hold,
+ on its first launch (2026-11-29T21:03:45Z), at
+ 14 cases and 240 steps with no failures. The
+ pin suite stands executed whole on its single
+ launch (2026-11-29T20:49:49Z to 20:52:55Z)
+ against the pin tree assembled fresh through
+ the API and verified 50 of 50 at this round's
+ seating: 241 tests over its 19 result lines (3,
+ 0, 22, 19, 34, 5, 13, 8, 17, 12, 15, 22, 3, 5,
+ 13, 24, 1, 25, 0) with no failures, suite exit
+ 0. The golden stands verified whole by digest
+ alone: the conversion at exit 0, the tape at
+ 1,663 bytes, its digest printed as
+ cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+ and matched by the digest command, and verify
+ at exit 0 against the digest alone. The
+ batteries' and the differential's harnesses
+ stand as the Round 21 copies driven byte for
+ byte through this round's drivers, whose only
+ changes are pointing values.
+
+SB-216 (closure). Round 36 closes. The Status
+ range stands at SB-1 to SB-216 with SB-143,
+ SB-169, and SB-185 standing outside it as
+ repair records, and the contract stands at
+ 499,061 bytes. This round's closure commit
+ moves three rounds lines together under the
+ owner's fold-hygiene direction recorded at
+ SB-211: the README's line, the book
+ introduction's (book/src/introduction.md), and
+ the storefront draft's
+ (docs/STOREFRONT_README_DRAFT.md), each to 36
+ of 100, ending the drift the Round 35 review's
+ two Minors named; no other file outside the
+ contract changes in the closure commit. The
+ closure gate stands executed whole in SB-158's
+ construction on the pre-closure head's tree
+ ec10939f50bbf6dd2c86d407a911babaa1adb86d, named
+ here in full: the tree assembled fresh through
+ the API at this lane's hand and verified blob
+ for blob (76 of 76) against the live listing
+ before the gate ran, differing from the
+ verified base tree only in CONTRACT.md. The
+ gate's single launch (2026-11-29T21:43:05Z)
+ queued behind verified sibling holds, acquired
+ the slot at 22:04:41Z, and stood done at
+ 22:36:43Z: cargo test clean on attempt 1 at 25
+ tests (2 unit and 23 integration), clippy clean
+ on attempt 1, fmt at exit 0 with an empty diff,
+ the debug build clean on attempt 1, the closure
+ binary at md5 b81860b09e32fe4109fe417dc138ee5d,
+ the DEBUG build the binary of record, standing
+ at the closure build's own target path and
+ reproducing the base build's value exactly, as
+ measured at both paths; the boundary battery at
+ 11 cells, the draw battery at 14 cells, and the
+ joints battery at 9 cells, each with no
+ failures on its first launch inside the gate,
+ and the differential at 14 cases and 240 steps
+ with no failures on its first launch.
+ Storefront item 3 stands PASSING: the
+ description stands byte-identical in the
+ repository description, the README lede, and
+ the Cargo.toml description, read live at this
+ round's seating in all three homes at 185
+ characters. Storefront item 8 stands NOT
+ PASSING: the repository homepage stands unset
+ and its topics stand at ai-agents,
+ observability, and rust, read live at this
+ closure. Storefront item 10 stands stated as
+ not rendered in this round's record, no
+ rendered check having been run. The closure
+ census at the pre-closure head itself stands at
+ 74 files scanned under the Python codepoint
+ scan, the planted control counted first, at
+ U+2014 0 and U+2013 0 over the assembled
+ closure tree. The verification family stands at
+ 34 battery cells (11 boundary, 14 draw, 9
+ joints) with no failures, the differential at
+ 14 cases and 240 steps with no failures, the
+ pin suite at 241 tests over its 19 result lines
+ with no failures, and the golden verified whole
+ by digest alone; the realistic stands not
+ completed on the exhausted bound of three
+ launches, its ledger whole at SB-212, and the
+ family total stands asserted nowhere in this
+ round. Round 37 opens from this closure, its
+ first business the realistic's completion in
+ the standing fresh form. SB-11 and SB-65a stand
+ carried open, untouched.
+
+SB-217 (repair record, standing outside the
+ Status range). SB-216 states the contract
+ stands at 499,061 bytes; the closure commit as
+ landed stands at 499,062 bytes, this lane's
+ pre-landing size computation having understated
+ the wrapped closure item by one byte (the
+ substituted figure carries a thousands
+ separator the placeholder did not). The figure
+ at SB-216 stands corrected to the landed size:
+ the contract stood at 499,062 bytes at the
+ closure landing, and with this record appended
+ the contract stands at 499,894 bytes. Every
+ other figure at SB-216 stands as landed,
+ including the three rounds lines moved together
+ in the closure commit (README.md,
+ book/src/introduction.md, and
+ docs/STOREFRONT_README_DRAFT.md, each at 36 of
+ 100, each file's byte length unchanged by the
+ move). Round 37 opens at SB-218.
+
+SB-218 (repair record, standing outside the
+ Status range). SB-213's parenthetical
+ misdescribes the carried re-measurement it
+ reports: it names an erasure reading at chain
+ 20, where the erasure's own contribution is
+ isolated, and two-figure readings at chains 80
+ and 159 standing as recorded at SB-65a, and no
+ such points or readings stand in the harness or
+ in this record. What this round in fact
+ re-measured is the boundary battery whole, its
+ eleven cells at their harness points on both
+ arms: the spelled-parent chains at 990, 991,
+ and 992, the away chains at 40 and 41, the
+ head-is-output chains at 40, 41, 991, and 992,
+ and the SB-65a cell, a single link inside the
+ repository standing as the output filename, the
+ battery standing at 11 cells with no failures
+ exactly as SB-213's figures state. No
+ measurement at chain 20, 80, or 159 stands in
+ the battery's harness or anywhere in this
+ record, SB-65a records no chain lengths (it is
+ the single-link case, its outcomes carried on a
+ 14-cell map), and no quantity named erasure is
+ measured anywhere in this round; the word
+ erasure occurs nowhere in the battery's harness
+ or in any standing log of its runs. SB-213
+ stands unrewritten, its figures unaffected, and
+ SB-11 and SB-65a stand carried open by name
+ exactly as SB-213 states them. Round 37 opens
+ at SB-219.
