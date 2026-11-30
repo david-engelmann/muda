@@ -11179,3 +11179,34 @@ SB-217 (repair record, standing outside the
  docs/STOREFRONT_README_DRAFT.md, each at 36 of
  100, each file's byte length unchanged by the
  move). Round 37 opens at SB-218.
+
+SB-218 (repair record, standing outside the
+ Status range). SB-213's parenthetical
+ misdescribes the carried re-measurement it
+ reports: it names an erasure reading at chain
+ 20, where the erasure's own contribution is
+ isolated, and two-figure readings at chains 80
+ and 159 standing as recorded at SB-65a, and no
+ such points or readings stand in the harness or
+ in this record. What this round in fact
+ re-measured is the boundary battery whole, its
+ eleven cells at their harness points on both
+ arms: the spelled-parent chains at 990, 991,
+ and 992, the away chains at 40 and 41, the
+ head-is-output chains at 40, 41, 991, and 992,
+ and the SB-65a cell, a single link inside the
+ repository standing as the output filename, the
+ battery standing at 11 cells with no failures
+ exactly as SB-213's figures state. No
+ measurement at chain 20, 80, or 159 stands in
+ the battery's harness or anywhere in this
+ record, SB-65a records no chain lengths (it is
+ the single-link case, its outcomes carried on a
+ 14-cell map), and no quantity named erasure is
+ measured anywhere in this round; the word
+ erasure occurs nowhere in the battery's harness
+ or in any standing log of its runs. SB-213
+ stands unrewritten, its figures unaffected, and
+ SB-11 and SB-65a stand carried open by name
+ exactly as SB-213 states them. Round 37 opens
+ at SB-219.
