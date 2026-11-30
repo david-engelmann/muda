@@ -11807,3 +11807,37 @@ SB-226 (the realistic, first business). The
  corpus with no checkpoint resume, and the
  family total stands asserted nowhere in this
  item.
+
+SB-227 (boundary battery). The boundary battery
+ stands executed whole against the base build on
+ the round's lane-lock hold in the foreground
+ form, on its first launch
+ (2026-11-30T13:21:45Z), at 11 cells with no
+ failures, the SB-65a cell inside it
+ re-measuring the edge on both arms in the form
+ SB-218 settled: the spelled-parent chains at
+ 990 and 991 refusing with the guard's line on
+ both implementations and the chain at 992
+ aborting into the crash class; the away chains
+ at 40 splices landing on both and at 41 refused
+ on both with the standing cannot-write line;
+ the head-is-output chains at 40, 41, and 991
+ landing on both, the 991 chain onto the
+ repository drawing the guard's refusal with the
+ head link left standing, and the head chain at
+ 992 aborting into the crash class with the head
+ link untouched; and the SB-65a cell itself, a
+ single link inside the repository as the output
+ filename pointing at an outside file, passing
+ the guard with the write landing inside
+ replacing the link on both implementations and
+ the outside file left unwritten. SB-65a stands
+ re-measured on both arms expressly as a carried
+ measurement, in SB-218's corrected form, and
+ this item amends nothing about it. SB-11 stands
+ unqualified against SB-65a, carried open by
+ name exactly as it stood, and this item closes
+ neither item. The battery's harness stands as
+ the Round 21 copies driven byte for byte
+ through this round's driver, whose only changes
+ are pointing values.
