@@ -12699,3 +12699,27 @@ SB-239 (base gate and batteries). The base gate
  both implementations, the outside file
  unwritten. SB-65a stands carried open by name,
  re-measured and not amended.
+
+SB-240 (the pinned suite and the golden). The
+ pinned flighttape tree stands assembled fresh
+ through the API at this lane's own path and
+ verified blob for blob (tree
+ afd4d7d13520411e003762548fc79082a1b9cf6e,
+ commit
+ 74a83298aeb31c82e62b9fb0c613f5bc8600799e,
+ exactly 50 blobs), and again against the
+ manifest after its transfer to the codespace.
+ The pinned suite stands run in the codespace in
+ one seating: 241 tests over 19 result lines,
+ the split standing at 3, 0, 22, 19, 34, 5, 13,
+ 8, 17, 12, 15, 22, 3, 5, 13, 24, 1, 25, and 0,
+ every test passing, the suite at exit 0. The
+ golden stands proven by digest alone: the
+ binary built from the pinned tree converted the
+ fixture
+ tests/fixtures/claude_session_synthetic.jsonl
+ (1,661 bytes) to a tape of 1,663 bytes whose
+ digest stands at
+ cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+ and the verify subcommand accepted the tape
+ against that digest at exit 0.
