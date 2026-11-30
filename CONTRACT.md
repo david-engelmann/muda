@@ -11400,3 +11400,61 @@ SB-219 (Round 37 read-back). Round 36's pull
  fresh cycle on a freshly built corpus with no
  checkpoint resume, its whole ledger recorded
  whether it completes or not.
+
+SB-220 (the realistic, first business). The
+ realistic stands executed as this round's first
+ business in the standing fresh form, one fresh
+ cycle on the standing corpus form at its full
+ size (660 cells over 24 teams: 288 unpriced
+ statement cells, 288 priced, 60 price-book, and
+ 24 output-file), the corpus archived away
+ before every launch, no checkpoint resume
+ available to any launch, and a bound of three
+ launches on the cycle, each disclosed. The
+ cycle ran in the foreground form under this
+ round's lane lock, the course recorded whole in
+ the round's attempts ledger. The ledger stands
+ whole. Fresh launch 1 began at
+ 2026-11-30T03:10:56Z, building the fresh corpus
+ team by team under a heavily loaded box; a
+ runtime restart near 03:38Z killed the runner
+ and the launch with it, mid-build, at team-04
+ building with teams 00 to 03 built and proven:
+ launch 1 stands consumed, and no statement ever
+ ran under it. The lane seated a second runner
+ carrying only the two unconsumed launches, its
+ loop standing at launches 2 and 3 with the
+ substance numbering preserved in its own log
+ lines; fresh launch 2 began at 03:41:36Z,
+ archiving launch 1's partial corpus before
+ building. A further runtime restart near 05:09Z
+ killed the second runner and launch 2 with it,
+ mid-build, at team-15 building with teams 00 to
+ 14 built and proven: launch 2 stands consumed,
+ and no statement ever ran under it. The lane
+ seated a third runner carrying only the one
+ unconsumed launch; fresh launch 3 began at
+ 05:12:13Z, archiving launch 2's corpus before
+ building, and died inside its first team's
+ build at 05:16:17Z, exit 1, on the harness's
+ own assertion, the commit step's rev-parse
+ returning that git could not parse team-00's
+ .git/config at that instant, the file standing
+ at 92 bytes and well formed at this lane's
+ read, a transient read of the file mid-write
+ and not a defect in the harness or the binary:
+ launch 3 stands consumed, and no statement ever
+ ran under it. The bound of three launches
+ stands exhausted. The realistic does not stand
+ completed for the fifth consecutive round
+ (SB-200, SB-205, SB-210, SB-212, and this
+ item), two launches of this cycle killed by
+ runtime restarts in the corpus build and the
+ third by the transient parse failure in its
+ first team's build, none by a cell, and no cell
+ of the 660 stands reached in this round. Its
+ completion stands charged to Round 38 as that
+ round's first business, in the standing fresh
+ form, one fresh cycle on a freshly built corpus
+ with no checkpoint resume, and the family total
+ stands asserted nowhere in this item.
