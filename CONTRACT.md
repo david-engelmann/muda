@@ -11750,3 +11750,60 @@ SB-225 (Round 38 read-back). Round 37's pull
  fresh cycle on a freshly built corpus with no
  checkpoint resume, its whole ledger recorded
  whether it completes or not.
+
+SB-226 (the realistic, first business). The
+ realistic stands executed as this round's first
+ business in the standing fresh form, one fresh
+ cycle on the standing corpus form at its full
+ size (660 cells over 24 teams: 288 unpriced
+ statement cells, 288 priced, 60 price-book, and
+ 24 output-file), the corpus archived away
+ before every launch, no checkpoint resume
+ available to any launch, and a bound of three
+ launches on the cycle, each disclosed. The
+ cycle ran under this round's lane lock from the
+ start, the course recorded whole in the round's
+ attempts ledger. The ledger stands whole. Fresh
+ launch 1 began at 2026-11-30T09:51:01Z,
+ building the fresh corpus team by team under a
+ heavily loaded box, and died inside team-09's
+ build, exit 1, on the harness's own assertion,
+ the commit step's rev-parse returning that git
+ could not parse team-09's .git/config at that
+ instant, the file standing at 92 bytes and well
+ formed at this lane's read, a transient read of
+ the file mid-write and not a defect in the
+ harness or the binary: launch 1 stands
+ consumed, teams 00 to 08 built and proven under
+ it, and no statement ever ran under it. The
+ same runner carried launch 2; fresh launch 2
+ began at 2026-11-30T10:32:42Z, archiving launch
+ 1's partial corpus before building. A runtime
+ restart near 11:27Z killed the runner and
+ launch 2 with it, mid-build, at team-13
+ building with teams 00 to 12 built and proven:
+ launch 2 stands consumed, and no statement ever
+ ran under it. The lane seated a third runner
+ carrying only the one unconsumed launch; fresh
+ launch 3 began at 2026-11-30T11:29:58Z,
+ archiving launch 2's corpus before building,
+ and built past both prior death points before a
+ further runtime restart near 13:17Z killed the
+ runner and launch 3 with it, mid-build, at
+ team-20 building with teams 00 to 19 built and
+ proven: launch 3 stands consumed, and no
+ statement ever ran under it. The bound of three
+ launches stands exhausted. The realistic does
+ not stand completed for the sixth consecutive
+ round (SB-200, SB-205, SB-210, SB-212, SB-220,
+ and this item), one launch of this cycle dead
+ on the transient parse failure in its ninth
+ team's build and two killed by runtime restarts
+ in the corpus build, none by a cell, and no
+ cell of the 660 stands reached in this round.
+ Its completion stands charged to Round 39 as
+ that round's first business, in the standing
+ fresh form, one fresh cycle on a freshly built
+ corpus with no checkpoint resume, and the
+ family total stands asserted nowhere in this
+ item.
