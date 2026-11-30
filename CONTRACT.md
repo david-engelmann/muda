@@ -12178,3 +12178,86 @@ SB-232 (the realistic, first business). The
  restart cadence and no sibling load, the whole
  cycle inside ten minutes. No completion charge
  carries forward.
+
+SB-233 (base gate and batteries). The base gate
+ stands run whole in the round's Codespace on
+ the base tree assembled fresh through the API
+ and verified blob for blob at both seats (76 of
+ 76 at this lane's local assembly, and again
+ against the manifest in the codespace), the
+ tree d7042a140588fadbdb3a2f61e170645dd53b2c40.
+ Cargo test stands clean on its first attempt:
+ 25 tests in all, 2 unit and 23 integration, no
+ failures. Clippy stands clean on its first
+ attempt, cargo clippy --all-targets -- -D
+ warnings. The format check stands at exit 0
+ with an empty diff. The debug build stands
+ clean on its first attempt. The debug binary's
+ digest stands build-path scoped, as it must: at
+ the codespace target path (the codespace
+ scratch target/debug/muda, built under the
+ codespace's rustc 1.100.1) it stands at
+ 5a3a776820b798ab85f3f21b02db7e38, and at this
+ lane's local target path, the same target path
+ on this box under its rustc 1.91.1, a single
+ local cargo build run for the comparison stands
+ at b81860b09e32fe4109fe417dc138ee5d, the
+ standing value reproduced exactly. The two
+ digests differ because the two toolchains
+ differ; each figure stands at its own named
+ path and neither stands bare. The batteries
+ drove the codespace build. The batteries stand
+ run in the codespace in two seatings. The first
+ seating ran under the codespace image's default
+ interpreter, Python 3.14.2: the draw battery
+ passed at 14 cells, 0 failures on its first
+ launch and the joints battery at 9 cells, 0
+ failures on its first launch; the boundary
+ battery exhausted its three launches at 11
+ cells, 3 failures a launch, every failure at
+ the chain-992 oracle cells (the oracle
+ answering its writes-nothing refusal at exit 1
+ where the calibration wants the crash class on
+ the crash-992 cell, and completing at exit 0
+ with the head link moved on the head-992 cell);
+ the differential exhausted its three launches
+ at 14 cases, 240 steps, 42 failures a launch,
+ the failures standing on the output-path cells
+ where the oracle under that interpreter answers
+ exit 0 against the port's refusal at exit 1.
+ The cause stands identified at this lane's
+ hand: the oracle's recursion depth and
+ repository-guard path resolution under Python
+ 3.14 differ from the Python 3.12 calibration
+ every prior round's battery figures stand on;
+ the failures are an interpreter artifact of the
+ seating, not a defect in the harness, the
+ oracle, or the binary, and the realistic, whose
+ cells do not turn on that calibration,
+ completed whole under the same interpreter at
+ SB-232. The second seating re-ran all four
+ passes under the codespace's own Python 3.12
+ for a uniform interpreter across the family,
+ and the family's figures stand from that
+ seating: the boundary battery at 11 cells, 0
+ failures on its first launch; the draw battery
+ at 14 cells, 0 failures on its first launch;
+ the joints battery at 9 cells, 0 failures on
+ its first launch; the differential at 14 cases,
+ 240 steps, 0 failures on its first launch.
+ Inside the boundary battery the carried SB-65a
+ measurement stands re-measured fresh on both
+ implementations in SB-218's corrected form: the
+ spelled-parent chains at 990 and 991 stand
+ guard-refused and the chain at 992 stands in
+ the crash class; the away chains at 40 stand
+ landing and at 41 stand refused; the
+ head-is-output chains at 40, 41, and 991 stand
+ landing, the 991 chain onto the repository
+ itself refused with its head link standing, and
+ the chain at 992 stands in the crash class with
+ its head link untouched; the single-link case
+ stands landing inside, replacing the link, on
+ both implementations, the outside file
+ unwritten. SB-65a stands carried open by name,
+ re-measured and not amended.
