@@ -14364,3 +14364,42 @@ SB-262 (closure). Round 43 closes. The Status
  golden verified whole by digest alone. Round 44
  opens from this closure. SB-11 and SB-65a stand
  carried open, untouched.
+
+SB-263 (repair record, standing outside the
+ Status range). SB-258's realistic account
+ states that the statements ran team by team at
+ 25 cells a team over the 24 teams, 600
+ statement cells in all; the name in that count
+ stands misdistributed over 24 cells. The
+ statements phase's 600 cells comprise 576
+ statement cells (288 unpriced and 288 priced,
+ 24 statement cells a team) and the round's 24
+ output-file cells (one a team), exactly the
+ decomposition SB-258's own opening sentence and
+ SB-262's closure account both state: the
+ battery's 660 cells standing at 288 unpriced
+ statement cells, 288 priced, 60 price-book, and
+ 24 output-file. The phase's course stands
+ exactly as SB-258 states it (the price books at
+ 60 cells before the phase, the phase's per-team
+ increments of 25 cells in the harness's own
+ log, the battery closing at 660 cells, 0
+ failures, exit 0); no figure in SB-258 changes,
+ and no conclusion in any item of this round
+ changes. SB-258 stands unrewritten. The point
+ stands raised by the review shell on pull
+ request 73, its one actionable comment, graded
+ Minor, and it is fixed here rather than
+ dismissed: the round's own two sentences
+ distribute the one name over two different
+ sets, and the counts discipline distributes
+ every name over exactly the cells it covers.
+ The repair census for muda stands at eight
+ repair records standing outside the Status
+ range at this head, named SB-143, SB-169,
+ SB-185, SB-217, SB-218, SB-243, SB-250, and
+ this record SB-263; the Status range itself
+ stands unchanged at SB-1 to SB-262. With this
+ record appended, the contract stands at 643,891
+ bytes. Round 44 opens at SB-264. SB-11 and
+ SB-65a stand carried open, untouched.
