@@ -13241,3 +13241,93 @@ SB-248 (carried items and status). SB-11 stands
  SB-248 on the branch over the base contract of
  574,652 bytes, and the contract stands ready
  for closure.
+
+SB-249 (closure). Round 41 closes. The Status
+ range stands at SB-1 to SB-249 with SB-143,
+ SB-169, SB-185, SB-217, SB-218, and SB-243
+ standing outside it as repair records, and the
+ contract stands at 595,940 bytes. This round's
+ closure commit removes the rounds sentence from
+ the book introduction
+ (book/src/introduction.md) and the storefront
+ draft (docs/STOREFRONT_README_DRAFT.md) under
+ the owner's ruling of 2026-11-30, completing
+ the removal the fleet ruling ordered (the
+ fleet-records DECISION notice 20261130T184450Z,
+ item 7): the sentence Closed perfection rounds,
+ 39 of 100. stands removed exactly, with one
+ adjacent space, from the identical
+ 446-character status paragraph in each file,
+ the book introduction standing at 6,105 bytes
+ and the storefront draft at 5,649 bytes after
+ the removal, each file otherwise byte-identical
+ and each file's paragraph standing
+ byte-identical to the README's standing
+ paragraph after it; no rounds sentence stands
+ anywhere in the repo's public text after this
+ commit, the README's instance having been
+ removed at Round 40's closure, and no rounds
+ line stands added or updated anywhere this
+ round, the counters living in the records from
+ here. No other file outside the contract
+ changes in the closure commit. The closure gate
+ stands executed whole in SB-158's construction
+ on the pre-closure head's tree
+ a704dc53c24b8011de657ea34d05b5ab3840d078, named
+ here in full: the tree assembled fresh through
+ the API at this lane's hand and verified blob
+ for blob (76 of 76) against the live listing
+ before the gate ran, differing from the
+ verified base tree only in CONTRACT.md, and
+ transferred to the round's Codespace and
+ re-verified there against its manifest (76
+ entries, no mismatches) before the gate ran
+ there. The gate's single seating in the
+ codespace (2026-12-01T02:05:12Z to 02:05:53Z)
+ ran under the gate script's own lane-lock hold,
+ the course recorded whole in the round's
+ attempts ledger: cargo test clean on attempt 1
+ at 25 tests (2 unit and 23 integration), clippy
+ clean on attempt 1, fmt at exit 0 with an empty
+ diff, the debug build clean on attempt 1, the
+ closure binary at md5
+ 5a3a776820b798ab85f3f21b02db7e38 at the closure
+ build's own codespace target path, the DEBUG
+ build the binary of record, reproducing the
+ codespace base build's value at its own path
+ exactly, as measured at both paths; the
+ boundary battery at 11 cells, the draw battery
+ at 14 cells, and the joints battery at 9 cells,
+ each with no failures on its first launch, and
+ the differential at 14 cases and 240 steps with
+ no failures on its first launch, all on the
+ closure build under the codespace's CPython
+ 3.12. The codespace stands stopped at the close
+ of the round's heavy work under the rotation
+ discipline. The carried items and storefront
+ grades stand as stated at SB-248: item 3
+ PASSING, item 8 NOT PASSING, and item 10 stated
+ as not rendered in this round's record, no
+ rendered check having been run. The closure
+ census at the pre-closure head itself stands at
+ 74 files scanned under the Python codepoint
+ scan, the planted control counted first, at
+ U+2014 0 and U+2013 0 over the assembled
+ closure tree. The census of the one word
+ attacked across the head contract stands at ten
+ occurrences at this head (three in SB-213, four
+ in SB-218, one in SB-219, one in SB-225, one in
+ SB-231), no occurrence stating a quantity of
+ that name; SB-213 and SB-218 stand unrewritten.
+ The verification family stands at 694 cells
+ with no failures (the realistic at 660 cells,
+ completed on its first fresh launch in the
+ codespace at SB-245; the boundary battery at 11
+ cells; the draw battery at 14 cells; the joints
+ battery at 9 cells), the differential at 14
+ cases and 240 steps with no failures, the pin
+ suite at 241 tests over its 19 result lines
+ with no failures, and the golden verified whole
+ by digest alone. Round 42 opens from this
+ closure. SB-11 and SB-65a stand carried open,
+ untouched.
