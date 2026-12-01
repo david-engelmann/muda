@@ -56,8 +56,8 @@ cd muda
 cargo build --quiet
 git init -q ../ledger
 cd ../ledger
-git config user.name "J. Doe"
-git config user.email "jdoe@example.com"
+export GIT_AUTHOR_NAME="J. Doe" GIT_AUTHOR_EMAIL="jdoe@example.com" GIT_COMMITTER_NAME="J. Doe" GIT_COMMITTER_EMAIL="jdoe@example.com"
+git config commit.gpgsign false
 echo "total = a + b" > report.py
 git add .
 GIT_AUTHOR_DATE="2026-03-02T09:00:00+00:00" GIT_COMMITTER_DATE="2026-03-02T09:00:00+00:00" git commit -q -m "Add the report total"
@@ -132,7 +132,7 @@ cd ../muda
 }
 ```
 
-The fix-forward joins by its `Fixes:` trailer, so it is billed to the commit the trailer names, and the example card prices it at 7.50. The dates and the author are pinned, so the shas come out the same on every run.
+The fix-forward joins by its `Fixes:` trailer, so it is billed to the commit the trailer names, and the example card prices it at 7.50. The dates, the author and the committer are pinned and signing is off for the example, so the shas come out the same on every run.
 
 ## Scope and boundaries
 
