@@ -12827,3 +12827,32 @@ SB-242 (closure). Round 40 closes. The Status
  failures, and the golden verified whole by
  digest alone. Round 41 opens from this closure.
  SB-11 and SB-65a stand carried open, untouched.
+
+SB-243 (repair record, standing outside the
+ Status range). SB-242's closure sentence states
+ that the contract stands at 573,376 bytes; the
+ figure is wrong by one byte. The contract at
+ the SB-242 head stood at 573,377 bytes (blob
+ 59d1c78481bd0cd455f358a47a3059799f77aaf7),
+ verified at this lane's hand two ways, by the
+ blob's size field and by a full decode of the
+ blob's content, the decoded length agreeing at
+ 573,377 bytes and the recomputed blob digest
+ agreeing with the standing blob. SB-242 stands
+ unrewritten, and no other claim in Round 40
+ rests on the figure: the pull request's body
+ and the round's lane records state 573,377
+ throughout. The repair census for muda stands
+ at six repair records standing outside the
+ Status range at this head, named SB-143,
+ SB-169, SB-185, SB-217, SB-218, and this record
+ SB-243; the Status range itself stands
+ unchanged at SB-1 to SB-242. PR 66's body
+ charges the review shell's true final form to
+ Round 41's settlement read at SB-243; SB-243
+ stands consumed by this repair record, and that
+ settlement read stands charged instead to
+ SB-244, Round 41's opening item. With this
+ record appended, the contract stands at 574,652
+ bytes. Round 41 opens at SB-244. SB-11 and
+ SB-65a stand carried open, untouched.
