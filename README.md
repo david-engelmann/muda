@@ -44,6 +44,128 @@ $ muda statement --month 2026-01 demo
 }
 ```
 
+## Run it
+
+Muda walks the history git reports for one repository, classifies the rework whose author timestamp falls in the stated month, and bills each item to the commit that caused it.
+
+Clone the repository, build it, and take the March statement of a two-commit history where the second commit fixes the first forward. The committed example rates card prices it.
+
+```sh
+git clone https://github.com/david-engelmann/muda.git
+cd muda
+cargo build --quiet
+git init -q ../ledger
+cd ../ledger
+git config user.name "J. Doe"
+git config user.email "jdoe@example.com"
+echo "total = a + b" > report.py
+git add .
+GIT_AUTHOR_DATE="2026-03-02T09:00:00+00:00" GIT_COMMITTER_DATE="2026-03-02T09:00:00+00:00" git commit -q -m "Add the report total"
+echo "total = a + b + c" > report.py
+GIT_AUTHOR_DATE="2026-03-04T09:00:00+00:00" GIT_COMMITTER_DATE="2026-03-04T09:00:00+00:00" git commit -q -am "Count the third column" -m "Fixes: $(git rev-parse HEAD)"
+cd ../muda
+./target/debug/muda statement --month 2026-03 --rates examples/rates.json ../ledger
+```
+
+```text
+{
+  "month": "2026-03",
+  "window": {
+    "from": "2026-03-01",
+    "to": "2026-04-01"
+  },
+  "commits_read": 2,
+  "merges_read": 0,
+  "causes": [
+    {
+      "cause": "fd62f125165f818f4a2575aad89b06ac5a9e03f3",
+      "items": [
+        {
+          "sha": "87a99754ff2ddb968cc4ec07c93cdda6ad0ae472",
+          "class": "fix-forward",
+          "join": "fixes trailer"
+        }
+      ]
+    }
+  ],
+  "unjoined": [],
+  "totals": {
+    "items": 1,
+    "per_class": {
+      "revert": 0,
+      "fix-forward": 1,
+      "redone": 0
+    },
+    "per_cause": {
+      "fd62f125165f818f4a2575aad89b06ac5a9e03f3": 1
+    },
+    "unjoined": 0
+  },
+  "priced": {
+    "currency": "USD",
+    "items_priced": 1,
+    "per_class": {
+      "revert": {
+        "items": 0,
+        "rate": "15.00",
+        "amount": "0.00"
+      },
+      "fix-forward": {
+        "items": 1,
+        "rate": "7.50",
+        "amount": "7.50"
+      },
+      "redone": {
+        "items": 0,
+        "rate": "4.00",
+        "amount": "0.00"
+      }
+    },
+    "per_cause": [
+      {
+        "cause": "fd62f125165f818f4a2575aad89b06ac5a9e03f3",
+        "amount": "7.50"
+      }
+    ],
+    "total": "7.50"
+  }
+}
+```
+
+The fix-forward joins by its `Fixes:` trailer, so it is billed to the commit the trailer names, and the example card prices it at 7.50. The dates and the author are pinned, so the shas come out the same on every run.
+
+## Scope and boundaries
+
+| muda does | muda does not |
+|---|---|
+| Read the commits reachable from the checked out HEAD of one git repository | Read unmerged branches, other repositories, or session traces |
+| Classify reverts, fix-forwards, and tasks done twice whose author timestamp falls in the stated month, read in UTC | Report rework from any other month in the same statement |
+| Bill each item to the commit that caused it and name the join on the item | Join a cause onward to the instruction, prompt, or agent behind the commit, which is not built yet |
+| List an item whose cause cannot be named as unjoined, with the reason | Bill a guessed cause or drop the item |
+| Price the joined items from a rates card, exact in minor units | Price unjoined items or convert between currencies |
+| Write the statement as JSON to stdout, or to a file with -o | Write anything inside the repository it reads |
+
+## Related repos
+
+These tools work on the same kind of record from other angles. Each one is a separate repository and runs on its own.
+
+- [catchledger](https://github.com/david-engelmann/catchledger) records fires, blocks, true catches, false blocks, flake rate, runtime, and cost per catch for each gate, joined from CI logs to what happened next.
+- [secondtake](https://github.com/david-engelmann/secondtake) compares traces from before and after a setup change on cost, time, rework, and rescue rate, and ends in a keep, tune, or revert proposal.
+- [retroforge](https://github.com/david-engelmann/retroforge) turns a retrospective into a pull request against an agent setup, each proposed hunk annotated with the trace moments behind it.
+- [unheard](https://github.com/david-engelmann/unheard) scores every instruction by observed obedience across runs and names the ones agents systematically ignore.
+- [flighttape](https://github.com/david-engelmann/flighttape) lands every agent run as one bundle of events, tool calls, diffs, spend, timings, and the outcome.
+
+## Docs
+
+- [docs/README.md](docs/README.md) indexes the operator guide, the architecture, the wire formats, the comparison, the performance notes, and the FAQ.
+- [docs/GUIDE.md](docs/GUIDE.md) covers the statement flags, the UTC month window, the rates card, and running muda in CI.
+- [book/src/SUMMARY.md](book/src/SUMMARY.md) is the table of contents for the handbook built from the same pages.
+- [schema/](schema/) holds the JSON schemas for the rates card and the statement.
+- [examples/](examples/README.md) lists the committed example rates card.
+- [man/muda.1](man/muda.1) is the manual page.
+- [CONTRACT.md](CONTRACT.md) is the specification every behaviour is held to.
+- [CHANGELOG.md](CHANGELOG.md) records each release.
+
 ## Install
 
 A Rust toolchain and Git are the prerequisites. The build needs a Unix environment, Linux or macOS, or WSL on Windows, because the file write behind the -o output uses Unix-only facilities and the crate does not compile on native Windows. Clone the repo and install the command from it.
