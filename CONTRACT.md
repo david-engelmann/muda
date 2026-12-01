@@ -14261,3 +14261,31 @@ SB-260 (the pinned suite and the golden). The
  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
  and the verify subcommand accepted the tape
  against that digest at exit 0.
+
+SB-261 (carried items and status). SB-11 stands
+ carried open, stated unqualified against the
+ SB-65a measurement at SB-259, neither closed
+ nor amended. SB-65a stands carried open,
+ re-measured fresh on both arms at SB-259 in
+ SB-218's corrected form, neither closed nor
+ amended. Storefront item 3 stands PASSING: the
+ description stands byte-identical at 185
+ characters in the repository description, the
+ README lede, and the Cargo.toml description,
+ read live at SB-257. Storefront item 8 stands
+ NOT PASSING: the homepage stands unset and the
+ topics stand at ai-agents, observability, and
+ rust, read live at SB-257. Storefront item 10
+ stands stated as not rendered: no rendered
+ check was run in this round. No docs charge
+ stands open this round: the rounds sentence
+ stands nowhere in the repo's public text, the
+ book introduction and the storefront draft
+ standing with their status paragraphs
+ byte-identical to the README's standing
+ paragraph at 409 characters since Round 41's
+ closure, and no rounds sentence is added
+ anywhere this round. The round's items stand at
+ SB-257 to SB-261 on the branch over the base
+ contract of 619,652 bytes, and the contract
+ stands ready for closure.
