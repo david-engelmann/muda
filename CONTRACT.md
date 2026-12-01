@@ -13211,3 +13211,33 @@ SB-247 (the pinned suite and the golden). The
  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
  and the verify subcommand accepted the tape
  against that digest at exit 0.
+
+SB-248 (carried items and status). SB-11 stands
+ carried open, stated unqualified against the
+ SB-65a measurement at SB-246, neither closed
+ nor amended. SB-65a stands carried open,
+ re-measured fresh on both arms at SB-246 in
+ SB-218's corrected form, neither closed nor
+ amended. Storefront item 3 stands PASSING: the
+ description stands byte-identical at 185
+ characters in the repository description, the
+ README lede, and the Cargo.toml description,
+ read live at SB-244. Storefront item 8 stands
+ NOT PASSING: the homepage stands unset and the
+ topics stand at ai-agents, observability, and
+ rust, read live at SB-244. Storefront item 10
+ stands stated as not rendered: no rendered
+ check was run in this round. The docs charge
+ stands ready for the closure: the rounds
+ sentence stands in the book introduction and
+ the storefront draft embedded in the identical
+ 446-character status paragraph in both files,
+ verified byte for byte at this lane's base
+ read, and its removal from each file, the
+ sentence and exactly one adjacent space (37
+ bytes), makes each file's paragraph
+ byte-identical to the README's standing
+ paragraph. The round's items stand at SB-244 to
+ SB-248 on the branch over the base contract of
+ 574,652 bytes, and the contract stands ready
+ for closure.
