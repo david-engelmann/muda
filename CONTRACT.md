@@ -13331,3 +13331,44 @@ SB-249 (closure). Round 41 closes. The Status
  by digest alone. Round 42 opens from this
  closure. SB-11 and SB-65a stand carried open,
  untouched.
+
+SB-250 (repair record, standing outside the
+Status range). SB-244's settlement sentence
+states that on the merge commit the runs stand
+at 12 check runs; the count is understated by
+five. The merge commit
+61b55534059db57c175cceed55ffc53b63016491 carries
+17 check runs in total: 15 success, 1 skipped,
+and 1 failure. The first run set of 12 check
+runs (10 success, 1 skipped, and 1 failure) is
+the set SB-244 counted. A second ci run, its
+three gate legs and its gate aggregate, and a
+second bench run, all five check runs at
+success, started on the same commit at
+2026-12-01T00:58:46Z to 01:00:20Z, about ten
+minutes after the merge and about an hour before
+SB-244 was committed, and all five stood
+complete before SB-244 was committed. SB-244
+stands unrewritten, and the docs run's failure
+stands exactly as SB-244 states it: the docs
+run's build job stands failed at its Configure
+GitHub Pages step alone, a hosting setting with
+no docs content behind it, its mdBook and
+rustdoc build step itself standing success, its
+upload standing skipped and its deploy job
+standing skipped; no other run on the merge
+commit stands failed, and no conclusion in
+SB-244 changes. The repair census for muda
+stands at seven repair records standing outside
+the Status range at this head, named SB-143,
+SB-169, SB-185, SB-217, SB-218, SB-243, and this
+record SB-250; the Status range itself stands
+unchanged at SB-1 to SB-249. PR 69's body
+charges the review shell's true final form to
+Round 42's settlement read at SB-250; SB-250
+stands consumed by this repair record, and that
+settlement read stands charged instead to
+SB-251, Round 42's opening item. With this
+record appended, the contract stands at 597,717
+bytes. Round 42 opens at SB-251. SB-11 and
+SB-65a stand carried open, untouched.
