@@ -14705,3 +14705,51 @@ SB-264 (Round 44 read-back). Round 43's pull
  round: the rounds sentence stands nowhere in
  the repo's public text and none is added, the
  counters living in the records from here.
+
+SB-265 (the realistic, first business). The
+ realistic stands executed as this round's first
+ business in the standing fresh form, one fresh
+ cycle on the standing corpus form at its full
+ size (660 cells over 24 teams: 288 unpriced
+ statement cells, 288 priced, 60 price-book, and
+ 24 output-file), the corpus archived away
+ before every launch, no checkpoint resume
+ available to any launch, and a bound of three
+ launches on the cycle, each disclosed. The
+ cycle ran in the round's per-repo GitHub
+ Codespace, muda-build-9x4x99qjxrx39vwv, under
+ the standing heavy-build order, the course
+ recorded whole in the round's attempts ledger:
+ this lane launched the cycle itself and watched
+ it complete. The driver is this round's driver
+ loading the Round 21 realistic harness byte for
+ byte, the binary driven is the codespace base
+ build at the codespace scratch target path (its
+ digest standing in SB-266, build-path scoped),
+ the oracle is the driven copy transferred to
+ the codespace with the round's verified trees,
+ and the cycle's cells ran under the codespace's
+ CPython 3.12 (3.12.3), the run of record for
+ this round under the charge laid at SB-264, the
+ same seating the round's battery figures stand
+ on at SB-266. The ledger stands whole. Fresh
+ launch 1 began at 2026-12-01T17:15:04Z,
+ building the fresh corpus team by team, and the
+ corpus stood complete: 24 repositories, 3,648
+ commits, composition proven from git. The price
+ books ran at 60 cells. The statements then ran
+ team by team at 25 cells a team over the 24
+ teams, the statements phase comprising 576
+ statement cells and the round's 24 output-file
+ cells run beside them, 600 cells in the phase
+ in all, and the battery closed at 660 cells, 0
+ failures, exit 0, the driver done at
+ 2026-12-01T17:24:00Z. One launch of the bound
+ of three stands consumed; launches 2 and 3 were
+ not needed, and no corpus archive arose, one
+ launch only standing. The realistic stands
+ completed fresh for the sixth consecutive
+ round, on the codespace course that first
+ carried it at Round 39 after six rounds dead in
+ the corpus build on this box. No completion
+ charge carries forward.
