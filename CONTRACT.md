@@ -14947,3 +14947,57 @@ SB-269 (closure). Round 44 closes. The Status
  golden verified whole by digest alone. Round 45
  opens from this closure. SB-11 and SB-65a stand
  carried open, untouched.
+
+SB-270 (repair record, standing outside the
+ Status range). Four prior rounds' realistic
+ accounts carry the same misdistribution SB-263
+ repaired in SB-258: SB-232 (Round 39), SB-238
+ (Round 40), SB-245 (Round 41), and SB-252
+ (Round 42) each state that the statements ran
+ team by team at 25 cells a team over the 24
+ teams, 600 statement cells in all; in each the
+ name in that count stands misdistributed over
+ 24 cells. The instances stand verified at this
+ round's hand in the head contract, the
+ sentence's count phrase standing at line 12,164
+ of the contract in SB-232, at line 12,629 in
+ SB-238, at line 13,116 in SB-245, and at line
+ 13,664 in SB-252, each item stating the correct
+ decomposition in its own opening sentence. In
+ each instance the statements phase's 600 cells
+ comprise 576 statement cells (288 unpriced and
+ 288 priced, 24 statement cells a team) and the
+ round's 24 output-file cells (one a team),
+ exactly the decomposition each item's own
+ opening sentence states: the battery's 660
+ cells standing at 288 unpriced statement cells,
+ 288 priced, 60 price-book, and 24 output-file.
+ Each phase's course stands exactly as its own
+ item states it (the price books at 60 cells,
+ the phase's per-team increments of 25 cells in
+ the harness's own log, the battery closing at
+ 660 cells, 0 failures, exit 0); no figure in
+ any of the four items changes, and no
+ conclusion in any item of any round changes. A
+ sweep of the whole contract at this round's
+ hand finds no other cells-in-all distribution,
+ the only other occurrences of the phrase
+ standing in SB-258 (repaired by SB-263) and in
+ SB-263's own quotation of SB-258 in the act of
+ repairing it. The four items stand unrewritten.
+ The point stands raised by the Round 43 red
+ team's sweep, its one Minor, not holding that
+ round's gate, and charged to this round by
+ name, and it is fixed here rather than
+ dismissed: the counts discipline distributes
+ every name over exactly the cells it covers, in
+ every round's items alike. The repair census
+ for muda stands at nine repair records standing
+ outside the Status range at this head, named
+ SB-143, SB-169, SB-185, SB-217, SB-218, SB-243,
+ SB-250, SB-263, and this record SB-270; the
+ Status range itself stands unchanged at SB-1 to
+ SB-269. With this record appended, the contract
+ stands at 670,772 bytes. Round 45 opens at
+ SB-271. SB-11 and SB-65a stand carried open,
+ untouched.
