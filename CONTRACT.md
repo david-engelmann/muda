@@ -13672,3 +13672,66 @@ SB-252 (the realistic, first business). The
  first carried it at Round 39 after six rounds
  dead in the corpus build on this box. No
  completion charge carries forward.
+
+SB-253 (base gate and batteries). The base gate
+ stands run whole in the round's Codespace on
+ the base tree assembled fresh through the API
+ and verified blob for blob at both seats (76 of
+ 76 at this lane's local assembly, and again
+ against the manifest in the codespace), the
+ tree 76e25818ab7345dc19a567ead3a98ce5404ebcea.
+ The gate's single seating (2026-12-01T04:34:40Z
+ to 04:35:05Z) ran as follows. Cargo test stands
+ clean on its first attempt: 25 tests in all, 2
+ unit and 23 integration, no failures. Clippy
+ stands clean on its first attempt, cargo clippy
+ --all-targets -- -D warnings. The format check
+ stands at exit 0 with an empty diff. The debug
+ build stands clean on its first attempt. The
+ debug binary's digest stands build-path scoped,
+ as it must: at the codespace target path (the
+ codespace scratch target/debug/muda, built
+ under the codespace's rustc 1.100.1) it stands
+ at 5a3a776820b798ab85f3f21b02db7e38, and at
+ this lane's local target path, the same target
+ path on this box under its rustc 1.91.1, a
+ single local cargo build run for the comparison
+ stands at b81860b09e32fe4109fe417dc138ee5d, the
+ standing value reproduced exactly. The two
+ digests differ because the two toolchains
+ differ; each figure stands at its own named
+ path and neither stands bare. The batteries
+ drove the codespace build. The batteries stand
+ run in the codespace in one seating under the
+ codespace's CPython 3.12 (3.12.3) for a uniform
+ interpreter across the family, the seating this
+ round's charge names as the run of record: the
+ boundary battery at 11 cells, 0 failures on its
+ first launch; the draw battery at 14 cells, 0
+ failures on its first launch; the joints
+ battery at 9 cells, 0 failures on its first
+ launch; the differential at 14 cases, 240
+ steps, 0 failures on its first launch. No
+ second seating stands in this round: the
+ interpreter divergence Round 39's first seating
+ measured under the codespace's default Python
+ 3.14 does not arise under the charged seating,
+ and the realistic, whose cells do not turn on
+ that calibration, completed whole under the
+ same Python 3.12 seating at SB-252. Inside the
+ boundary battery the carried SB-65a measurement
+ stands re-measured fresh on both
+ implementations in SB-218's corrected form: the
+ spelled-parent chains at 990 and 991 stand
+ guard-refused and the chain at 992 stands in
+ the crash class; the away chains at 40 stand
+ landing and at 41 stand refused; the
+ head-is-output chains at 40, 41, and 991 stand
+ landing, the 991 chain onto the repository
+ itself refused with its head link standing, and
+ the chain at 992 stands in the crash class with
+ its head link untouched; the single-link case
+ stands landing inside, replacing the link, on
+ both implementations, the outside file
+ unwritten. SB-65a stands carried open by name,
+ re-measured and not amended.
