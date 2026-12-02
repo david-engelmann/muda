@@ -15499,3 +15499,82 @@ SB-275 (carried items and status). SB-11 stands
  stand at SB-271 to SB-275 on the branch over
  the base contract of 670,772 bytes, and the
  contract stands ready for closure.
+
+SB-276 (Round 45 closure). The closure gate ran
+ whole on the pre-closure tree
+ 5dc489dc32be4e7d0904c5879e3a8e8bf9a8dc56 in the
+ local course on this box, and Round 45 closes
+ on its outcome. The tree stands assembled fresh
+ through the API at this lane's own path and
+ verified blob for blob (76 of 76), differing
+ from the verified base tree only in
+ CONTRACT.md, its codepoint scan standing at 74
+ files with no em dashes and no en dashes, the
+ planted control counted first. The gate's
+ seating stood delayed by this box's write
+ fault, and the course stands disclosed: from
+ about 2026-12-02T08:40Z the fault stood in its
+ strong form, python, git, cargo, base64, and
+ perl writes refused with Operation not
+ permitted in waves across the home volume,
+ /tmp, and /dev/shm, while shell-builtin and
+ file-tool writes landed; the standing hygiene
+ stands applied in the interval (the pure
+ download caches cleared, and this lane's own
+ spent scratch pruned of 12,004 files: four
+ archived partial realistic corpora, the
+ exhausted cycle's partial corpus, and two spent
+ build targets, every figure they carried
+ standing in the round's logs), and three
+ assembly forms stood attempted against the
+ fault with zero files banked, no file standing
+ on any write its blob SHA did not verify. The
+ window opened at 09:53:34Z with python, git,
+ and cargo writes each verified at this lane's
+ hand, the tree then assembled whole and
+ verified as above, and the gate launched at
+ 09:57:22Z under the shared build slot. On that
+ tree the full cargo suite passed clean on its
+ first attempt at 25 tests, 2 unit and 23
+ integration, its four result lines standing 2,
+ 0, 23, 0 in file order; clippy passed clean on
+ its first attempt; rustfmt stood at exit 0 with
+ an empty diff; and the debug build passed clean
+ on its first attempt, the gate completing at
+ 09:59:16Z on its single seating. The closing
+ pair stands equal: the closure build's binary
+ stands at md5 b81860b09e32fe4109fe417dc138ee5d
+ at the closure target path under rustc 1.91.1,
+ reproducing the base build's value at its own
+ path at SB-273 exactly, each digest build-path
+ scoped. The batteries passed whole on the
+ closure build under this box's CPython 3.12.3,
+ each on its first launch: boundary 11 cells and
+ 0 failures, draw 14 cells and 0 failures,
+ joints 9 cells and 0 failures, the three
+ standing at 34 cells, and the differential at
+ 14 cases and 240 steps with 0 failures. The
+ round's traced total stands asserted from its
+ executed parts: 34 cells in all, the batteries'
+ 34 with the realistic contributing none, its
+ standing uncompleted recorded whole at SB-272;
+ the standing form's total of 694 (34 + 660)
+ does not stand this round, and no figure in
+ this item traces to the realistic. The pin
+ suite and the golden stand at SB-274, outside
+ the cell total as in every round. The census of
+ the one word attacked stands at ten at this
+ head, counted from the landed contract blob at
+ the pre-closure head, no occurrence stating a
+ quantity of that name, this round's items
+ adding none. The contract stands at 696,750
+ bytes at this closure, carrying the record SB-1
+ to SB-275 with SB-143, SB-169, SB-185, SB-217,
+ SB-218, SB-243, SB-250, SB-263, and SB-270
+ standing outside it as repair records, the
+ repair census standing complete at nine, and
+ this item closing the Status range at SB-276.
+ No rounds sentence stands in the repo's public
+ text and none is added by this closure. Round
+ 45 stands closed on the branch, ready for the
+ owner's gate.
