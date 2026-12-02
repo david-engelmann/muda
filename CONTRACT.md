@@ -15307,3 +15307,71 @@ SB-271 (Round 45 read-back). Round 44's pull
  this round: the rounds sentence stands nowhere
  in the repo's public text and none is added,
  the counters living in the records from here.
+
+SB-272 (the realistic, standing uncompleted this
+ round). The realistic battery did not complete
+ at this round, and no completion figure is
+ claimed for it: the consecutive completion
+ count rests at six, Rounds 39 to 44, and the
+ seventh completion does not stand. The
+ segment's whole attempt history stands here.
+ The fresh cycle's first launch took the shared
+ build slot at 2026-12-02T05:16:43Z, built its
+ corpus wholly fresh, proved team-00 from git at
+ 152 commits, and stood mid-build on team-01 at
+ 114 of 152 commits when this box's runtime
+ restarted at about 05:31Z, killing the driver
+ and its runner whole; no phase cell ran on it.
+ The second launch took the slot at 06:00:05Z,
+ archived the partial corpus aside, built wholly
+ fresh, and stood with eleven repositories built
+ and proven and team-11 at 119 of 152 commits
+ when the runtime restarted a second time, at
+ about 07:21Z, killing the driver and its runner
+ whole again; no phase cell ran on it. The third
+ launch stood queued on the slot behind another
+ lane's gate from 07:28:32Z, took the slot at
+ 08:33:16Z, archived the partial corpus aside,
+ built team-00 fresh, and died inside team-00's
+ build on the harness's own assertion, commit
+ did not land: team00 m08 base theta, a git
+ commit failing silently under this box's load
+ and its intermittent write fault. The runner,
+ by its standing internal loop of three launches
+ per seating, then fired two further launches
+ before the lane stood it down, at 08:40:41Z and
+ at 08:44:05Z, each dying at once at git init on
+ the error unable to write symref for HEAD:
+ Operation not permitted, this box's EPERM write
+ fault standing active at that hour; those two
+ launches stand disclosed as an overrun of the
+ segment's bound of three by the runner's
+ design, the lane's relaunches after the restart
+ kills having handed the runner a fresh internal
+ loop, and they ran no cell and produced no
+ figure. The runner declared its cycle exhausted
+ at 08:47:31Z and the lane stopped the segment
+ there. On no launch did the corpus complete its
+ 24 repositories, so the statements phase never
+ began: no statement cell was executed, neither
+ the 288 unpriced nor the 288 priced, the 24
+ output-file cells that run beside them never
+ ran, and the price-book phase never began, its
+ 60 cells unexecuted. The 660 cells of the
+ standing decomposition stand unexecuted in
+ whole, and no part of them is claimed. Every
+ failure mode in the segment is infrastructure:
+ two runtime restarts, the box's intermittent
+ write fault standing active, and a commit lost
+ under load; no product failure stands anywhere
+ in the segment's record, the binary and the
+ oracle standing as SB-273 records them. The
+ round asserts its traced total from the
+ executed parts alone: 34 cells, the batteries
+ at SB-273, the realistic contributing none,
+ against the standing form's 694 (34 + 660)
+ which does not stand this round. The realistic
+ stands charged fresh to the next round in its
+ standing form, its corpus to be built wholly
+ fresh there as every completion's corpus has
+ been.
