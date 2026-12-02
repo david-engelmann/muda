@@ -15434,3 +15434,35 @@ SB-273 (base gate and batteries). The base gate
  with their digests matching the Round 21
  originals. No gate figure in this item traces
  to any other hand or any other tree.
+
+SB-274 (pin suite and golden digest). The pinned
+ flighttape tree stands assembled fresh through
+ the API at this lane's own path and verified
+ blob for blob (50 of 50) against the pin commit
+ 74a83298aeb31c82e62b9fb0c613f5bc8600799e named
+ in the owner's scoped execution ruling, and its
+ suite and golden ran whole in the local course
+ under the shared build slot on that verified
+ tree. The pin suite passed whole: 241 tests, 0
+ failed, over exactly 19 result lines standing
+ in file order at 3, 0, 22, 19, 34, 5, 13, 8,
+ 17, 12, 15, 22, 3, 5, 13, 24, 1, 25, 0, the
+ suite's exit standing at 0, under rustc 1.91.1
+ at this lane's target path, the run completing
+ at 2026-12-02T05:16:43Z after standing queued
+ behind this round's own batteries. The golden
+ tape stands reproduced by digest alone: the
+ pinned tree's 1,661-byte JSONL fixture
+ converted clean to a tape of 1,663 bytes, the
+ conversion's exit standing at 0; the tape's
+ digest printed as
+ cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3;
+ and the verify run, given the digest alone and
+ no expected tape, answered that the digest
+ matches that same value and exited 0. The
+ digest stands as the golden's whole evidence,
+ as it has stood since SB-44: no tape bytes are
+ carried in this record, and the tape's own
+ bytes were not consulted by the verify run. No
+ figure in this item traces to any other hand or
+ any other tree.
