@@ -15375,3 +15375,62 @@ SB-272 (the realistic, standing uncompleted this
  standing form, its corpus to be built wholly
  fresh there as every completion's corpus has
  been.
+
+SB-273 (base gate and batteries). The base gate
+ and the batteries ran whole at this round's
+ base in the local course on this box, on the
+ verified extraction, under the shared build
+ slot, the Codespace course standing exhausted
+ on billing as SB-271 records. The gate launched
+ at 2026-12-02T04:00:58Z, stood queued on the
+ slot behind another lane's gate until
+ 04:06:54Z, and ran whole on its single seating
+ to 04:09:37Z: the full cargo suite clean on its
+ first attempt at 25 tests, 2 unit and 23
+ integration, its four result lines standing 2,
+ 0, 23, 0 in file order; clippy clean on its
+ first attempt; rustfmt at exit 0 with an empty
+ diff on its first attempt; and the debug build
+ clean on its first attempt. The binary stands
+ at md5 b81860b09e32fe4109fe417dc138ee5d at this
+ lane's local target path under rustc 1.91.1,
+ the standing local value at that path
+ reproduced exactly, the digest being build-path
+ scoped and no other path's value being claimed
+ for it. The batteries driver relaunched at
+ 04:16:28Z after the runner write fault recorded
+ in this round's attempts ledger, its first
+ launch having died before any pass ran because
+ the runner file stood absent on disk despite
+ its write reporting success, the file standing
+ rewritten and size-verified before the
+ relaunch; the driver stood queued on the slot
+ behind two gates in turn, and took the slot at
+ 04:44:36Z. The boundary battery passed whole on
+ its first launch, 11 cells and 0 failures; the
+ draw battery passed whole on its first launch,
+ 14 cells and 0 failures; the joints battery
+ passed whole on its first launch, 9 cells and 0
+ failures; the three standing at 34 cells in
+ all. The differential harness passed whole on
+ its first launch against the same build, 14
+ cases and 240 steps with 0 failures; its launch
+ ran long under this box's load, the load
+ average standing above 30 through it, its steps
+ traced live at this lane's hand to live oracle
+ and binary invocations on its fixture
+ repositories, no stall standing behind the
+ duration. Every pass ran under this box's
+ CPython 3.12.3 as the run of record through the
+ lane's driver, which loads the Round 21 harness
+ byte for byte, the same interpreter standing as
+ the realistic's run of record at SB-272. The
+ oracle's driven copy stands verified against
+ its pristine commit under SB-271: exactly the
+ three contracted name-substitution lines
+ differ, its history and statement modules
+ byte-identical. The draw battery's staging
+ files stand copied from the Round 21 scratch
+ with their digests matching the Round 21
+ originals. No gate figure in this item traces
+ to any other hand or any other tree.
