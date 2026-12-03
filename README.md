@@ -230,15 +230,14 @@ Build a small repository with one reverted commit in its January history, then t
 ```console
 $ git init -q demo
 $ cd demo
-$ export GIT_AUTHOR_NAME="J. Doe" GIT_AUTHOR_EMAIL="jdoe@example.com" GIT_COMMITTER_NAME="J. Doe" GIT_COMMITTER_EMAIL="jdoe@example.com"
 $ git config commit.gpgsign false
 $ git config user.name "J. Doe"
 $ git config user.email "jdoe@example.com"
 $ echo "button" > export.py
 $ git add .
-$ GIT_AUTHOR_DATE="2026-01-05T09:00:00+00:00" GIT_COMMITTER_DATE="2026-01-05T09:00:00+00:00" git commit -q -m "Add the export button"
+$ GIT_AUTHOR_NAME="J. Doe" GIT_AUTHOR_EMAIL="jdoe@example.com" GIT_COMMITTER_NAME="J. Doe" GIT_COMMITTER_EMAIL="jdoe@example.com" GIT_AUTHOR_DATE="2026-01-05T09:00:00+00:00" GIT_COMMITTER_DATE="2026-01-05T09:00:00+00:00" git commit -q -m "Add the export button"
 $ echo "no button" > export.py
-$ GIT_AUTHOR_DATE="2026-01-12T09:00:00+00:00" GIT_COMMITTER_DATE="2026-01-12T09:00:00+00:00" git commit -q -am 'Revert "Add the export button"'
+$ GIT_AUTHOR_NAME="J. Doe" GIT_AUTHOR_EMAIL="jdoe@example.com" GIT_COMMITTER_NAME="J. Doe" GIT_COMMITTER_EMAIL="jdoe@example.com" GIT_AUTHOR_DATE="2026-01-12T09:00:00+00:00" GIT_COMMITTER_DATE="2026-01-12T09:00:00+00:00" git commit -q -am 'Revert "Add the export button"'
 $ cd ..
 $ muda statement --month 2026-01 demo
 {

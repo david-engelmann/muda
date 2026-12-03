@@ -4,7 +4,7 @@
   <img src="media/benchmark-chart.svg" alt="muda benchmark profile" width="920">
 </p>
 
-Measured by `.github/workflows/bench.yml` on GitHub-hosted `ubuntu-latest` runners (`rustc 1.100.1`), median of 5 runs over synthetic Git histories built by `scripts/bench.py` with `--rates examples/rates.json`.
+Measured by `.github/workflows/bench.yml` on GitHub-hosted `ubuntu-latest` runners (`rustc 1.100.1`), median of 5 runs over synthetic Git histories built by `scripts/bench.py`. The script writes its own rates file for `muda statement --rates`.
 
 ## Latest `main` Hosted Run (`678.1 KiB` Stripped Binary, `Intel Xeon 6975P-C`)
 
@@ -15,6 +15,8 @@ Measured by `.github/workflows/bench.yml` on GitHub-hosted `ubuntu-latest` runne
 | `500` | `17.52 ms` | `28,539 commits/s` |
 
 ## Indexed vs Pre-Index Attribution Comparison (`AMD EPYC 9V74` / `9V45`)
+
+The indexed and pre-index results came from separate hosted runs (AMD EPYC 9V74 for the indexed binary, AMD EPYC 9V45 for the pre-index binary), so small deltas mix code and runner variance; the scale of the difference does not.
 
 | Commits Reachable from `HEAD` | Indexed Binary (`678.1 KiB`) | Effective Rate | Pre-Index Binary (`670.0 KiB`) | Effective Rate |
 | ---: | ---: | ---: | ---: | ---: |
