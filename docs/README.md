@@ -19,7 +19,6 @@ Welcome to the documentation suite for `muda` (Japanese for *waste*), the zero-d
 | [Ecosystem Comparison](COMPARISON.md) | Engineering leaders | How `muda` differs from DORA/git-churn dashboards (LinearB/Swarmia), token billing, and `catchledger` |
 | [Performance & Scale](PERFORMANCE.md) | Infrastructure teams | Hosted `ubuntu-latest` statement latency (`50` to `500` commits in `14.31` to `26.23 ms`) |
 | [Frequently Asked Questions](FAQ.md) | All users | Crates.io/PyPI naming warning (`muda` collision), `unjoined` items, UTC month boundaries, shallow clones |
-| [Storefront README Draft](STOREFRONT_README_DRAFT.md) | Maintainers & Muse seat | Drop-in visual storefront upgrade preserving `34 of 100` rounds pin |
 
 ## Machine-Readable Contracts
 

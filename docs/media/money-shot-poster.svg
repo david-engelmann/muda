@@ -7,20 +7,20 @@
   <circle cx="52" cy="31" r="6" fill="#F59E0B"/>
   <circle cx="72" cy="31" r="6" fill="#10B981"/>
   <text x="106" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94A3B8">muda  --  verified CLI capture</text>
-  <rect x="24" y="68" width="912" height="25" rx="5" fill="#152036"/>
-  <text x="34" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#F8FAFC">$ muda statement --month 2026-01 --rates examples/rates.json ./service-repo</text>
-  <text x="34" y="115" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#FB923C">{ &quot;month&quot;: &quot;2026-01&quot;, &quot;window&quot;: { &quot;from&quot;: &quot;2026-01-01&quot;, &quot;to&quot;: &quot;2026-02-01&quot; }, &quot;commits_read&quot;: 6,</text>
-  <text x="34" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#E2E8F0">  &quot;causes&quot;: [</text>
-  <text x="34" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#F87171">    { &quot;cause&quot;: &quot;6b103c2866...&quot;, &quot;items&quot;: [{ &quot;class&quot;: &quot;revert&quot;,      &quot;join&quot;: &quot;revert subject&quot; }] },</text>
-  <text x="34" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#FBBF24">    { &quot;cause&quot;: &quot;8aecd5aba2...&quot;, &quot;items&quot;: [{ &quot;class&quot;: &quot;fix-forward&quot;, &quot;join&quot;: &quot;fixes trailer&quot;  }] },</text>
-  <text x="34" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#38BDF8">    { &quot;cause&quot;: &quot;a9d4e12b...&quot;,   &quot;items&quot;: [{ &quot;class&quot;: &quot;redone&quot;,      &quot;join&quot;: &quot;redone task&quot;    }] }</text>
-  <text x="34" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#E2E8F0">  ], &quot;unjoined&quot;: [],</text>
-  <text x="34" y="301" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#34D399">  &quot;totals&quot;: { &quot;items&quot;: 3, &quot;per_class&quot;: { &quot;revert&quot;: 1, &quot;fix-forward&quot;: 1, &quot;redone&quot;: 1 }, &quot;unjoined&quot;: 0 },</text>
-  <text x="34" y="332" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#FB923C">  &quot;priced&quot;: { &quot;currency&quot;: &quot;USD&quot;, &quot;items_priced&quot;: 3, &quot;total&quot;: &quot;26.50&quot; } }</text>
-  <rect x="24" y="347" width="912" height="25" rx="5" fill="#152036"/>
-  <text x="34" y="363" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#F8FAFC">$ muda statement --month 2026-01 -o ./service-repo/bill.json ./service-repo</text>
-  <text x="34" y="394" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#F87171">error, muda writes nothing inside the repository it reads   [exit 1]</text>
+  <rect x="24" y="65" width="912" height="27" rx="5" fill="#152036"/>
+  <text x="34" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F8FAFC">$ muda statement --month 2026-03 --rates examples/rates.json ../ledger | grep -E &#x27;&quot;(month|commits_read|cause|sha|class|join|total)&quot;&#x27;</text>
+  <text x="34" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#FB923C">  &quot;month&quot;: &quot;2026-03&quot;,</text>
+  <text x="34" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#E2E8F0">  &quot;commits_read&quot;: 2,</text>
+  <text x="34" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#FBBF24">      &quot;cause&quot;: &quot;fd62f125165f818f4a2575aad89b06ac5a9e03f3&quot;,</text>
+  <text x="34" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38BDF8">          &quot;sha&quot;: &quot;87a99754ff2ddb968cc4ec07c93cdda6ad0ae472&quot;,</text>
+  <text x="34" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#34D399">          &quot;class&quot;: &quot;fix-forward&quot;,</text>
+  <text x="34" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#CBD5E1">          &quot;join&quot;: &quot;fixes trailer&quot;</text>
+  <text x="34" y="290" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#FBBF24">      &quot;cause&quot;: &quot;fd62f125165f818f4a2575aad89b06ac5a9e03f3&quot;,</text>
+  <text x="34" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#FB923C">    &quot;total&quot;: &quot;7.50&quot;</text>
+  <rect x="24" y="335" width="912" height="27" rx="5" fill="#152036"/>
+  <text x="34" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F8FAFC">$ muda statement --month 2026-03 -o ../ledger/out.json ../ledger</text>
+  <text x="34" y="380" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#F87171">error, muda writes nothing inside the repository it reads</text>
   <line x1="12" y1="492" x2="948" y2="492" stroke="#1E293B" stroke-width="1"/>
   <circle cx="32" cy="510" r="4.5" fill="#10B981"/>
-  <text x="44" y="514" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#FB923C">ITEMIZED STATEMENT  |  678.1 KiB binary  |  500-commit DAG billed in 26.23 ms (19,062 commits/s)</text>
+  <text x="44" y="514" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#FB923C">EXIT 0  |  678.1 KiB stripped binary  |  500-commit DAG billed in 17.52 ms (28,539 commits/s)</text>
 </svg>

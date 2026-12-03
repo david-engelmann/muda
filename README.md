@@ -1,10 +1,22 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/lockup-dark.svg">
+    <img src="docs/media/lockup-light.svg" alt="muda" width="780">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/david-engelmann/muda/actions/workflows/ci.yml"><img src="https://github.com/david-engelmann/muda/actions/workflows/ci.yml/badge.svg" alt="ci"></a>
+  <a href="https://github.com/david-engelmann/muda/actions/workflows/clean-install.yml"><img src="https://github.com/david-engelmann/muda/actions/workflows/clean-install.yml/badge.svg" alt="clean-install"></a>
+  <a href="https://github.com/david-engelmann/muda/actions/workflows/docs.yml"><img src="https://github.com/david-engelmann/muda/actions/workflows/docs.yml/badge.svg" alt="docs"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-orange.svg" alt="MIT License"></a>
+</p>
+
 # muda
 
 Meters the rework tax across a fleet. Every reverted diff, redone task, and fix-forward is charged to the instruction that caused it, and the charges come back as an itemized statement.
 
 Muda is a command line tool that reads one git repository's whole history and writes an itemized statement for one stated calendar month as JSON. The read covers the commits reachable from the checked out HEAD, so work that lives only on unmerged branches is not read. Check out the branch whose history the statement should cover. It finds the month's rework, commits that revert an earlier commit, commits that fix one forward, and tasks done twice, and it bills every item to the commit that caused it, with the join stated on the item itself. An item whose cause cannot be named from the record is listed as unjoined with the reason, never silently billed and never dropped. Catchledger prices checks, muda prices work.
-
-[![ci](https://github.com/david-engelmann/muda/actions/workflows/ci.yml/badge.svg)](https://github.com/david-engelmann/muda/actions/workflows/ci.yml)
 
 ```console
 $ muda statement --month 2026-01 demo
@@ -134,6 +146,10 @@ cd ../muda
 
 The fix-forward joins by its `Fixes:` trailer, so it is billed to the commit the trailer names, and the example card prices it at 7.50. The dates, the author and the committer are pinned and signing is off for the example, so the shas come out the same on every run.
 
+<p align="center">
+  <img src="docs/media/money-shot.gif" alt="muda statement and write-isolation CLI capture" width="880">
+</p>
+
 ## Scope and boundaries
 
 | muda does | muda does not |
@@ -150,14 +166,43 @@ The fix-forward joins by its `Fixes:` trailer, so it is billed to the commit the
 These tools work on the same kind of record from other angles. Each one is a separate repository and runs on its own.
 
 - [catchledger](https://github.com/david-engelmann/catchledger) records fires, blocks, true catches, false blocks, flake rate, runtime, and cost per catch for each gate, joined from CI logs to what happened next.
-- [secondtake](https://github.com/david-engelmann/secondtake) compares traces from before and after a setup change on cost, time, rework, and rescue rate, and ends in a keep, tune, or revert proposal.
-- [retroforge](https://github.com/david-engelmann/retroforge) turns a retrospective into a pull request against an agent setup, each proposed hunk annotated with the trace moments behind it.
-- [unheard](https://github.com/david-engelmann/unheard) scores every instruction by observed obedience across runs and names the ones agents systematically ignore.
 - [flighttape](https://github.com/david-engelmann/flighttape) lands every agent run as one bundle of events, tool calls, diffs, spend, timings, and the outcome.
+- [onrecord](https://github.com/david-engelmann/onrecord) keeps cross-session claims with their evidence receipts and supersession chains.
+- [tetlock](https://github.com/david-engelmann/tetlock) records plain-sentence pre-action expectations and grades them against what happened.
+- [unheard](https://github.com/david-engelmann/unheard) scores every instruction by observed obedience across runs and names the ones agents systematically ignore.
+- [bluepencil](https://github.com/david-engelmann/bluepencil) strikes ignored rules, rewrites misread ones, and promotes buried ones with quoted receipts.
+- [retroforge](https://github.com/david-engelmann/retroforge) turns multi-session flight tapes into a proposal against an agent setup, each hunk annotated with the trace moments behind it.
+- [secondtake](https://github.com/david-engelmann/secondtake) compares traces from before and after a setup change on cost, time, rework, and rescue rate, and ends in a keep, tune, or revert proposal.
+- [touchstone](https://github.com/david-engelmann/touchstone) tracks proposed setup changes as registered experiments with keep, kill, or rerun verdicts.
+- [impatient-programming](https://github.com/david-engelmann/impatient-programming) states the ten engineering principles and executable document guard governing the line.
+
+<p align="center">
+  <img src="docs/media/retrospective-arc.svg" alt="Retrospective Line ten-repository architecture" width="900">
+</p>
+
+## Architecture
+
+<p align="center">
+  <img src="docs/media/architecture.svg" alt="muda scrubbed Git DAG and minor-unit billing architecture" width="900">
+</p>
+
+## Performance
+
+<p align="center">
+  <img src="docs/media/benchmark-chart.svg" alt="muda benchmark profile" width="900">
+</p>
+
+Measured on a GitHub-hosted `ubuntu-latest` runner (`Intel Xeon 6975P-C`, `--release`, `678.1 KiB` zero-dependency stripped binary). Details in [docs/PERFORMANCE.md](docs/PERFORMANCE.md):
+
+| Commits Reachable from `HEAD` | `statement` Latency (`--rates`) | Throughput |
+| ---: | ---: | ---: |
+| `50` | `9.38 ms` | `5,330 commits/s` |
+| `250` | `13.44 ms` | `18,601 commits/s` |
+| `500` | `17.52 ms` | `28,539 commits/s` |
 
 ## Docs
 
-- [docs/README.md](docs/README.md) indexes the operator guide, the architecture, the wire formats, the comparison, the performance notes, and the FAQ.
+- [docs/README.md](docs/README.md) & [Searchable Handbook](https://david-engelmann.github.io/muda/) index the operator guide, the architecture, the wire formats, the comparison, the performance notes, and the FAQ.
 - [docs/GUIDE.md](docs/GUIDE.md) covers the statement flags, the UTC month window, the rates card, and running muda in CI.
 - [book/src/SUMMARY.md](book/src/SUMMARY.md) is the table of contents for the handbook built from the same pages.
 - [schema/](schema/) holds the JSON schemas for the rates card and the statement.
@@ -168,15 +213,15 @@ These tools work on the same kind of record from other angles. Each one is a sep
 
 ## Install
 
-A Rust toolchain and Git are the prerequisites. The build needs a Unix environment, Linux or macOS, or WSL on Windows, because the file write behind the -o output uses Unix-only facilities and the crate does not compile on native Windows. Clone the repo and install the command from it.
+A Rust toolchain (1.78 or newer) and Git on `PATH` are the prerequisites. `muda` compiles and runs natively on Linux, macOS, and Windows with zero external crate dependencies (`/dev/urandom` on Unix and `BCryptGenRandom` on Windows back atomic `-o` sibling writes). Clone the repository and install the binary from source:
 
 ```console
 $ git clone https://github.com/david-engelmann/muda
 $ cd muda
-$ cargo install --path .
+$ cargo install --path . --locked
 ```
 
-The installed command lands in Cargo's bin directory, $HOME/.cargo/bin by default, and the quickstart below assumes that directory is on the PATH. The crate is named muda and it takes no dependencies. The git read is a subprocess call to the git on the PATH.
+The installed binary is named `muda` and lands in Cargo's bin directory (`$HOME/.cargo/bin` by default), and the quickstart below assumes that directory is on `PATH`. In `Cargo.toml`, the package is named `muda-ai` (`[package] name = "muda-ai"`, with library and binary targets both named `muda`), because bare `cargo install muda` (`0.22.0`) and `pip install muda` (`0.4.1`) name unrelated packages on `crates.io` and `PyPI`. No GitHub Release or `crates.io` build has been published yet, so installing from this repository is the route today. The Git read is a scrubbed subprocess call to `git` on `PATH`.
 
 ## Quickstart
 
@@ -185,6 +230,8 @@ Build a small repository with one reverted commit in its January history, then t
 ```console
 $ git init -q demo
 $ cd demo
+$ export GIT_AUTHOR_NAME="J. Doe" GIT_AUTHOR_EMAIL="jdoe@example.com" GIT_COMMITTER_NAME="J. Doe" GIT_COMMITTER_EMAIL="jdoe@example.com"
+$ git config commit.gpgsign false
 $ git config user.name "J. Doe"
 $ git config user.email "jdoe@example.com"
 $ echo "button" > export.py

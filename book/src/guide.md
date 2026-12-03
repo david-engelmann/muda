@@ -24,9 +24,9 @@
 > [!IMPORTANT]
 > Do **not** run bare `cargo install muda`. On `crates.io`, the `muda` package name is occupied by Tauri's desktop menu-bar library (`tauri-apps/muda`), which has no binary target and is unrelated to this tool. Always install via `install.sh` from GitHub Releases or via `cargo install --git` / `cargo install --path .` from `david-engelmann/muda`. This project's own package is named `muda-ai` on `crates.io` and `PyPI` (settled under `SB-43`); the installed binary and the Rust library are still named `muda`.
 
-### Option A: Prebuilt Binary via `install.sh` (Recommended)
+### Option A: Prebuilt Binary via `install.sh` (Once `v0.1.0` Is Tagged)
 
-`install.sh` downloads the matching release archive from `https://github.com/david-engelmann/muda/releases`, verifies its SHA-256 digest against `SHA256SUMS`, and installs `muda` into `$HOME/.local/bin` (override with `MUDA_INSTALL_DIR` and `MUDA_VERSION`):
+No tagged GitHub Release or `crates.io` build (`muda-ai`) has been published yet, so use **Option B (Build from Source)** today. Once `v0.1.0` is tagged, `install.sh` downloads the matching release archive from `https://github.com/david-engelmann/muda/releases`, verifies its SHA-256 digest against `SHA256SUMS`, and installs `muda` into `$HOME/.local/bin` (override with `MUDA_INSTALL_DIR` and `MUDA_VERSION`):
 
 ```console
 $ ./install.sh
