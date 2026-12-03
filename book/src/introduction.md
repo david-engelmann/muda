@@ -79,9 +79,9 @@ Measured by the hosted `bench.yml` workflow on `ubuntu-latest` (indexed binary, 
 
 | Commits Reachable from `HEAD` | `muda statement` Latency | Effective Commit Scan Rate |
 | ---: | ---: | ---: |
-| `50` | `14.31 ms` | `3,494 commits/s` |
-| `250` | `18.67 ms` | `13,390 commits/s` |
-| `500` | `26.23 ms` | `19,062 commits/s` |
+| `50` | `9.38 ms` | `5,330 commits/s` |
+| `250` | `13.44 ms` | `18,601 commits/s` |
+| `500` | `17.52 ms` | `28,539 commits/s` |
 
 ## Where `muda` Fits in the Retrospective Line
 
