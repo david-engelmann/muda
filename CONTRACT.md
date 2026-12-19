@@ -15865,3 +15865,84 @@ SB-277 (Round 46 read-back). Round 45's pull
  sentence stands nowhere in the repo's public
  text and none is added, the counters living in
  the records from here.
+
+SB-278 records the realistic battery, run first
+ among this round's family under the charge the
+ round opened with, and it stands uncompleted
+ this round for a second consecutive round. The
+ consecutive completion count rests at six,
+ Rounds 39 to 44; the seventh does not stand.
+ The battery's decomposition stands as at the
+ last completed run: 660 cells in all, 288
+ unpriced statement cells and 288 priced, the
+ statements phase carrying the 576 with the 24
+ output-file cells run beside them for 600 in
+ that phase, and 60 price-book cells. The run
+ stood detached and checkpointed in the shape
+ charged at the round's opening, the harness
+ proving each repository's composition from git
+ and skipping proven repositories on resume,
+ per-phase progress banked to the run's log as
+ it completed, so a restart could take a launch
+ but not the whole run; the corpus stands in
+ this round's own scratch, built wholly fresh
+ there, and the checkpoint course was the course
+ run. The runner launched first at
+ 2026-12-02T18:41:25Z, stood queued on the
+ shared build slot until 19:05:08Z, and built
+ and proved team-00 through team-09, standing
+ mid-build on team-10 when the box's runtime
+ restarted at about 20:00Z, killing the driver
+ and its runner whole; no phase cell ran on the
+ launch and no figure traces to it. The lane
+ relaunched the runner at 20:05:29Z on the
+ standing checkpoint; the launch took the slot
+ at 20:17:54Z, hit the checkpoint for each of
+ team-00 through team-09 in order, resumed
+ building at team-10, and built and proved
+ team-10 through team-22, standing mid-build on
+ team-23, the last repository, when the runtime
+ restarted a second time at about 21:27Z,
+ killing the driver whole again; no phase cell
+ ran on that launch either. The lane relaunched
+ a third time at 21:31:17Z; the launch stood
+ queued on the slot for just over an hour behind
+ other lanes' gates, took the slot at 22:32:57Z,
+ hit the checkpoint for each of team-00 through
+ team-22 in order, built and proved team-23, and
+ the corpus stood complete: 24 repositories,
+ 3,648 commits, composition proven from git. The
+ price-book phase then completed whole at 60
+ cells, and the statements phase ran through
+ team-10, 335 cells in all at that point, the 60
+ price-book cells and 275 statement-phase cells,
+ with zero failure lines anywhere in the log,
+ when the runtime restarted a third time at
+ about 22:58Z, killing the driver whole inside
+ the statements phase. At this hand the
+ segment's launches stand at three, the bound of
+ three attempts per segment spent whole, and the
+ lane stopped the segment there. No single run
+ executed the 660 cells whole, the harness's own
+ completion at exit zero does not stand, and no
+ part of the 660 is claimed toward this round's
+ total; the cells executed on the third launch
+ stand as attempt history alone, in the same
+ form as Round 45's red team launch reaching 510
+ statement cells at zero failures stood recorded
+ while 0 of 660 stood claimed. Every failure
+ mode in the segment is infrastructure, three
+ runtime restarts across five hours of wall
+ clock; no product failure stands anywhere in
+ the segment's record, the run's log carrying
+ zero failure lines across all three launches,
+ and no figure in this item traces to a killed
+ launch's partial phase beyond the attempt
+ history stated. The round asserts its total
+ from the executed parts alone: 34 cells, the
+ batteries at SB-279, the realistic contributing
+ none, and the standing 694 of 34 and 660 stands
+ expressly not claimed this round. The realistic
+ stands charged fresh to Round 47, first among
+ its family, in its standing form, its corpus to
+ be built wholly fresh there.
