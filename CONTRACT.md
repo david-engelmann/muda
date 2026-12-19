@@ -15946,3 +15946,57 @@ SB-278 records the realistic battery, run first
  stands charged fresh to Round 47, first among
  its family, in its standing form, its corpus to
  be built wholly fresh there.
+
+SB-279 (base gate and batteries). The base gate
+ and the batteries ran whole at this round's
+ base in the local course on this box, on the
+ verified extraction, under the shared build
+ slot, the Codespace course standing exhausted
+ on billing as SB-277 records. The gate launched
+ at 2026-12-02T18:18:55Z, stood queued on the
+ slot behind other lanes' gates until 18:37:43Z,
+ and ran whole on its single seating to
+ 18:39:50Z: the full cargo suite clean on its
+ first attempt at 25 tests, 2 unit and 23
+ integration, its four result lines standing 2,
+ 0, 23, 0 in file order; clippy clean on its
+ first attempt; rustfmt at exit 0 with an empty
+ diff; and the debug build clean on its first
+ attempt. The binary stands at md5
+ b81860b09e32fe4109fe417dc138ee5d at this lane's
+ local target path under rustc 1.91.1, the
+ standing local value reproduced exactly, the
+ digest being build-path scoped and no other
+ path's value being claimed for it. The
+ batteries driver launched at 23:02:05Z, stood
+ queued on the slot until 23:27:31Z, and ran:
+ the boundary battery passed whole on its first
+ launch, 11 cells and 0 failures, the SB-65a
+ cell inside it re-measuring the single-link
+ case fresh on both arms in SB-218's corrected
+ form; the draw battery passed whole on its
+ first launch, 14 cells and 0 failures; the
+ joints battery passed whole on its first
+ launch, 9 cells and 0 failures; the three
+ standing at 34 cells in all. The differential
+ harness launched at 23:51:11Z against the same
+ build and stood running when this box's runtime
+ restarted a fourth time at about 23:53Z,
+ killing the driver whole mid-pass; no figure
+ traces to the killed launch. The differential
+ relaunched alone at 2026-12-03T00:00:45Z and
+ passed whole on that second launch: 14 cases
+ and 240 steps with 0 failures. Every pass ran
+ under this box's CPython 3.12.3 as the run of
+ record through the lane's driver, which loads
+ the Round 21 harness byte for byte. The
+ oracle's driven copy stands verified against
+ its pristine commit under SB-277: exactly the
+ three contracted name-substitution lines
+ differ, its history and statement modules
+ byte-identical. The draw battery's staging
+ files stand copied from the Round 21 scratch
+ with their digests matching the Round 21
+ originals as recorded at Round 45. No gate
+ figure in this item traces to any other hand or
+ any other tree.
