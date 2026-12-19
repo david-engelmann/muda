@@ -16065,3 +16065,68 @@ SB-281 (carried items and status). SB-11 stands
  stand at SB-277 to SB-281 on the branch over
  the base contract of 696,750 bytes, and the
  contract stands ready for closure.
+
+SB-282 (Round 46 closure). The closure gate ran
+ whole on the pre-closure tree
+ 77f5de2ff6e4935b23033d0542978976a78c5096 in the
+ local course on this box, and Round 46 closes
+ on its outcome. The tree stands assembled fresh
+ through the API at this lane's own path and
+ verified blob for blob (76 of 76), differing
+ from the verified base tree only in
+ CONTRACT.md, its codepoint scan standing at 74
+ files with no em dashes and no en dashes, the
+ planted control counted first. The gate
+ launched at 2026-12-19T07:27:59Z under the
+ shared build slot, took the slot at 07:32:31Z,
+ and ran whole on its single seating to
+ 07:34:37Z. On that tree the full cargo suite
+ passed clean on its first attempt at 25 tests,
+ 2 unit and 23 integration, its four result
+ lines standing 2, 0, 23, 0 in file order;
+ clippy passed clean on its first attempt;
+ rustfmt stood at exit 0 with an empty diff; and
+ the debug build passed clean on its first
+ attempt. The closing pair stands equal: the
+ closure build's binary stands at md5
+ b81860b09e32fe4109fe417dc138ee5d at the closure
+ target path under rustc 1.91.1, reproducing the
+ base build's value at its own path at SB-279
+ exactly, each digest build-path scoped. The
+ batteries passed whole on the closure build
+ under this box's CPython 3.12.3, each on its
+ first launch inside the driver's second
+ seating: boundary 11 cells and 0 failures, draw
+ 14 cells and 0 failures, joints 9 cells and 0
+ failures, the three standing at 34 cells, and
+ the differential at 14 cases and 240 steps with
+ 0 failures; the driver's first seating died
+ queued on the slot in a runtime restart before
+ any pass ran, and the second stood queued
+ behind two sibling lanes' gates for over an
+ hour before the hold came to it, the whole
+ course standing in the round's attempts ledger.
+ The round's traced total stands asserted from
+ its executed parts: 34 cells in all, the
+ batteries' 34 with the realistic contributing
+ none, its standing uncompleted recorded whole
+ at SB-278; the standing form's total of 694 (34
+ + 660) does not stand this round, and no figure
+ in this item traces to the realistic. The pin
+ suite and the golden stand at SB-280, outside
+ the cell total as in every round. The census of
+ the one word attacked stands at ten at this
+ head, counted from the landed contract blob at
+ the pre-closure head, no occurrence stating a
+ quantity of that name, this round's items
+ adding none. The contract stands at 721,529
+ bytes at this closure, carrying the record SB-1
+ to SB-281 with SB-143, SB-169, SB-185, SB-217,
+ SB-218, SB-243, SB-250, SB-263, and SB-270
+ standing outside it as repair records, the
+ repair census standing complete at nine, and
+ this item closing the Status range at SB-282.
+ No rounds sentence stands in the repo's public
+ text and none is added by this closure. Round
+ 46 stands closed on the branch, ready for the
+ owner's gate.
