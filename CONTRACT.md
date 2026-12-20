@@ -16411,3 +16411,76 @@ SB-283 (Round 47 read-back). Round 46's pull
  the rounds sentence stands nowhere in the
  repo's public text and none is added, the
  counters living in the records from here.
+
+SB-284 records the realistic battery, run first
+ among this round's family under the charge the
+ round opened with, and it stands completed this
+ round. The completed count in the series stands
+ at seven: Rounds 39 to 44 completed in their
+ turn, Rounds 45 and 46 stand uncompleted
+ between, and the seventh stands here. The
+ battery's decomposition stands as at the last
+ completed run: 660 cells in all, 288 unpriced
+ statement cells and 288 priced, the statements
+ phase carrying the 576 with the 24 output-file
+ cells run beside them for 600 in that phase,
+ and 60 price-book cells. The run stood detached
+ and checkpointed in the shape charged at the
+ round's opening, the harness proving each
+ repository's composition from git and skipping
+ proven repositories on resume, per-phase
+ progress banked to the run's log as it
+ completed, so a restart could take a launch but
+ not the whole run; the corpus stands in this
+ round's own scratch, built wholly fresh there,
+ and the checkpoint course was the course run.
+ The runner launched first at
+ 2026-12-19T16:43:29Z, stood queued on the
+ shared build slot until 17:26:31Z, and built
+ and proved team-00 through team-06, standing
+ mid-build on team-07 when the box's runtime
+ restarted at about 18:14Z, killing the driver
+ and its runner whole; no phase cell ran on the
+ launch and no figure traces to it. The runner
+ relaunched at 18:15:44Z; its driver took the
+ slot at 18:33:21Z, hit the checkpoint for each
+ of team-00 through team-06 in order, resumed
+ building at team-07, and built and proved
+ team-07 through team-19. That launch went
+ silent standing at team-20 building, its last
+ journal line at 2026-12-19T20:13Z, no exit line
+ recorded and no process standing when the
+ completion lane read the bank; the original
+ build lane's record ends there, and no phase
+ cell ran on that launch either. The completion
+ lane resumed the round from the bank on
+ 2026-12-20 and launched the cycle's third
+ driver launch at 18:37:30Z; the launch took the
+ slot at once, hit the checkpoint for each of
+ team-00 through team-19 in order, rebuilt
+ team-20 clean from its partial state, built and
+ proved team-21 through team-23, and the corpus
+ stood complete: 24 repositories, 3,648 commits,
+ composition proven from git. The price-book
+ phase then completed whole at 60 cells, and the
+ statements phase ran team by team through
+ team-23 to 660 cells in all; the harness
+ printed its completion line at 660 cells and 0
+ failures, and the driver exited 0 at
+ 2026-12-20T19:09:16Z. One single run on the
+ third launch executed the phases whole at 660
+ cells and 0 failures, and the whole 660 stands
+ claimed toward this round's total. The run's
+ journal carries zero failure lines across all
+ three launches; every failure mode in the
+ segment is infrastructure, two launches lost to
+ this box and its lanes' silence, and no product
+ failure stands anywhere in the segment's
+ record. The cycle's launches stand at three in
+ all, the bound of three attempts per segment
+ spent exactly, the third launch completing
+ whole inside it. The charge the round opened
+ with stands discharged: the realistic stands
+ completed fresh this round, first among its
+ family, in its standing form, under this box's
+ CPython 3.12.3 as the run of record.
