@@ -16950,3 +16950,54 @@ SB-289 (Round 48 read-back). Round 47's pull
  the rounds sentence stands nowhere in the
  repo's public text and none is added, the
  counters living in the records from here.
+
+SB-290 records the realistic battery, run first
+ among this round's family under the charge the
+ round opened with, and it stands completed this
+ round. The completed count in the series stands
+ at eight: Rounds 39 to 44 completed in their
+ turn, Rounds 45 and 46 stand uncompleted
+ between, Round 47 completed at the seventh, and
+ the eighth stands here. The battery's
+ decomposition stands as at the last completed
+ run: 660 cells in all, 288 unpriced statement
+ cells and 288 priced, the statements phase
+ carrying the 576 with the 24 output-file cells
+ run beside them for 600 in that phase, and 60
+ price-book cells. The run stood detached and
+ checkpointed in the shape charged at the
+ round's opening, the harness proving each
+ repository's composition from git and skipping
+ proven repositories on resume, per-phase
+ progress banked to the run's log as it
+ completed, so a restart could take a launch but
+ not the whole run; the corpus stands in this
+ round's own scratch, built wholly fresh there,
+ and the checkpoint course was the course run.
+ The runner launched at 2026-12-23T10:25:56Z,
+ stood queued on the shared build slot behind
+ this round's base gate, and its single driver
+ launch took the slot at 10:34:52Z, built and
+ proved team-00 through team-23 in order, and
+ the corpus stood complete: 24 repositories,
+ 3,648 commits, composition proven from git. The
+ price-book phase then completed whole at 60
+ cells, and the statements phase ran team by
+ team through team-23 to 660 cells in all; the
+ harness printed its completion line at 660
+ cells and 0 failures, and the driver exited 0
+ at 2026-12-23T10:55:58Z. One single launch
+ executed the phases whole at 660 cells and 0
+ failures, and the whole 660 stands claimed
+ toward this round's total. The run's journal
+ carries zero failure lines on the launch; no
+ failure mode stands anywhere in the segment's
+ record, and no other launch was needed. The
+ cycle's launches stand at one in all, inside
+ the bound of three attempts per segment, the
+ first launch completing whole. The charge the
+ round opened with stands discharged: the
+ realistic stands completed fresh this round,
+ first among its family, in its standing form,
+ under this box's CPython 3.12.3 as the run of
+ record.
