@@ -17083,3 +17083,42 @@ SB-292 (pin suite and golden digest). The pinned
  bytes were not consulted by the verify run. No
  figure in this item traces to any other hand or
  any other tree.
+
+SB-293 (carried items and status). SB-11 stands
+ carried open, stated unqualified against the
+ SB-65a measurement at SB-291, neither closed
+ nor amended. SB-65a stands carried open,
+ re-measured fresh on both arms at SB-291 in
+ SB-218's corrected form, neither closed nor
+ amended. The census of the one word attacked
+ stands at eleven at this head (three in SB-213,
+ four in SB-218, one in SB-219, one in SB-225,
+ one in SB-231, and one in SB-283), counted
+ mechanically from the landed contract blob at
+ this head at this lane's hand; the SB-283
+ occurrence stands inside that item's own
+ statement of the census at the prior head, no
+ other occurrence states a quantity of that
+ name, and SB-213 and SB-218 stand unrewritten.
+ Storefront item 3 stands PASSING: the
+ description stands byte-identical at 185
+ characters in the repository description, the
+ README lede, and the Cargo.toml description,
+ read live this round at this lane's hand.
+ Storefront item 8 stands NOT PASSING: the
+ homepage stands unset and the topics stand at
+ ai-agents, observability, and rust, read live
+ this round. Storefront item 10 stands stated as
+ not rendered: no rendered check was run in this
+ round. No docs charge stands open this round:
+ the rounds sentence stands nowhere in the
+ repo's public text, the standing status
+ paragraphs standing at two homes, the README's
+ and the book introduction's, byte-identical at
+ 409 characters, the storefront draft standing
+ removed by the docs landings as SB-289 records,
+ and no rounds sentence is added anywhere this
+ round. The round's items stand at SB-289 to
+ SB-293 on the branch over the base contract of
+ 746,302 bytes, and the contract stands ready
+ for closure.
