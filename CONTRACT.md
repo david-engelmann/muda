@@ -502,14 +502,14 @@ after the reviews, before the repair code).
   count and is corrected as a characterization:
   the absence is a review that never ran, not a
   review that found nothing.
-- SB-40. The secondbill-to-muda rename records,
+- SB-40. The muda-to-muda rename records,
   verified on the current tree. PR 9 (e595059a,
   merged 2026-11-07) moved the name in the
   crate, the package, and the prose. This round
   re-greps the whole tree: zero occurrences of
   the old name remain in any case. The census's
   one standing remnant is the generic concept
-  phrase in the library docs, "the second bill"
+  phrase in the library docs, "muda"
   after the renamed product token in src/lib.rs,
   PR 9's recorded judgment call; it stands. The
   SB identifiers and the dated clauses stand
@@ -5788,7 +5788,7 @@ SB-136. Round 21 gate record and closure. The
   __init__.py and cli.py differing in exactly
   the three contracted lines, the __init__
   docstring line, cli.py's prog name, and
-  cli.py's guard line, each secondbill to muda.
+  cli.py's guard line, each muda to muda.
   Provenance stands as stated directly: the md5
   figure 35555e1f592a2477b218403a8648dfbe is
   carried by the Round 12 through Round 21
@@ -6361,7 +6361,7 @@ SB-136. Round 21 gate record and closure. The
   __init__.py and cli.py differing in exactly
   the three contracted lines, the __init__
   docstring line, cli.py's prog name, and
-  cli.py's guard line, each secondbill to muda.
+  cli.py's guard line, each muda to muda.
   Provenance stands as stated directly: the md5
   figure 35555e1f592a2477b218403a8648dfbe is
   carried by the Round 12 through Round 22
@@ -6681,7 +6681,7 @@ SB-136. Round 21 gate record and closure. The
   __init__.py and cli.py differing in exactly
   the three contracted lines, the __init__
   docstring line, cli.py's prog name, and
-  cli.py's guard line, each secondbill to muda.
+  cli.py's guard line, each muda to muda.
   Provenance stands as stated directly: the md5
   figure 35555e1f592a2477b218403a8648dfbe is
   carried by the Round 12 through Round 23
@@ -7027,7 +7027,7 @@ SB-136. Round 21 gate record and closure. The
   __init__.py and cli.py differing in exactly
   the three contracted lines, the __init__
   docstring line, cli.py's prog name, and
-  cli.py's guard line, each secondbill to muda.
+  cli.py's guard line, each muda to muda.
   Provenance stands as stated directly: the md5
   figure 35555e1f592a2477b218403a8648dfbe is
   carried by the Round 12 through Round 24
@@ -7347,7 +7347,7 @@ SB-136. Round 21 gate record and closure. The
   __init__.py and cli.py differing in exactly
   the three contracted lines, the __init__
   docstring line, cli.py's prog name, and
-  cli.py's guard line, each secondbill to muda.
+  cli.py's guard line, each muda to muda.
   Provenance stands as stated directly: the md5
   figure 35555e1f592a2477b218403a8648dfbe is
   carried by the Round 12 through Round 25
@@ -7645,7 +7645,7 @@ SB-136. Round 21 gate record and closure. The
   differs from the pristine in exactly the three
   contracted lines (the docstring line of
   __init__.py and the prog-name and guard lines
-  of cli.py, each secondbill to muda). The
+  of cli.py, each muda to muda). The
   round's attempt history stands in brief: the
   read-back's evidence was banked twice over,
   the first API saves zeroed or missing in the
@@ -7984,7 +7984,7 @@ SB-174. Round 28 gate record and closure. The
   exactly the three contracted lines (the
   docstring line of __init__.py and the
   prog-name and guard lines of cli.py, each
-  secondbill to muda). The round's attempt
+  muda to muda). The round's attempt
   history stands in brief: the base gate took
   the build slot directly and ran every stage
   clean on its first attempts; the batteries and

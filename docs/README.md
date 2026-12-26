@@ -14,6 +14,7 @@ Welcome to the documentation suite for `muda` (Japanese for *waste*), the zero-d
 | Document | Audience | Contents |
 | :--- | :--- | :--- |
 | [Operator & Integrator Guide](GUIDE.md) | Engineering leads & CI authors | Installation, `statement` flags, UTC month windowing, `rates.json`, GitHub Actions `fetch-depth: 0` recipe |
+| [Briefing](BRIEFING.md) | Engineering leads & reviewers | The problem, why it matters, the mechanism, and a measured run with the commands that reproduce it |
 | [Technical Architecture](ARCHITECTURE.md) | Systems engineers & contributors | Reachable Git DAG walker, three rework classifiers & cause joins, exact integer minor-unit pricer, repo write guard |
 | [Wire Formats & Schemas](FORMATS.md) | FinOps & dashboard integrators | `rates.json` (`schema/rates.schema.json`) and monthly statement JSON (`schema/statement.schema.json`) |
 | [Ecosystem Comparison](COMPARISON.md) | Engineering leaders | How `muda` differs from DORA/git-churn dashboards (LinearB/Swarmia), token billing, and `catchledger` |

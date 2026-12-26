@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="976" height="168" viewBox="0 0 976 168" role="img" aria-label="muda statement for a pinned March 2026 history, captured from examples/rework-statement.sh">
+<title>muda statement for a pinned March 2026 history, captured from examples/rework-statement.sh</title>
+<rect width="976" height="168" rx="8" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+<rect width="976" height="8" rx="8" fill="#eeeeee"/>
+<text font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" xml:space="preserve">
+<tspan x="16" y="32" fill="#1a7f37">$ sh examples/rework-statement.sh | grep -E '"(class|reason|total)"'</tspan>
+<tspan x="16" y="52" fill="#1f1f1f">          "class": "fix-forward",</tspan>
+<tspan x="16" y="72" fill="#1f1f1f">          "class": "revert",</tspan>
+<tspan x="16" y="92" fill="#1f1f1f">          "class": "redone",</tspan>
+<tspan x="16" y="112" fill="#1f1f1f">      "class": "fix-forward",</tspan>
+<tspan x="16" y="132" fill="#1f1f1f">      "reason": "the trailer names no commit in the read, 0123456789abcdef0123456789abcdef01234567"</tspan>
+<tspan x="16" y="152" fill="#1f1f1f">    "total": "26.50"</tspan>
+</text>
+</svg>

@@ -146,6 +146,15 @@ cd ../muda
 
 The fix-forward joins by its `Fixes:` trailer, so it is billed to the commit the trailer names, and the example card prices it at 7.50. The dates, the author and the committer are pinned and signing is off for the example, so the shas come out the same on every run.
 
+A larger history that carries all three classes and one unjoined item is built by [examples/rework-statement.sh](examples/rework-statement.sh), and its full statement is committed as [examples/rework-statement.out](examples/rework-statement.out). The fix-forward whose trailer names a commit that is not in the read is listed as unjoined and left out of the priced total, which is 26.50 for the other three items.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/muda-rework-statement-dark.svg">
+    <img src="docs/media/muda-rework-statement-light.svg" alt="muda statement classes, the unjoined reason, and the priced total for the rework-statement example" width="880">
+  </picture>
+</p>
+
 <p align="center">
   <img src="docs/media/money-shot.gif" alt="muda statement and write-isolation CLI capture" width="880">
 </p>
@@ -206,7 +215,8 @@ Measured on a GitHub-hosted `ubuntu-latest` runner (`Intel Xeon 6975P-C`, `--rel
 - [docs/GUIDE.md](docs/GUIDE.md) covers the statement flags, the UTC month window, the rates card, and running muda in CI.
 - [book/src/SUMMARY.md](book/src/SUMMARY.md) is the table of contents for the handbook built from the same pages.
 - [schema/](schema/) holds the JSON schemas for the rates card and the statement.
-- [examples/](examples/README.md) lists the committed example rates card.
+- [docs/BRIEFING.md](docs/BRIEFING.md) is the problem, the mechanism, and a measured run with the commands to repeat it.
+- [examples/](examples/README.md) lists the committed rates card and the runnable rework statement example.
 - [man/muda.1](man/muda.1) is the manual page.
 - [CONTRACT.md](CONTRACT.md) is the specification every behaviour is held to.
 - [CHANGELOG.md](CHANGELOG.md) records each release.
