@@ -17526,3 +17526,67 @@ SB-296 records the realistic battery, run first
  first among its family, in its standing form,
  under this box's CPython 3.12.3 as the run of
  record.
+
+SB-297 (base gate and batteries). The base gate
+ and the batteries ran whole at this round's
+ base in the local course on this box, on the
+ verified extraction, under the shared build
+ slot, the Codespace course standing exhausted
+ on billing as SB-295 records. The gate launched
+ at 2026-12-26T09:35:52Z and stood queued on the
+ slot behind another lane's long hold. On its
+ first seating the test stage exhausted its
+ three attempts at exit 101 under this box's
+ write fault, its first two attempt logs
+ standing at zero bytes and its third truncated
+ to its last 185 bytes by the fault, no code
+ failure standing in any of them; on the same
+ seating clippy compiled the identical tree
+ clean on its second attempt, its first
+ attempt's log likewise zeroed by the fault;
+ rustfmt stood at exit 0 with an empty diff; and
+ the debug build stood clean on its first
+ attempt. The test stage then stood reseated
+ alone under the slot, launched at
+ 2026-12-26T10:20:17Z and queued behind this
+ round's realistic, batteries, and pin runners,
+ and ran clean on its first attempt at
+ 2026-12-26T15:25:02Z: the full cargo suite at
+ 25 tests, 2 unit and 23 integration, its four
+ result lines standing 2, 0, 23, 0 in file
+ order, so the gate stands whole on the
+ reseating's figures for its test stage and the
+ first seating's figures for its other stages.
+ The binary stands at md5
+ b81860b09e32fe4109fe417dc138ee5d at this
+ round's local target path under rustc 1.91.1,
+ the standing local value reproduced exactly,
+ the digest being build-path scoped and no other
+ path's value being claimed for it. The
+ Cargo.lock census stands at exactly one
+ package, muda-ai itself, read from the verified
+ base extraction. The batteries driver launched
+ at 2026-12-26T09:38:26Z, stood queued on the
+ shared build slot behind the realistic, and ran
+ whole from 2026-12-26T14:22:26Z to
+ 2026-12-26T14:59:27Z: the boundary battery
+ passed whole on its first launch, 11 cells and
+ 0 failures, the SB-65a cell inside it
+ re-measuring the single-link case fresh on both
+ arms in SB-218's corrected form; the draw
+ battery passed whole on its first launch, 14
+ cells and 0 failures; the joints battery passed
+ whole on its first launch, 9 cells and 0
+ failures; the three standing at 34 cells in
+ all; and the differential passed whole on its
+ first launch, 14 cases and 240 steps with 0
+ failures. Every pass ran under this box's
+ CPython 3.12.3 as the run of record through the
+ lane's driver, which loads the Round 21 harness
+ byte for byte. The oracle's driven copy stands
+ verified against its pristine commit under
+ SB-295: exactly the three contracted
+ name-substitution lines differ, its history and
+ statement modules byte-identical. No gate
+ figure in this item traces to any other hand or
+ any other tree beyond this round's own logs.
