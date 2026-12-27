@@ -18292,3 +18292,35 @@ SB-307 (Round 50 repair record, appended after
  and SB-307), and SB-302's sentence stands
  corrected here alone, in the standing form for
  its class.
+
+SB-308 (Round 50 repair record, appended after
+ SB-307 at the gate's finding). This record
+ repairs one sentence of SB-306, the original
+ standing unrewritten. SB-306's closing sentence
+ names SB-307 as the item at which Round 51
+ opens. That number was then taken by the repair
+ record SB-307, which corrects SB-302's sentence
+ and restates no forward pointer, and no SB-308
+ stands anywhere in the contract before this
+ record. SB-306's pointer sentence therefore
+ stands false on the head: with SB-307 taken by
+ the first repair record and SB-308 taken by
+ this record, Round 51 opens at SB-309, not at
+ the SB-307 that SB-306 states; SB-306 and
+ SB-307 both stand unrewritten, and Round 51's
+ settlement records the shift from this record.
+ The finding stands sustained in concurrence at
+ the owner's three read axes (the standards
+ axis's S-1, the red team's F-1, the spec axis
+ passing clean on the point), graded Minor at
+ each, no measurement, count, or gate figure
+ misstated by it. The repair census stands at
+ eleven with this record (SB-143, SB-169,
+ SB-185, SB-217, SB-218, SB-243, SB-250, SB-263,
+ SB-270, SB-307, and SB-308), the Status range
+ itself stands unchanged at SB-1 to SB-306. With
+ this record appended, the contract stands at
+ 820,102 bytes. SB-306's sentence stands
+ corrected here alone, in the standing form for
+ its class. SB-11 and SB-65a stand carried open,
+ untouched.
