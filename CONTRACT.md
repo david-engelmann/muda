@@ -18073,3 +18073,51 @@ SB-302 (Round 50 realistic). THE REALISTIC
  With the battery family's 34 cells at SB-303,
  the round total stands claimed whole at 694 at
  SB-305.
+
+SB-303 (Round 50 base gate and batteries). The
+ base gate stands whole on the round's assembled
+ base tree, the tree standing assembled fresh
+ through the API at this lane's own path and
+ verified blob for blob (76 of 76) before any
+ reliance, its course standing across two
+ seatings under the restart waves and disclosed
+ whole in the round's attempts ledger: the first
+ seating took the shared build slot at
+ 2026-12-27T04:18:36Z and banked its test stage
+ clean on attempt 1 (25 tests at 0 failures),
+ its clippy stage clean on attempt 1, and its
+ format stage clean, its build stage, started
+ 04:19:01Z, standing killed mid-stage by the
+ restart at about 04:22Z; the relaunched seating
+ re-ran every stage whole, the test stage clean
+ on attempt 1 at 25 tests and 0 failures (2 unit
+ and 23 integration, the four result lines
+ standing 2, 0, 23, 0), the clippy stage clean
+ on attempt 1, the format stage clean, and the
+ debug build clean on attempt 1, the gate done
+ at 2026-12-27T04:31:25Z. The base binary stands
+ at md5 b81860b09e32fe4109fe417dc138ee5d under
+ rustc 1.91.1, the digest standing build-path
+ scoped as ever and offered as no cross-round
+ identity. The battery family stands whole on
+ that build, each pass standing done on its
+ first launch on the final seating after the
+ realistic released the slot: the boundary
+ battery at 11 cells and 0 failures, the draw
+ battery at 14 cells and 0 failures, the joints
+ battery at 9 cells and 0 failures, the family
+ standing at 34 cells and 0 failures, and the
+ differential at 14 cases, 240 steps, and 0
+ failures, every case comparing the port against
+ the Python oracle step for step. The SB-65a
+ cell stands inside the boundary battery and
+ stands measured on BOTH implementations again
+ this round: a single link inside the repository
+ as the output filename, pointing at an outside
+ file, passes the guard and the write lands
+ inside replacing the link on both
+ implementations, the outside file left
+ unwritten, exactly the behavior SB-65a records.
+ It stands carried as a measurement, never
+ fixed, and SB-11 stands unqualified against it,
+ carried open by name at SB-305.
