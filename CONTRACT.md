@@ -18022,3 +18022,54 @@ SB-301 (Round 50 read-back). Round 49's pull
  nowhere in the repo's public text and none is
  added, the counters living in the records from
  here.
+
+SB-302 (Round 50 realistic). THE REALISTIC
+ stands completed fresh at this lane's hand, the
+ tenth completion in its series: 660 cells at 0
+ failures over a corpus of 24 repositories and
+ 3,648 commits, its composition proven from git,
+ the cells standing 288 unpriced, 288 priced, 60
+ price-book, and 24 output-file, the statement
+ cells counted per team at 25 (twelve unpriced,
+ twelve priced, and one output-file), the price
+ books counted apart at 60, every cell comparing
+ the port against the Python oracle on
+ byte-identical statements under this box's
+ CPython 3.12.3 as the run of record. Its course
+ stands whole. The runner launched detached at
+ the round's opening (2026-12-27T04:09:27Z) and
+ took the shared build slot at 04:31:25Z as the
+ base gate released it; its corpus stood built
+ wholly fresh in this round's scratch, no
+ repository carried from any earlier round, and
+ its composition proof banked in its log at 24
+ repositories and 3,648 commits proven from git,
+ the first price-book cards standing written at
+ 07:43Z to 07:44Z. A runtime restart at about
+ 07:45Z killed the driver there, after the
+ corpus proof and before any phase summary
+ stood; the runner stood relaunched in its own
+ detached session at 07:46:49Z, its checkpointed
+ launch 1 standing on the corpus checkpoint at
+ 07:56:56Z under the harness's per-repository
+ checkpointing, the 24 proven repositories
+ standing as checkpoint hits and not rebuilt,
+ the composition re-proven from git at 24
+ repositories and 3,648 commits at that hand,
+ and the cells then ran whole in that single
+ launch: the price books done at 60 cells, the
+ statements across the 24 teams at 25 cells each
+ to 660, the battery printing 660 cells, 0
+ failures, its launch exiting 0 and the driver
+ done at 2026-12-27T08:25:04Z. The whole course,
+ the first seating's fresh corpus build, the
+ restart, and the checkpointed relaunch, stands
+ in the round's attempts ledger, and no figure
+ in this item traces to the killed seating
+ beyond its banked corpus proof. The completion
+ stands as the tenth in the series, the ninth
+ having stood at Round 49, and the rounds at
+ which it did not complete stand as they were.
+ With the battery family's 34 cells at SB-303,
+ the round total stands claimed whole at 694 at
+ SB-305.
