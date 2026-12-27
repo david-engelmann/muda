@@ -18195,3 +18195,54 @@ SB-305 (Round 50 carried items and status). The
  this round; the storefront's eleven items stand
  dispositioned in the round's pull request body
  in their standard settled forms.
+
+SB-306 (Round 50 closure). Round 50 closes here,
+ this item standing inside the Status range it
+ closes. The closure gate stands whole on the
+ pre-closure tree
+ ab1b5934a1be078c90182cb6ca9ce9b299223561, named
+ by its full SHA in the SB-158 construction, the
+ tree standing assembled fresh through the API
+ at this lane's own path and verified blob for
+ blob (76 of 76) before any reliance: its test
+ stage stands whole at 25 tests and 0 failures
+ (2 unit and 23 integration, the four result
+ lines standing 2, 0, 23, 0), its clippy stage
+ clean on attempt 1, its format stage clean, and
+ its debug build clean on attempt 1, the gate
+ done at 2026-12-27T09:25:16Z, its binary
+ standing at md5
+ b81860b09e32fe4109fe417dc138ee5d, the closing
+ pair standing equal, the base build at SB-303
+ and the closure build here carrying the one
+ digest under rustc 1.91.1. The batteries stand
+ whole on the closure build: the boundary
+ battery at 11 cells and 0 failures, the draw
+ battery at 14 cells and 0 failures, the joints
+ battery at 9 cells and 0 failures, the family
+ standing at 34 cells and 0 failures, and the
+ differential at 14 cases, 240 steps, and 0
+ failures, the differential standing completed
+ on a disclosed relaunch after the runtime
+ restart at about 09:36Z killed its first
+ closure seating mid-pass, the closure gate and
+ the three battery passes standing banked whole
+ before that wave, the whole course standing in
+ the round's attempts ledger. The codepoint scan
+ stands clean over the round's trees (74 files
+ in the base tree, 50 files in the pinned tree,
+ and 74 files in the closure tree, zero on both
+ dash characters in each, the planted control
+ counted first at 1 and 1). The contract stands
+ at 816,645 bytes at this head, carrying SB-1 to
+ SB-306 with the nine repair records standing
+ outside the range, the repair census standing
+ complete at nine. The census of the one word
+ attacked stands at eleven at this head, as
+ SB-305 records it, no item of this round adding
+ an occurrence. The round total stands claimed
+ whole at 694, as SB-305 records it: the battery
+ family's 34 cells and THE REALISTIC's 660
+ cells, the realistic standing completed fresh
+ this round for the tenth completion in its
+ series. Round 51 opens at SB-307.
