@@ -18246,3 +18246,49 @@ SB-306 (Round 50 closure). Round 50 closes here,
  cells, the realistic standing completed fresh
  this round for the tenth completion in its
  series. Round 51 opens at SB-307.
+
+SB-307 (Round 50 repair record, appended after
+ the closure at the review shell's finding).
+ This record repairs one sentence of SB-302, the
+ original standing unrewritten. SB-302 states
+ that every cell of THE REALISTIC compares the
+ port against the Python oracle on
+ byte-identical statements. That sentence
+ overstates the statement comparison for one
+ part of one phase, as the review shell's inline
+ finding on this round's pull request states in
+ substance and as the harness's own header
+ confirms at this lane's hand: of the 660 cells,
+ 636 compare statement bytes byte for byte (the
+ 576 statement cells, the 36 valid-card cells of
+ the price-book phase, and the 24 output-file
+ cells, whose landed bytes are statements), and
+ the remaining 24 cells, the price-book phase's
+ 12 planted refusal cards run on the file
+ surface and on the /dev/stdin surface, compare
+ refusal outcomes, exit for exit and byte for
+ byte across implementations and across
+ surfaces, no statement standing produced on
+ either implementation for those cards, each
+ card's outcome matching its planted class. The
+ corrected claim stands: THE REALISTIC stands
+ completed whole at 660 cells and 0 failures, of
+ which 636 cells compare statement bytes and 24
+ compare refusal outcomes, and the round total
+ of 694 stands unaffected, no cell count or
+ failure count changing. The finding's remaining
+ particulars grade as follows: its distribution
+ of the price-book phase (36 valid-card cells
+ and 24 refusal cells) stands exact against the
+ generator's own lists (18 valid cards and 12
+ planted refusals, each on two surfaces); its
+ note that the Round 50 logs were not available
+ to it stands as its own limitation and touches
+ nothing here, the logs standing banked in the
+ round's scratch and graded by the owner's read
+ axes at the gate. The repair census stands at
+ ten with this record (SB-143, SB-169, SB-185,
+ SB-217, SB-218, SB-243, SB-250, SB-263, SB-270,
+ and SB-307), and SB-302's sentence stands
+ corrected here alone, in the standing form for
+ its class.
