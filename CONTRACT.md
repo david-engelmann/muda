@@ -18647,3 +18647,58 @@ SB-309 (Round 51 read-back). Round 50's pull
  nowhere in the repo's public text and none is
  added, the counters living in the records from
  here.
+
+SB-310 (Round 51 realistic). THE REALISTIC
+ stands completed fresh at this lane's hand, the
+ eleventh completion in its series: 660 cells at
+ 0 failures over a corpus of 24 repositories and
+ 3,648 commits, its composition proven from git,
+ the cells standing 288 unpriced, 288 priced, 60
+ price-book, and 24 output-file, of the 660
+ standing 636 statement-byte cells and 24
+ refusal-outcome cells in the corrected
+ distribution SB-307 settled, the statement
+ cells counted per team at 25 (twelve unpriced,
+ twelve priced, and one output-file), the price
+ books counted apart at 60 (36 valid-card
+ statement cells and 24 refusal-outcome cells),
+ every statement cell comparing the port against
+ the Python oracle on byte-identical statements
+ under this box's CPython 3.12.3 as the run of
+ record. Its course stands whole. The runner
+ launched detached at the round's opening
+ (2026-12-27T21:26:43Z) and took the shared
+ build slot at 21:29:50Z as the base gate
+ released it; its corpus stood built fresh in
+ this round's scratch, no repository carried
+ from any earlier round: team-00 and team-01
+ stood built and proven and team-02 stood
+ building when a runtime restart at about 22:05Z
+ killed the driver, before any phase summary
+ stood. The runner stood relaunched in its own
+ detached session at 22:07:04Z, its checkpointed
+ launch 1 standing on the corpus checkpoint
+ under the harness's per-repository
+ checkpointing, the two proven repositories
+ standing as checkpoint hits and not rebuilt,
+ and the corpus then built whole in that single
+ launch, team-02 through team-23, its
+ composition proven from git at 24 repositories
+ and 3,648 commits at that hand; the cells then
+ ran whole in that same launch: the price books
+ done at 60 cells, the statements across the 24
+ teams at 25 cells each to 660, the battery
+ printing 660 cells, 0 failures, its launch
+ exiting 0 and the driver done at
+ 2026-12-28T02:09:53Z. The whole course, the
+ first seating's fresh corpus start, the
+ restart, and the checkpointed relaunch, stands
+ in the round's attempts ledger, and no figure
+ in this item traces to the killed seating
+ beyond its banked corpus progress. The
+ completion stands as the eleventh in the
+ series, the tenth having stood at Round 50, and
+ the rounds at which it did not complete stand
+ as they were. With the battery family's 34
+ cells at SB-311, the round total stands claimed
+ whole at 694 at SB-313.
