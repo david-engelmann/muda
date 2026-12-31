@@ -19826,3 +19826,52 @@ SB-324 (Round 53 pin and golden). The pinned
  byte stands in this record; the digest is the
  whole of the evidence, as it has stood since
  the format was pinned.
+
+SB-325 (Round 53 carried items and status). The
+ carried items stand as follows. SB-11 stands
+ open and unqualified against the SB-65a edge,
+ carried open by name, its disposition standing
+ routed as a direction call to the main chat
+ with the owner's recommendation standing in the
+ open; this round amends nothing in it and
+ closes nothing. SB-65a stands carried as a
+ measurement, measured fresh on BOTH
+ implementations in this round's boundary
+ battery at SB-323, the single-link case
+ behaving exactly as it records, and stands
+ never fixed, its landing standing contracted in
+ the record and unexecuted. The census of the
+ one word attacked stands re-measured on this
+ round's head contract at eleven (three in
+ SB-213, four in SB-218, one in SB-219, one in
+ SB-225, one in SB-231, and one in SB-283), no
+ occurrence stating a quantity of that name,
+ SB-213 and SB-218 standing unrewritten, and no
+ item of this round adding an occurrence. The
+ status of the record stands as follows: the
+ contract at the pre-closure head stands at
+ 887,886 bytes carrying SB-1 to SB-324 with the
+ eleven repair records standing outside the
+ range, the repair census standing complete at
+ eleven; the README stands at 17,440 bytes, the
+ book introduction at 6,104 bytes, and
+ Cargo.toml at 686 bytes, each untouched by this
+ round, the rounds sentence standing nowhere in
+ the repo's public text and none added, the
+ standing status paragraph standing at its two
+ homes byte-identical at 409 characters, and the
+ fold's settlement standing in force in
+ Cargo.toml as SB-301 records it. The round
+ total stands claimed whole at 694: the battery
+ family's 34 cells at SB-323 and THE REALISTIC's
+ 660 cells at SB-322, the realistic standing
+ completed fresh this round, the thirteenth
+ completion in its series, so the whole-total
+ claim stands on a fresh completion and not on
+ any carried figure, the whole total standing
+ claimed for the seventh consecutive round. No
+ docs charge stands open, and no storefront
+ surface stands changed by this round; the
+ storefront's eleven items stand dispositioned
+ in the round's pull request body in their
+ standard settled forms.
