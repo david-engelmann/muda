@@ -19799,3 +19799,30 @@ SB-323 (Round 53 base gate and batteries). The
  measurement, never fixed, and SB-11 stands
  unqualified against it, carried open by name at
  SB-325.
+
+SB-324 (Round 53 pin and golden). The pinned
+ flighttape tree stands assembled fresh through
+ the API at this lane's own path and verified
+ blob for blob (50 of 50) before any reliance,
+ the pin standing at commit
+ 74a83298aeb31c82e62b9fb0c613f5bc8600799e, tree
+ afd4d7d13520411e003762548fc79082a1b9cf6e,
+ consumed pinned and never forked, this repo
+ owning the tape format the pin carries. Its
+ suite stands whole on its first seating, the
+ runner standing launched once at the round's
+ opening (2026-12-31T18:50:45Z), standing queued
+ on the shared build slot behind the fleet's
+ holds and this round's base gate, and its work
+ running whole on that seating: 241 tests passed
+ and 0 failed over exactly 19 result lines, the
+ suite exiting 0. The golden fixture stands
+ converted by the pin tree's own binary to a
+ tape of 1,663 bytes, and its digest stands
+ verified by digest alone at
+ cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+ the convert exiting 0 and the verify exiting 0,
+ the pin done at 2026-12-31T19:01:14Z. No golden
+ byte stands in this record; the digest is the
+ whole of the evidence, as it has stood since
+ the format was pinned.
