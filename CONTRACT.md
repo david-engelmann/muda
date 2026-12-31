@@ -19159,3 +19159,66 @@ SB-315 (Round 52 read-back). Round 51's pull
  the rounds sentence stands nowhere in the
  repo's public text and none is added, the
  counters living in the records from here.
+
+SB-316 (Round 52 realistic). THE REALISTIC
+ stands completed fresh at this lane's hand, the
+ twelfth completion in its series: 660 cells at
+ 0 failures over a corpus of 24 repositories and
+ 3,648 commits, its composition proven from git,
+ the cells standing 288 unpriced, 288 priced, 60
+ price-book, and 24 output-file, of the 660
+ standing 636 statement-byte cells and 24
+ refusal-outcome cells in the corrected
+ distribution SB-307 settled, the statement
+ cells counted per team at 25 (twelve unpriced,
+ twelve priced, and one output-file), the price
+ books counted apart at 60 (36 valid-card
+ statement cells and 24 refusal-outcome cells),
+ every statement cell comparing the port against
+ the Python oracle on byte-identical statements
+ under this box's CPython 3.12.3 as the run of
+ record. Its course stands whole. The runner
+ launched detached at the round's opening
+ (2026-12-31T07:55:06Z), won the shared build
+ slot ahead of the base gate, and built its
+ corpus wholly fresh in this round's scratch, no
+ repository carried from any earlier round:
+ team-00 through team-23 stood built and proven
+ in that launch, its composition proven from git
+ at 24 repositories and 3,648 commits at that
+ hand; the launch then reached the cells phase
+ before the base gate's build stood and failed
+ on the harness's port binary standing absent at
+ this round's target path, and its second and
+ third launches (2026-12-31T08:18:52Z and
+ 08:19:21Z) stood on the corpus checkpoint, the
+ 24 proven repositories standing as checkpoint
+ hits and not rebuilt, and failed on the same
+ absent binary, the cycle standing exhausted at
+ 2026-12-31T08:19:46Z with no cell figure
+ banked. The base gate then ran whole and clean
+ (SB-317), its build standing the binary at the
+ target path, and the runner stood relaunched in
+ its own detached session; its checkpointed
+ launch 1 (2026-12-31T08:28:08Z) stood on the
+ corpus checkpoint, the 24 proven repositories
+ standing as checkpoint hits and not rebuilt,
+ its composition re-proven from git at 24
+ repositories and 3,648 commits, and the cells
+ then ran whole in that same launch: the price
+ books done at 60 cells, the statements across
+ the 24 teams at 25 cells each to 660, the
+ battery printing 660 cells, 0 failures, its
+ launch exiting 0 and the driver done at
+ 2026-12-31T08:32:50Z. The whole course, the
+ fresh corpus build, the exhausted first cycle
+ on the absent binary, and the checkpointed
+ relaunch, stands in the round's attempts
+ ledger, and no figure in this item traces to
+ the exhausted cycle beyond its banked corpus
+ progress. The completion stands as the twelfth
+ in the series, the eleventh having stood at
+ Round 51, and the rounds at which it did not
+ complete stand as they were. With the battery
+ family's 34 cells at SB-317, the round total
+ stands claimed whole at 694 at SB-319.
