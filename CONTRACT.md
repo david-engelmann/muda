@@ -19753,3 +19753,49 @@ SB-322 (Round 53 realistic). THE REALISTIC
  did not complete stand as they were. With the
  battery family's 34 cells at SB-323, the round
  total stands claimed whole at 694 at SB-325.
+
+SB-323 (Round 53 base gate and batteries). The
+ base gate stands whole on the round's assembled
+ base tree, the tree standing assembled fresh
+ through the API at this lane's own path and
+ verified blob for blob (76 of 76) before any
+ reliance: the gate stood queued on the shared
+ build slot behind the fleet's holds from its
+ launch (2026-12-31T18:50:43Z) and ran whole
+ when the slot reached it, its test stage clean
+ on attempt 1 at 25 tests and 0 failures (2 unit
+ and 23 integration, the four result lines
+ standing 2, 0, 23, 0), its clippy stage clean
+ on attempt 1, its format stage clean, and its
+ debug build clean on attempt 1, the gate done
+ at 2026-12-31T19:00:52Z. The base binary stands
+ at md5 b81860b09e32fe4109fe417dc138ee5d under
+ rustc 1.91.1, the digest standing build-path
+ scoped as ever and offered as no cross-round
+ identity. The battery family stands whole on
+ that build, on its single run: the family stood
+ launched in its own detached session at
+ 2026-12-31T19:05:00Z, held the shared build
+ slot ahead of the realistic, and ran whole on
+ that run, each pass standing done on its first
+ launch (the boundary launch at
+ 2026-12-31T19:05:00Z, the driver done at
+ 2026-12-31T19:06:31Z): the boundary battery at
+ 11 cells and 0 failures, the draw battery at 14
+ cells and 0 failures, the joints battery at 9
+ cells and 0 failures, the family standing at 34
+ cells and 0 failures, and the differential at
+ 14 cases, 240 steps, and 0 failures, every case
+ comparing the port against the Python oracle
+ step for step. The SB-65a cell stands inside
+ the boundary battery and stands measured on
+ BOTH implementations again this round: a single
+ link inside the repository as the output
+ filename, pointing at an outside file, passes
+ the guard and the write lands inside replacing
+ the link on both implementations, the outside
+ file left unwritten, exactly the behavior
+ SB-65a records. It stands carried as a
+ measurement, never fixed, and SB-11 stands
+ unqualified against it, carried open by name at
+ SB-325.
