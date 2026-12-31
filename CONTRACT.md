@@ -19705,3 +19705,51 @@ SB-321 (Round 53 read-back). Round 52's pull
  the rounds sentence stands nowhere in the
  repo's public text and none is added, the
  counters living in the records from here.
+
+SB-322 (Round 53 realistic). THE REALISTIC
+ stands completed fresh at this lane's hand, the
+ thirteenth completion in its series: 660 cells
+ at 0 failures over a corpus of 24 repositories
+ and 3,648 commits, its composition proven from
+ git, the cells standing 288 unpriced, 288
+ priced, 60 price-book, and 24 output-file, of
+ the 660 standing 636 statement-byte cells and
+ 24 refusal-outcome cells in the corrected
+ distribution SB-307 settled, the statement
+ cells counted per team at 25 (twelve unpriced,
+ twelve priced, and one output-file), the price
+ books counted apart at 60 (36 valid-card
+ statement cells and 24 refusal-outcome cells),
+ every statement cell comparing the port against
+ the Python oracle on byte-identical statements
+ under this box's CPython 3.12.3 as the run of
+ record. Its course stands whole. The runner
+ launched detached at the round's opening
+ (2026-12-31T19:05:00Z) and stood queued on the
+ shared build slot behind the battery family's
+ hold, its checkpointed launch 1 beginning when
+ the slot freed (2026-12-31T19:06:31Z); this
+ lane held the realistic unlaunched until the
+ base gate's build stood, so the launch-order
+ race that crossed Round 52 did not recur and no
+ cycle of this round exhausted on an absent
+ binary. In that one launch the corpus stood
+ built wholly fresh in this round's scratch, no
+ repository carried from any earlier round:
+ team-00 through team-23 stood built and proven
+ in that launch, its composition proven from git
+ at 24 repositories and 3,648 commits at that
+ hand, and the cells then ran whole in the same
+ launch: the price books done at 60 cells, the
+ statements across the 24 teams at 25 cells each
+ to 660, the battery printing 660 cells, 0
+ failures, its launch exiting 0 and the driver
+ done at 2026-12-31T19:25:28Z. The whole course
+ stands in the round's attempts ledger, and
+ every figure in this item traces to the one
+ launch's own log. The completion stands as the
+ thirteenth in the series, the twelfth having
+ stood at Round 52, and the rounds at which it
+ did not complete stand as they were. With the
+ battery family's 34 cells at SB-323, the round
+ total stands claimed whole at 694 at SB-325.
