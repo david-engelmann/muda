@@ -20445,3 +20445,59 @@ SB-332 (closure). Round 54 closes on the
  and SB-308 standing outside it as repair
  records, the repair census standing complete at
  eleven. Round 55 opens at SB-333.
+
+SB-333 (Round 54 repair record, appended after
+ the closure at the review shell's findings).
+ This record repairs two sentences of SB-327,
+ the original standing unrewritten. First,
+ SB-327 states that the round's heavy legs run
+ in the local course on this box under the
+ shared build slot. That sentence, carried in
+ the settlement's standing form, stands false
+ for this round: the base gate and the pin
+ runner stood queued on the shared build slot
+ behind the fleet's holds past the standing
+ bound and this lane relaunched both under its
+ own lock on the standing precedent form, and
+ the battery family, the realistic, and the
+ closure legs ran under that same lane lock, as
+ SB-328, SB-329, SB-330, and SB-332 record; no
+ heavy leg of this round ran under the shared
+ build slot. The corrected claim stands: the
+ round's heavy legs ran in the local course on
+ this box under this lane's own lock on the
+ verified extractions. Second, SB-327 states
+ that the realistic's completion fresh stands as
+ this round's first business at SB-328, launched
+ detached and checkpointed in the local course
+ at the round's opening, ahead of the family.
+ That sentence likewise stands false for this
+ round: the realistic's first launch never
+ started, its launching shell exiting abnormally
+ with no log standing, and its successful
+ checkpointed launch began after the battery
+ family had run and finished, as SB-328 and
+ SB-329 record. The corrected claim stands: the
+ realistic stands completed fresh at SB-328 on
+ its relaunched first checkpointed launch, the
+ fourteenth completion in its series, no figure
+ tracing to the lost launch. Both findings stand
+ in the review body of this round's pull request
+ 97 (review 6580983024), each graded Minor,
+ Functional Correctness, Low value, and both
+ stand upheld in substance at this lane's own
+ read against the landed items; no measurement,
+ count, or gate figure stands misstated by
+ either sentence. The repair census stands at
+ twelve with this record (SB-143, SB-169,
+ SB-185, SB-217, SB-218, SB-243, SB-250, SB-263,
+ SB-270, SB-307, SB-308, and SB-333), the Status
+ range itself standing unchanged at SB-1 to
+ SB-332. SB-332's closing sentence names SB-333
+ as the item at which Round 55 opens; that
+ number stands taken by this record, and Round
+ 55 opens at SB-334. With this record appended,
+ the contract stands at 918,257 bytes. SB-327's
+ two sentences stand corrected here alone, in
+ the standing form for their class. SB-11 and
+ SB-65a stand carried open, untouched.
