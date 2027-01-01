@@ -1,0 +1,89 @@
+{
+  "month": "2026-03",
+  "window": {
+    "from": "2026-03-01",
+    "to": "2026-04-01"
+  },
+  "commits_read": 6,
+  "merges_read": 0,
+  "causes": [
+    {
+      "cause": "5a388adc7d97ebe5776d64fb48b4ec0c69283361",
+      "items": [
+        {
+          "sha": "f080bc5c765e5fc251de1e5680a016da0d8b06f4",
+          "class": "fix-forward",
+          "join": "fixes trailer"
+        },
+        {
+          "sha": "4d03c1d2195837609d665306579842c29a4ad575",
+          "class": "revert",
+          "join": "revert subject"
+        }
+      ]
+    },
+    {
+      "cause": "d08e78b6ec79f0d1c2486739b6144e2a1602568b",
+      "items": [
+        {
+          "sha": "1c03d10a1380e2c810fd50a08ec3954914c81c75",
+          "class": "redone",
+          "join": "redone task"
+        }
+      ]
+    }
+  ],
+  "unjoined": [
+    {
+      "sha": "a5db37caa1ce214fcc40c04e2d746c7cbcfd583b",
+      "class": "fix-forward",
+      "join": "fixes trailer",
+      "reason": "the trailer names no commit in the read, 0123456789abcdef0123456789abcdef01234567"
+    }
+  ],
+  "totals": {
+    "items": 4,
+    "per_class": {
+      "revert": 1,
+      "fix-forward": 2,
+      "redone": 1
+    },
+    "per_cause": {
+      "5a388adc7d97ebe5776d64fb48b4ec0c69283361": 2,
+      "d08e78b6ec79f0d1c2486739b6144e2a1602568b": 1
+    },
+    "unjoined": 1
+  },
+  "priced": {
+    "currency": "USD",
+    "items_priced": 3,
+    "per_class": {
+      "revert": {
+        "items": 1,
+        "rate": "15.00",
+        "amount": "15.00"
+      },
+      "fix-forward": {
+        "items": 1,
+        "rate": "7.50",
+        "amount": "7.50"
+      },
+      "redone": {
+        "items": 1,
+        "rate": "4.00",
+        "amount": "4.00"
+      }
+    },
+    "per_cause": [
+      {
+        "cause": "5a388adc7d97ebe5776d64fb48b4ec0c69283361",
+        "amount": "22.50"
+      },
+      {
+        "cause": "d08e78b6ec79f0d1c2486739b6144e2a1602568b",
+        "amount": "4.00"
+      }
+    ],
+    "total": "26.50"
+  }
+}
