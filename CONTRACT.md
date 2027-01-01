@@ -21519,3 +21519,46 @@ SB-342 (THE REALISTIC, completed fresh). THE
  oracle on byte-identical statements under
  CPython 3.12.3 as the run of record. The whole
  course stands in the round's attempts ledger.
+
+SB-343 (base gate and batteries). The base gate
+ stands whole in the local course on the base
+ tree assembled fresh through the API and
+ verified 76 of 76: the gate launched at
+ 2027-01-01T14:26:17Z under the shared build
+ slot, the slot standing free at the launch, and
+ ran whole on that seating (test clean on
+ attempt 1 at cargo test 25 as 2 unit and 23
+ integration, its four result lines standing 2,
+ 0, 23, 0, clippy clean on attempt 1, fmt clean,
+ the debug build clean on attempt 1, the gate
+ done at 2027-01-01T14:26:32Z; the binary at md5
+ b81860b09e32fe4109fe417dc138ee5d at this
+ round's local target path under rustc 1.91.1;
+ the Cargo.lock census standing at exactly one
+ package, muda-ai itself). The batteries stand
+ whole on that build under this box's CPython
+ 3.12.3 as the run of record through the lane's
+ driver loading the standing harness byte for
+ byte: the family stood launched in its own
+ detached session at 2027-01-01T14:28:34Z under
+ the shared build slot, the base gate's build
+ standing complete ahead of it, held the slot
+ ahead of the realistic, whose fresh cycle
+ queued behind it on the slot's own order, and
+ ran whole on its single run, each pass done on
+ its first launch (the driver launched at
+ 2027-01-01T14:28:34Z and done at
+ 2027-01-01T14:30:10Z): boundary 11 cells, draw
+ 14 cells, joints 9 cells, all at 0 failures,
+ the three standing at 34 cells; the
+ differential passing whole on its first launch
+ on that run at 14 cases and 240 steps with 0
+ failures; SB-65a re-measured on both arms as a
+ carried measurement, inside the boundary
+ battery, its single-link cell behaving exactly
+ as it records; SB-11 standing unqualified
+ against it; the oracle's driven copy verified
+ against its pristine commit, exactly the three
+ contracted name-substitution lines differing,
+ its history and statement modules
+ byte-identical.
