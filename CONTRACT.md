@@ -21047,3 +21047,73 @@ SB-339 (closure). Round 55 closes on the
  SB-308, and SB-333 standing outside it as
  repair records, the repair census standing
  complete at twelve. Round 56 opens at SB-340.
+
+SB-340 (Round 55 repair record, appended after
+ the closure at the review shell's finding).
+ This record repairs two descriptions in SB-338,
+ the original standing unrewritten. First,
+ SB-338 describes SB-11 as the statement head
+ naming the base commit's date rather than the
+ head's. That description stands false of SB-11:
+ SB-11 states that muda never writes to the
+ repository it reads, its only output being the
+ statement, to stdout or a named path, written
+ atomically, and every failure a named error
+ with exit 1, and no sentence of SB-11 speaks of
+ a statement head or a commit date; the
+ description matches no item in this contract,
+ standing first in SB-331's carried-items
+ parenthetical and repeated in SB-338 in the
+ same words, the earlier carried-items items
+ (SB-313, SB-319, and SB-325) having carried
+ SB-11 without it. The corrected description
+ stands: SB-11 is the law that muda never writes
+ to the repository it reads, standing
+ unqualified against SB-65a. Second, SB-338
+ describes SB-65a as a hard-linked statement
+ pair sharing one inode drawing a single-link
+ refusal on the statement side where the draw
+ side names the pair as hard-linked. That
+ description likewise stands false of SB-65a:
+ SB-65a records the single symbolic link
+ standing inside the repository as the output
+ filename, pointing outside it, which passes the
+ guard, whose resolution judges the destination
+ by its resolved target, and whose write then
+ lands inside the repository, the temp file
+ created beside the link and renamed over it,
+ the link replaced by a regular file holding the
+ statement and the outside target left
+ unwritten, the case standing carried open by
+ name against SB-11, as SB-65a's own text
+ records and SB-71's read-back of its
+ originating finding confirms; no hard-linked
+ pair stands in SB-65a's text. The corrected
+ description stands: SB-65a is the single-link
+ case, a symbolic link inside the repository
+ standing as the output filename and pointing
+ outside it, whose write lands inside the
+ repository it reads, contradicting SB-11 as
+ written, the case standing open in SB-62's
+ posture until the repository owner's word
+ amends SB-11 to the resolution-scoped law or
+ closes the landing. The finding stands in the
+ review comment 5115743939 on this round's pull
+ request 99 (review 6582373654), graded Minor,
+ Functional Correctness, Quick win, and it
+ stands upheld in substance at this lane's own
+ read against the landed items; no measurement,
+ count, or gate figure stands misstated by
+ either description. The repair census stands at
+ thirteen with this record (SB-143, SB-169,
+ SB-185, SB-217, SB-218, SB-243, SB-250, SB-263,
+ SB-270, SB-307, SB-308, SB-333, and SB-340),
+ the Status range itself standing unchanged at
+ SB-1 to SB-339. SB-339's closing sentence names
+ SB-340 as the item at which Round 56 opens;
+ that number stands taken by this record, and
+ Round 56 opens at SB-341. With this record
+ appended, the contract stands at 946,029 bytes.
+ SB-338's two descriptions stand corrected here
+ alone, in the standing form for their class.
+ SB-11 and SB-65a stand carried open, untouched.
