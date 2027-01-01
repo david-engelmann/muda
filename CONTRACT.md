@@ -22152,3 +22152,40 @@ SB-350 (pin suite and golden, base build). The
  assembled fresh this round and standing
  byte-identical to the prior round's assembled
  lock.
+
+SB-351 (carried items and status). The carried
+ open items stand re-verified at this round's
+ hand and stand open, none closed this round:
+ SB-11 (the law that muda never writes to the
+ repository it reads), standing unqualified
+ against SB-65a; and SB-65a (the single-link
+ case, a symbolic link inside the repository
+ standing as the output filename and pointing
+ outside it, whose write lands inside the
+ repository), standing re-measured fresh on both
+ implementations in this round's boundary
+ battery, its single-link cell behaving exactly
+ as it records. Neither item's text is amended.
+ The contract at the pre-closure head stands at
+ 992,651 bytes carrying SB-1 to SB-350, the
+ Status range's last round item being SB-350,
+ with SB-143, SB-169, SB-185, SB-217, SB-218,
+ SB-243, SB-250, SB-263, SB-270, SB-307, SB-308,
+ SB-333, and SB-340 standing outside the Status
+ range as repair records, the repair census
+ standing complete at thirteen. The census of
+ the one word attacked across the head contract
+ stands re-counted at eleven at this head,
+ counted mechanically at this lane's hand from
+ the landed head blob, its distribution standing
+ as the settlement records it, no occurrence
+ stating a quantity of that name; SB-213 and
+ SB-218 stand unrewritten, and the count at the
+ closure head is stated at this round's closure.
+ The round asserts its traced total whole at 694
+ cells in terms, the battery family's 34 and the
+ realistic's 660 claimed whole, this round
+ standing the eleventh consecutive round at the
+ whole total, and it stands carried into closure
+ on the pre-closure tree in the SB-158
+ construction.
