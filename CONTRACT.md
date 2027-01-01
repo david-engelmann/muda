@@ -20337,3 +20337,32 @@ SB-329 (base gate and batteries). The base gate
  contracted name-substitution lines differing,
  its history and statement modules
  byte-identical.
+
+SB-330 (pin suite and golden, base build). The
+ pinned flighttape suite and golden stand
+ re-verified whole in the local course on the
+ pin tree assembled fresh through the API and
+ verified 50 of 50 against the pin commit
+ 74a83298 named in the owner's scoped execution
+ ruling, under this box's CPython 3.12.3 as the
+ run of record and rustc 1.91.1: the suite
+ stands at 241 tests over exactly 19 result
+ lines standing in file order at 3, 0, 22, 19,
+ 34, 5, 13, 8, 17, 12, 15, 22, 3, 5, 13, 24, 1,
+ 25, 0, 0 failures, suite exit 0, the runner
+ standing launched once at the round's opening
+ under the shared build slot and, the slot
+ standing queued past its bound behind the
+ fleet's holds, relaunched under this lane's own
+ lock on the standing precedent form, its work
+ running whole on that seating, completing at
+ 2027-01-01T03:18:22Z, the whole course standing
+ in the round's attempts ledger. The golden
+ stands verified whole by digest alone: the
+ 1,661-byte fixture converted clean at exit 0 to
+ a 1,663-byte tape, the digest printed as
+ cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+ and the verify run given the digest alone
+ answering that it matches and exiting 0. The
+ pin's Cargo.lock carries eight packages, none
+ of them muda.
