@@ -20255,3 +20255,40 @@ SB-327 (Round 54 read-back). Round 53's pull
  the rounds sentence stands nowhere in the
  repo's public text and none is added, the
  counters living in the records from here.
+
+SB-328 (THE REALISTIC, completed fresh). THE
+ REALISTIC stands completed fresh this round on
+ its relaunched first checkpointed launch, the
+ fourteenth completion in its series: the
+ runner's first launch in this round never
+ started, its launching shell exiting abnormally
+ with no log standing, and this lane relaunched
+ it detached under this lane's own lock, its
+ driver log opening at 2027-01-01T03:21:56Z with
+ its checkpointed launch 1 beginning at the same
+ instant, the base gate's build standing and the
+ battery family having run ahead of it, so the
+ launch-order race that crossed Round 52 did not
+ recur and no cycle of this round exhausted on
+ an absent binary; in that one launch the corpus
+ stood built wholly fresh in this round's
+ scratch, no repository carried from any earlier
+ round, team-00 through team-23 built and
+ proven, its composition proven from git at 24
+ repositories and 3,648 commits, and the cells
+ then ran whole in the same launch: the price
+ books done at 60 cells and the statements
+ across the 24 teams at 25 cells each to 660,
+ the battery printing 660 cells, 0 failures, its
+ launch exiting 0 and the driver done at
+ 2027-01-01T03:42:19Z. The whole 660 stands
+ claimed; the cells stand 288 unpriced, 288
+ priced, 60 price-book, and 24 output-file, of
+ the 660 standing 636 statement-byte cells and
+ 24 refusal-outcome cells in the corrected
+ distribution SB-307 settled, every statement
+ cell comparing the port against the Python
+ oracle on byte-identical statements under
+ CPython 3.12.3 as the run of record. No figure
+ traces to the lost launch; the whole course
+ stands in the round's attempts ledger.
