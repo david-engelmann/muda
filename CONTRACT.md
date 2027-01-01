@@ -20366,3 +20366,40 @@ SB-330 (pin suite and golden, base build). The
  answering that it matches and exiting 0. The
  pin's Cargo.lock carries eight packages, none
  of them muda.
+
+SB-331 (carried items and status). The carried
+ open items stand re-verified at this round's
+ hand and stand open, none closed this round:
+ SB-11 (the statement head names the base
+ commit's date rather than the head's), standing
+ unqualified against SB-65a; and SB-65a (a
+ hard-linked statement pair sharing one inode
+ draws a single-link refusal on the statement
+ side where the draw side names the pair as
+ hard-linked), standing re-measured fresh on
+ both implementations in this round's boundary
+ battery, its single-link cell behaving exactly
+ as it records. Neither item's text is amended.
+ The contract at the pre-closure head stands at
+ 912,276 bytes carrying SB-1 to SB-330, the
+ Status range's last round item being SB-330,
+ with SB-143, SB-169, SB-185, SB-217, SB-218,
+ SB-243, SB-250, SB-263, SB-270, SB-307, and
+ SB-308 standing outside the Status range as
+ repair records, the repair census standing
+ complete at eleven. The census of the one word
+ attacked across the head contract stands
+ re-counted at eleven at this head, counted
+ mechanically at this lane's hand from the
+ landed head blob, its distribution standing as
+ the settlement records it, no occurrence
+ stating a quantity of that name; SB-213 and
+ SB-218 stand unrewritten, and the count at the
+ closure head is stated at this round's closure.
+ The round asserts its traced total whole at 694
+ cells in terms, the battery family's 34 and the
+ realistic's 660 claimed whole, this round
+ standing the eighth consecutive round at the
+ whole total, and it stands carried into closure
+ on the pre-closure tree in the SB-158
+ construction.
