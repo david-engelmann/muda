@@ -22754,3 +22754,56 @@ SB-357 (carried items and status). The carried
  whole total, and it stands carried into closure
  on the pre-closure tree in the SB-158
  construction.
+
+SB-358 (closure). Round 58 closes on the
+ pre-closure tree
+ 1f9a68607971b9f6005116ce873d16f7d6fd928f (the
+ tree of head 3f3fb0f3), the closure gate
+ running on that tree in the local course: its
+ first launch at 2027-01-02T06:38:25Z queued on
+ the shared build slot past its bound and stood
+ stopped by exact PID unacquired, no figure
+ taken from it, and the gate stood relaunched
+ under this lane's own lock on the standing
+ precedent form at 2027-01-02T06:52:58Z and ran
+ whole: test clean on attempt 1 at 25 tests
+ standing 2, 0, 23, 0 as its four result lines,
+ clippy clean on attempt 1, fmt clean, the debug
+ build clean on attempt 1, the gate done at
+ 2027-01-02T06:53:14Z, the binary standing at
+ the same md5 as the base build's
+ (b81860b09e32fe4109fe417dc138ee5d) at this
+ round's closure target path under rustc 1.91.1;
+ the closure batteries whole on that build
+ through the lane's closure driver loading the
+ standing harness byte for byte, under the same
+ lane lock, each pass done on its first launch
+ in both of the family's two complete runs (the
+ first run's passes launching from
+ 2027-01-02T06:56:29Z, the second run's from
+ 2027-01-02T07:00:09Z, the second run standing
+ an unnecessary duplicate launched after a check
+ at this lane's hand misread the first run's
+ completed state, both runs standing at the same
+ figures): boundary 11 cells, draw 14 cells,
+ joints 9 cells, all at 0 failures, the three
+ standing at 34 cells, and the differential at
+ parity on the closure build (14 cases and 240
+ steps, 0 failures); the traced total standing
+ whole at 694 cells (34 and 660), this round the
+ twelfth consecutive round at the whole total.
+ The head contract stands at 1,022,026 bytes at
+ this closure, its census of the one word
+ attacked standing at eleven, counted
+ mechanically at this lane's hand from the
+ landed closure blob (three in SB-213, four in
+ SB-218, one in SB-219, one in SB-225, one in
+ SB-231, and one in SB-283), no occurrence
+ stating a quantity of that name; SB-213 and
+ SB-218 stand unrewritten. The Status range
+ stands at SB-1 to SB-358 with this record its
+ last item, SB-143, SB-169, SB-185, SB-217,
+ SB-218, SB-243, SB-250, SB-263, SB-270, SB-307,
+ SB-308, SB-333, and SB-340 standing outside it
+ as repair records, the repair census standing
+ complete at thirteen. Round 59 opens at SB-359.
