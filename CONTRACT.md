@@ -22620,3 +22620,68 @@ SB-354 (THE REALISTIC, completed fresh). THE
  oracle on byte-identical statements under
  CPython 3.12.3 as the run of record. The whole
  course stands in the round's attempts ledger.
+
+SB-355 (base gate and batteries). The base gate
+ stands whole in the local course on the base
+ tree assembled fresh through the API and
+ verified 76 of 76: the gate launched at
+ 2027-01-02T05:39:36Z under the shared build
+ slot, the slot standing free at the launch, and
+ ran whole on that seating (test clean on
+ attempt 1 at cargo test 25 as 2 unit and 23
+ integration, its four result lines standing 2,
+ 0, 23, 0, clippy clean on attempt 1, fmt clean,
+ the debug build clean on attempt 1, the gate
+ done at 2027-01-02T05:39:49Z; the binary at md5
+ b81860b09e32fe4109fe417dc138ee5d at this
+ round's local target path under rustc 1.91.1;
+ the Cargo.lock census standing at exactly one
+ package, muda-ai itself). The standing laws
+ stand verified in the landed texts at this
+ lane's hand: SB-9 prices counts only on
+ unpriced statements, items per class and per
+ cause with no currency figure; SB-13 to SB-16
+ govern the priced statements (a card missing a
+ class, naming an unknown class, or carrying a
+ malformed currency or rate refused by name;
+ pricing exact in minor units by integer
+ arithmetic with the arithmetic closing; only
+ joined items priced; the priced statement the
+ counts statement plus the one priced section);
+ SB-13a refuses a card by name when any object
+ in it carries a duplicate key, at every level;
+ the rate's integer part stands bounded at 30
+ digits as written, leading zeros counted;
+ SB-56's draw carries 16 bytes of operating
+ system entropy per candidate with an entropy
+ failure refusing the write on the standing
+ line; SB-62's resolver walk and the write stand
+ as separate laws, the guard judging by the
+ walk's constant and the write travelling the
+ spelled path through the kernel. The batteries
+ stand whole on that build under this box's
+ CPython 3.12.3 as the run of record through the
+ lane's driver loading the standing harness byte
+ for byte: the family stood launched in its own
+ detached session at 2027-01-02T05:46:42Z under
+ the shared build slot, the base gate's build
+ standing complete ahead of it, held the slot
+ ahead of the realistic, whose fresh cycle
+ queued behind it on the slot's own order, and
+ ran whole on its single run, each pass done on
+ its first launch (the driver launched at
+ 2027-01-02T05:46:42Z and done at
+ 2027-01-02T05:50:15Z): boundary 11 cells, draw
+ 14 cells, joints 9 cells, all at 0 failures,
+ the three standing at 34 cells; the
+ differential passing whole on its first launch
+ on that run at 14 cases and 240 steps with 0
+ failures; SB-65a re-measured on both arms as a
+ carried measurement, inside the boundary
+ battery, its single-link cell behaving exactly
+ as it records; SB-11 standing unqualified
+ against it; the oracle's driven copy verified
+ against its pristine commit, exactly the three
+ contracted name-substitution lines differing,
+ its history and statement modules
+ byte-identical.
